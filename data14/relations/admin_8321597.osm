@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2006964 spike-07.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="675838982" visible="true" version="4" changeset="69572709" timestamp="2019-04-25T16:37:40Z" user="DharmaBum" uid="2886100" lat="35.6366417" lon="51.4846729"/>
+ <node id="4383399309" visible="true" version="3" changeset="74151383" timestamp="2019-09-05T21:37:37Z" user="iran map 28" uid="6081216" lat="35.6374464" lon="51.5043201"/>
+ <node id="4383399316" visible="true" version="3" changeset="74151383" timestamp="2019-09-05T21:37:37Z" user="iran map 28" uid="6081216" lat="35.6374611" lon="51.5045775"/>
+ <node id="4383399344" visible="true" version="3" changeset="74151383" timestamp="2019-09-05T21:37:37Z" user="iran map 28" uid="6081216" lat="35.6371140" lon="51.5019864"/>
+ <node id="4383399382" visible="true" version="1" changeset="41904468" timestamp="2016-09-04T10:34:44Z" user="Iran_Import" uid="4490436" lat="35.6392403" lon="51.5014026"/>
+ <node id="4383399425" visible="true" version="2" changeset="46602796" timestamp="2017-03-05T18:22:18Z" user="Mehdi Azimi" uid="4356388" lat="35.6408551" lon="51.5010882"/>
+ <node id="4383399435" visible="true" version="2" changeset="46602796" timestamp="2017-03-05T18:22:18Z" user="Mehdi Azimi" uid="4356388" lat="35.6412901" lon="51.5011208"/>
+ <node id="4383399465" visible="true" version="1" changeset="41904468" timestamp="2016-09-04T10:34:46Z" user="Iran_Import" uid="4490436" lat="35.6427574" lon="51.5013438"/>
+ <node id="4383399493" visible="true" version="1" changeset="41904468" timestamp="2016-09-04T10:34:46Z" user="Iran_Import" uid="4490436" lat="35.6438448" lon="51.5015298"/>
+ <node id="4383399518" visible="true" version="2" changeset="55255114" timestamp="2018-01-08T06:21:03Z" user="iran map 28" uid="6081216" lat="35.6445607" lon="51.5016296"/>
+ <node id="4515294656" visible="true" version="2" changeset="178262858" timestamp="2026-02-08T12:07:00Z" user="sajjad_samaei" uid="21834975" lat="35.6452999" lon="51.4988321"/>
+ <node id="4515294657" visible="true" version="1" changeset="43869592" timestamp="2016-11-22T12:35:37Z" user="Adib Yz" uid="4007601" lat="35.6458472" lon="51.4981039"/>
+ <node id="5637867664" visible="true" version="2" changeset="65880552" timestamp="2018-12-30T05:54:32Z" user="Amin Saleh" uid="6270762" lat="35.6398189" lon="51.4951988">
+  <tag k="name" v="اسلام آباد - والفجر"/>
+  <tag k="name:en" v="Eslam Abad - Valfajr"/>
+  <tag k="place" v="neighbourhood"/>
+ </node>
+ <node id="6172363481" visible="true" version="2" changeset="107769381" timestamp="2021-07-11T06:38:14Z" user="RounakZA" uid="10607004" lat="35.6341003" lon="51.4859194"/>
+ <node id="6172363482" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:37Z" user="Amin Saleh" uid="6270762" lat="35.6357702" lon="51.4845246"/>
+ <node id="6172363483" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:37Z" user="Amin Saleh" uid="6270762" lat="35.6364895" lon="51.4845420"/>
+ <node id="6172363484" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:37Z" user="Amin Saleh" uid="6270762" lat="35.6366356" lon="51.4846654"/>
+ <node id="6172363485" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:37Z" user="Amin Saleh" uid="6270762" lat="35.6363380" lon="51.4844656"/>
+ <node id="6172363486" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:37Z" user="Amin Saleh" uid="6270762" lat="35.6360557" lon="51.4844361"/>
+ <node id="6172363511" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:37Z" user="Amin Saleh" uid="6270762" lat="35.6368122" lon="51.4848840"/>
+ <node id="6172363512" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:37Z" user="Amin Saleh" uid="6270762" lat="35.6372351" lon="51.4853802"/>
+ <node id="6172363513" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:37Z" user="Amin Saleh" uid="6270762" lat="35.6411806" lon="51.4909565"/>
+ <node id="6172363514" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:37Z" user="Amin Saleh" uid="6270762" lat="35.6417560" lon="51.4919168"/>
+ <node id="6172363515" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:37Z" user="Amin Saleh" uid="6270762" lat="35.6439009" lon="51.4962244"/>
+ <node id="6172363516" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:37Z" user="Amin Saleh" uid="6270762" lat="35.6442802" lon="51.4966428"/>
+ <node id="6172363518" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:37Z" user="Amin Saleh" uid="6270762" lat="35.6465252" lon="51.4971203"/>
+ <node id="6775726085" visible="true" version="1" changeset="74151383" timestamp="2019-09-05T21:37:37Z" user="iran map 28" uid="6081216" lat="35.6374170" lon="51.5040164"/>
+ <node id="8914869437" visible="true" version="2" changeset="109931462" timestamp="2021-08-19T12:16:15Z" user="AmirPasha8" uid="10990504" lat="35.6355177" lon="51.4937881"/>
+ <node id="8934052987" visible="true" version="1" changeset="108275687" timestamp="2021-07-19T21:15:34Z" user="AmirPasha8" uid="10990504" lat="35.6351516" lon="51.4917558"/>
+ <node id="9024707403" visible="true" version="1" changeset="110024311" timestamp="2021-08-21T11:22:11Z" user="AmirPasha8" uid="10990504" lat="35.6354953" lon="51.4936636"/>
+ <node id="11780012177" visible="true" version="2" changeset="178262858" timestamp="2026-02-08T12:07:00Z" user="sajjad_samaei" uid="21834975" lat="35.6447753" lon="51.4999760"/>
+ <node id="11780012178" visible="true" version="1" changeset="149467547" timestamp="2024-04-02T08:14:03Z" user="wetland2023" uid="19926806" lat="35.6455779" lon="51.4984480"/>
+ <node id="13514363141" visible="true" version="1" changeset="177927136" timestamp="2026-01-31T14:06:14Z" user="Osm0868" uid="22056577" lat="35.6426105" lon="51.4936705"/>
+ <way id="659256905" visible="true" version="7" changeset="120397748" timestamp="2022-04-30T19:42:21Z" user="ZeLonewolf" uid="219297">
+  <nd ref="4383399316"/>
+  <nd ref="4383399309"/>
+  <nd ref="6775726085"/>
+  <nd ref="4383399344"/>
+  <nd ref="4383399382"/>
+  <nd ref="4383399425"/>
+  <nd ref="4383399435"/>
+  <nd ref="4383399465"/>
+  <nd ref="4383399493"/>
+  <nd ref="4383399518"/>
+  <tag k="source" v="https://wiki.openstreetmap.org/wiki/WikiProject_Iran/Iran_boundaries_import"/>
+ </way>
+ <way id="659256910" visible="true" version="5" changeset="149467547" timestamp="2024-04-02T08:14:03Z" user="wetland2023" uid="19926806">
+  <nd ref="6172363518"/>
+  <nd ref="4515294657"/>
+  <nd ref="11780012178"/>
+  <nd ref="4515294656"/>
+  <nd ref="11780012177"/>
+  <nd ref="4383399518"/>
+  <tag k="admin_level" v="9"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="name" v="مرز مناطق شهرداری"/>
+ </way>
+ <way id="659256924" visible="true" version="6" changeset="110024311" timestamp="2021-08-21T11:22:11Z" user="AmirPasha8" uid="10990504">
+  <nd ref="6172363486"/>
+  <nd ref="6172363482"/>
+  <nd ref="6172363481"/>
+  <nd ref="8934052987"/>
+  <nd ref="9024707403"/>
+  <nd ref="8914869437"/>
+  <nd ref="4383399316"/>
+  <tag k="admin_level" v="11"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="name" v="مرز محله"/>
+ </way>
+ <way id="659256929" visible="true" version="5" changeset="177927136" timestamp="2026-01-31T14:06:14Z" user="Osm0868" uid="22056577">
+  <nd ref="6172363518"/>
+  <nd ref="6172363516"/>
+  <nd ref="6172363515"/>
+  <nd ref="13514363141"/>
+  <nd ref="6172363514"/>
+  <nd ref="6172363513"/>
+  <nd ref="6172363512"/>
+  <nd ref="6172363511"/>
+  <nd ref="675838982"/>
+  <nd ref="6172363484"/>
+  <nd ref="6172363483"/>
+  <nd ref="6172363485"/>
+  <nd ref="6172363486"/>
+  <tag k="admin_level" v="11"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="name" v="مرز محله"/>
+ </way>
+ <relation id="8321597" visible="true" version="5" changeset="80341653" timestamp="2020-01-31T00:51:07Z" user="OSMIran" uid="10314471">
+  <member type="node" ref="5637867664" role="admin_centre"/>
+  <member type="way" ref="659256905" role="outer"/>
+  <member type="way" ref="659256910" role="outer"/>
+  <member type="way" ref="659256929" role="outer"/>
+  <member type="way" ref="659256924" role="outer"/>
+  <tag k="admin_level" v="11"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="is_in:city" v="تهران"/>
+  <tag k="name" v="اسلام آباد - والفجر"/>
+  <tag k="name:en" v="Eslam Abad - Valfajr"/>
+  <tag k="place" v="neighbourhood"/>
+  <tag k="type" v="boundary"/>
+ </relation>
+</osm>

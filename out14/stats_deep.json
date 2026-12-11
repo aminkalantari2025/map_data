@@ -1,0 +1,190 @@
+{
+ "pois": 2039,
+ "pois_named": 1514,
+ "pois_with_mahalle": 2039,
+ "pois_with_nahiye": 2039,
+ "nahiye": 6,
+ "mahalle": 27,
+ "buildings": 1536,
+ "named_buildings": 260,
+ "building_area_m2": 1092003,
+ "addresses": 117,
+ "addresses_with_street": 113,
+ "landuse_polygons": 480,
+ "landuse_area_m2": 9115553,
+ "green_area_m2": 1567545,
+ "landuse_breakdown": [
+  {
+   "type": "military",
+   "count": 12,
+   "area_m2": 3283638
+  },
+  {
+   "type": "residential",
+   "count": 19,
+   "area_m2": 2592920
+  },
+  {
+   "type": "sports_centre",
+   "count": 12,
+   "area_m2": 997426
+  },
+  {
+   "type": "park",
+   "count": 92,
+   "area_m2": 787580
+  },
+  {
+   "type": "grass",
+   "count": 156,
+   "area_m2": 358932
+  },
+  {
+   "type": "forest",
+   "count": 8,
+   "area_m2": 259100
+  },
+  {
+   "type": "pitch",
+   "count": 42,
+   "area_m2": 147913
+  },
+  {
+   "type": "shrubbery",
+   "count": 28,
+   "area_m2": 118719
+  },
+  {
+   "type": "industrial",
+   "count": 6,
+   "area_m2": 118083
+  },
+  {
+   "type": "cemetery",
+   "count": 5,
+   "area_m2": 105075
+  },
+  {
+   "type": "garden",
+   "count": 37,
+   "area_m2": 85145
+  },
+  {
+   "type": "wood",
+   "count": 15,
+   "area_m2": 65430
+  },
+  {
+   "type": "farmland",
+   "count": 2,
+   "area_m2": 55864
+  },
+  {
+   "type": "commercial",
+   "count": 5,
+   "area_m2": 54131
+  },
+  {
+   "type": "stadium",
+   "count": 2,
+   "area_m2": 50087
+  },
+  {
+   "type": "construction",
+   "count": 1,
+   "area_m2": 12456
+  },
+  {
+   "type": "scrub",
+   "count": 3,
+   "area_m2": 11358
+  },
+  {
+   "type": "water",
+   "count": 27,
+   "area_m2": 5320
+  },
+  {
+   "type": "swimming_pool",
+   "count": 4,
+   "area_m2": 5093
+  },
+  {
+   "type": "playground",
+   "count": 4,
+   "area_m2": 1283
+  }
+ ],
+ "roads": 6173,
+ "road_km": 691.2,
+ "named_road_km": 477.8,
+ "road_km_by_type": {
+  "residential": 354.4,
+  "service": 98.4,
+  "tertiary": 50.9,
+  "secondary": 48.6,
+  "footway": 39.1,
+  "primary": 30.8,
+  "trunk": 24.3,
+  "trunk_link": 11.9,
+  "construction": 10.6,
+  "busway": 6.6,
+  "secondary_link": 3.9,
+  "motorway": 3.3,
+  "unclassified": 2.6,
+  "primary_link": 2.5,
+  "living_street": 1.3
+ },
+ "furniture": {
+  "گذرگاه عابر": 68,
+  "درب / گیت": 44,
+  "دکل برق": 42,
+  "نیمکت": 8,
+  "فواره": 5,
+  "موانع": 5,
+  "چراغ راهنمایی": 4,
+  "آب آشامیدنی": 3,
+  "برج آب": 3,
+  "دوربین": 3,
+  "درخت": 3,
+  "چراغ خیابان": 1,
+  "بازیافت": 1,
+  "پارک دوچرخه": 1
+ },
+ "trees": 3,
+ "transit_stops": 316,
+ "transit_metro": 19,
+ "transit_routes": 46,
+ "transit_operators": {
+  "شرکت واحد اتوبوسرانی تهران و حومه": 22,
+  "Tehran Urban and Suburban Railway Company": 6
+ },
+ "pois_per_mahalle": {
+  "آهنگ": 300,
+  "قصر فیروزه ۱": 288,
+  "ابوذر": 171,
+  "تاکسیرانی": 155,
+  "پرستار": 114,
+  "شکیبا": 114,
+  "شکوفه": 82,
+  "صد دستگاه": 77,
+  "چهارصد دستگاه": 64,
+  "دهم فروردین": 59,
+  "خاوران": 57,
+  "شاهد": 55,
+  "قصر فیروزه ۲": 53,
+  "نیکنام": 49,
+  "جابری": 49,
+  "شیوا": 48,
+  "دولاب": 46,
+  "دژکام": 42,
+  "شاهین": 41,
+  "مینای جنوبی": 40,
+  "مینای شمالی": 37,
+  "آهنگران": 32,
+  "شهرابی": 28,
+  "نبی اکرم": 26,
+  "فرزانه": 12
+ },
+ "tag_keys": 338
+}

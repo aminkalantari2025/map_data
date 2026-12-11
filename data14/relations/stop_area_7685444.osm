@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2030408 spike-07.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="660624968" visible="true" version="23" changeset="186886756" timestamp="2026-08-03T19:00:11Z" user="Gitasaleh Virast" uid="22419583" lat="35.7015450" lon="51.4191220">
+  <tag k="alt_name:ml" v="ഫിർദൗസി"/>
+  <tag k="name" v="فردوسی"/>
+  <tag k="name:en" v="Ferdowsi"/>
+  <tag k="name:ml" v="ഫെർദോസി"/>
+  <tag k="name:ru" v="Фирдоуси"/>
+  <tag k="public_transport" v="stop_position"/>
+  <tag k="railway" v="stop"/>
+  <tag k="subway" v="yes"/>
+ </node>
+ <node id="2203911488" visible="true" version="6" changeset="173189298" timestamp="2025-10-12T16:10:20Z" user="Nastaran_Sabouri" uid="10924444" lat="35.7011482" lon="51.4185869">
+  <tag k="name" v="جنوب غربی"/>
+  <tag k="name:en" v="southwest"/>
+  <tag k="railway" v="subway_entrance"/>
+  <tag k="wheelchair" v="no"/>
+ </node>
+ <node id="2203911616" visible="true" version="3" changeset="173189298" timestamp="2025-10-12T16:10:20Z" user="Nastaran_Sabouri" uid="10924444" lat="35.7017700" lon="51.4185722">
+  <tag k="name" v="شمال غربی"/>
+  <tag k="name:en" v="northwest"/>
+  <tag k="railway" v="subway_entrance"/>
+ </node>
+ <node id="2203911624" visible="true" version="10" changeset="189924048" timestamp="2026-10-03T11:32:21Z" user="Xoheil" uid="11042557" lat="35.7017714" lon="51.4196483">
+  <tag k="name" v="شمال شرقی"/>
+  <tag k="name:en" v="Northeast"/>
+  <tag k="railway" v="subway_entrance"/>
+ </node>
+ <node id="13202066659" visible="true" version="5" changeset="186886756" timestamp="2026-08-03T19:00:11Z" user="Gitasaleh Virast" uid="22419583" lat="35.7015309" lon="51.4191216">
+  <tag k="addr:city" v="تهران"/>
+  <tag k="addr:street" v="میدان فردوسی"/>
+  <tag k="alt_name:ml" v="ഫിർദൗസി"/>
+  <tag k="internet_access" v="no"/>
+  <tag k="name" v="فردوسی"/>
+  <tag k="name:ar" v="فردوسي"/>
+  <tag k="name:en" v="Ferdowsi"/>
+  <tag k="name:fa" v="فردوسی"/>
+  <tag k="name:hi" v="फिरदौसी"/>
+  <tag k="name:ml" v="ഫെർദോസി"/>
+  <tag k="name:ru" v="Фирдоуси"/>
+  <tag k="network" v="متروی تهران"/>
+  <tag k="network:wikidata" v="Q714823"/>
+  <tag k="operator" v="Tehran Urban and Suburban Railway Company"/>
+  <tag k="public_transport" v="station"/>
+  <tag k="railway" v="station"/>
+  <tag k="station" v="subway"/>
+  <tag k="subway" v="yes"/>
+  <tag k="wikidata" v="Q2372815"/>
+ </node>
+ <relation id="7685444" visible="true" version="3" changeset="173189298" timestamp="2025-10-12T16:10:20Z" user="Nastaran_Sabouri" uid="10924444">
+  <member type="node" ref="13202066659" role=""/>
+  <member type="node" ref="660624968" role="stop"/>
+  <member type="node" ref="2203911616" role=""/>
+  <member type="node" ref="2203911624" role=""/>
+  <member type="node" ref="2203911488" role=""/>
+  <tag k="name" v="ایستگاه مترو فردوسی"/>
+  <tag k="name:en" v="Ferdowsi metro station"/>
+  <tag k="public_transport" v="stop_area"/>
+  <tag k="type" v="public_transport"/>
+ </relation>
+</osm>

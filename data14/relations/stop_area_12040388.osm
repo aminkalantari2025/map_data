@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2030408 spike-07.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="3815454729" visible="true" version="11" changeset="187982097" timestamp="2026-08-25T10:50:04Z" user="Nastaran_Sabouri" uid="10924444" lat="35.6824470" lon="51.4468296">
+  <tag k="name" v="ایستگاه مترو امیرکبیر"/>
+  <tag k="name:ar" v="امیر کبیر"/>
+  <tag k="name:en" v="Amir Kabir Metro Station"/>
+  <tag k="name:fa" v="امیرکبیر"/>
+  <tag k="name:hi" v="अमीर कबीर"/>
+  <tag k="name:ml" v="അമീർ കബീർ"/>
+  <tag k="public_transport" v="stop_position"/>
+  <tag k="railway" v="stop"/>
+  <tag k="subway" v="yes"/>
+ </node>
+ <node id="8243426038" visible="true" version="7" changeset="187982097" timestamp="2026-08-25T10:50:04Z" user="Nastaran_Sabouri" uid="10924444" lat="35.6825596" lon="51.4468691">
+  <tag k="addr:city" v="تهران"/>
+  <tag k="addr:street" v="هفده شهریور"/>
+  <tag k="internet_access" v="no"/>
+  <tag k="name" v="ایستگاه مترو امیرکبیر"/>
+  <tag k="name:ar" v="امیر کبیر"/>
+  <tag k="name:en" v="Amir Kabir Metro Station"/>
+  <tag k="name:fa" v="امیرکبیر"/>
+  <tag k="name:hi" v="अमीर कबीर"/>
+  <tag k="name:ml" v="അമീർ കബീർ"/>
+  <tag k="network" v="متروی تهران"/>
+  <tag k="network:wikidata" v="Q714823"/>
+  <tag k="operator" v="Tehran Urban and Suburban Railway Company"/>
+  <tag k="public_transport" v="station"/>
+  <tag k="railway" v="station"/>
+  <tag k="station" v="subway"/>
+  <tag k="subway" v="yes"/>
+  <tag k="wikidata" v="Q104579528"/>
+  <tag k="wikipedia" v="fa:ایستگاه متروی امیرکبیر (تهران)"/>
+ </node>
+ <node id="13229680791" visible="true" version="1" changeset="173209347" timestamp="2025-10-13T06:13:54Z" user="Elhamn1992" uid="15022952" lat="35.6823678" lon="51.4469697">
+  <tag k="name" v="امیر کبیر"/>
+  <tag k="name:en" v="Amir Kabir"/>
+  <tag k="railway" v="subway_entrance"/>
+ </node>
+ <relation id="12040388" visible="true" version="2" changeset="173209347" timestamp="2025-10-13T06:13:54Z" user="Elhamn1992" uid="15022952">
+  <member type="node" ref="13229680791" role=""/>
+  <member type="node" ref="8243426038" role=""/>
+  <member type="node" ref="3815454729" role="stop"/>
+  <tag k="name" v="ایستگاه مترو امیر کبیر"/>
+  <tag k="name:en" v="Amir Kabir Metro Station"/>
+  <tag k="public_transport" v="stop_area"/>
+  <tag k="type" v="public_transport"/>
+ </relation>
+</osm>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2066669 spike-07.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="4553591969" visible="true" version="8" changeset="173179764" timestamp="2025-10-12T13:00:18Z" user="f_kia" uid="15483956" lat="35.7004955" lon="51.3560129">
+  <tag k="name" v="دکتر حبیب اله"/>
+  <tag k="name:en" v="Doctor Habib-o-llah"/>
+  <tag k="railway" v="subway_entrance"/>
+ </node>
+ <node id="4558309639" visible="true" version="18" changeset="186757676" timestamp="2026-08-01T11:18:24Z" user="Gitasaleh Virast" uid="22419583" lat="35.7002963" lon="51.3560391">
+  <tag k="name" v="دکتر حبیب اله"/>
+  <tag k="name:ar" v="الدكتور حبيب الله"/>
+  <tag k="name:en" v="Doctor Habib-o-llah"/>
+  <tag k="name:fa" v="دکتر حبیب اله"/>
+  <tag k="name:hi" v="डॉक्टर हबीबुल्ला"/>
+  <tag k="name:ml" v="ഡോക്ടർ ഹബീബൊള്ള"/>
+  <tag k="public_transport" v="stop_position"/>
+  <tag k="railway" v="stop"/>
+  <tag k="subway" v="yes"/>
+ </node>
+ <node id="14065977511" visible="true" version="1" changeset="186757676" timestamp="2026-08-01T11:18:24Z" user="Gitasaleh Virast" uid="22419583" lat="35.7003030" lon="51.3560371">
+  <tag k="addr:city" v="تهران"/>
+  <tag k="addr:street" v="خیابان آزادی"/>
+  <tag k="internet_access" v="no"/>
+  <tag k="name" v="دکتر حبیب اله"/>
+  <tag k="name:ar" v="الدكتور حبيب الله"/>
+  <tag k="name:en" v="Doctor Habib-o-llah"/>
+  <tag k="name:fa" v="دکتر حبیب اله"/>
+  <tag k="name:hi" v="डॉक्टर हबीबुल्ला"/>
+  <tag k="name:ml" v="ഡോക്ടർ ഹബീബൊള്ള"/>
+  <tag k="network" v="متروی تهران"/>
+  <tag k="network:wikidata" v="Q714823"/>
+  <tag k="operator" v="Tehran Urban and Suburban Railway Company"/>
+  <tag k="public_transport" v="station"/>
+  <tag k="railway" v="station"/>
+  <tag k="station" v="subway"/>
+  <tag k="subway" v="yes"/>
+  <tag k="wikidata" v="Q5882449"/>
+  <tag k="wikipedia" v="fa:ایستگاه متروی دکتر حبیب‌الله"/>
+ </node>
+ <relation id="7685440" visible="true" version="6" changeset="186757676" timestamp="2026-08-01T11:18:24Z" user="Gitasaleh Virast" uid="22419583">
+  <member type="node" ref="4558309639" role="stop"/>
+  <member type="node" ref="4553591969" role="entrance"/>
+  <member type="node" ref="14065977511" role="station"/>
+  <tag k="name" v="ایستگاه مترو دکتر حبیب اله"/>
+  <tag k="name:en" v="Doctor Habib-o-llah Metro Station"/>
+  <tag k="public_transport" v="stop_area"/>
+  <tag k="type" v="public_transport"/>
+ </relation>
+</osm>

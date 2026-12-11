@@ -1,0 +1,22 @@
+{
+ "district_km2": 24.2,
+ "building_ways_in_bbox": 2058,
+ "building_footprints_kept": 1536,
+ "building_ways_centroid_inside": 1533,
+ "building_ways_recovered_by_clipping": 3,
+ "building_ways_outside_district": 522,
+ "building_ways_not_closed": 0,
+ "building_parts": 0,
+ "building_nodes": 10,
+ "published_buildings": 1536,
+ "published_area_m2": 1092003,
+ "raw_area_m2": 1092015,
+ "footprint_share_pct": 4.51,
+ "buildings_per_km2": 63,
+ "named_buildings": 260,
+ "with_levels": 340,
+ "addresses": 117,
+ "addresses_ways_in_bbox": 2,
+ "addresses_from_ways_inside": 2,
+ "addresses_from_nodes_inside": 71
+}

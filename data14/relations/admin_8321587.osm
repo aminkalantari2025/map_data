@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2060184 spike-07.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="2999983142" visible="true" version="5" changeset="173139376" timestamp="2025-10-11T14:12:21Z" user="elsy1" uid="2038741" lat="35.6995196" lon="51.4480340"/>
+ <node id="4515294651" visible="true" version="1" changeset="43869592" timestamp="2016-11-22T12:35:37Z" user="Adib Yz" uid="4007601" lat="35.6955497" lon="51.4478366"/>
+ <node id="4515294669" visible="true" version="2" changeset="172667793" timestamp="2025-09-30T16:00:15Z" user="Smj7" uid="20896854" lat="35.6896650" lon="51.4473317"/>
+ <node id="5637866612" visible="true" version="2" changeset="65880552" timestamp="2018-12-30T05:54:16Z" user="Amin Saleh" uid="6270762" lat="35.6947891" lon="51.4521546">
+  <tag k="name" v="صفا"/>
+  <tag k="name:en" v="Safa"/>
+  <tag k="place" v="neighbourhood"/>
+ </node>
+ <node id="6105615232" visible="true" version="2" changeset="70377623" timestamp="2019-05-18T02:19:41Z" user="DharmaBum" uid="2886100" lat="35.6913183" lon="51.4571177"/>
+ <node id="6172363581" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:38Z" user="Amin Saleh" uid="6270762" lat="35.6899701" lon="51.4519544"/>
+ <node id="6172365210" visible="true" version="2" changeset="109542177" timestamp="2021-08-12T01:43:55Z" user="ali dini" uid="5864298" lat="35.6903358" lon="51.4571828"/>
+ <node id="6172365211" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:52:08Z" user="Amin Saleh" uid="6270762" lat="35.6919033" lon="51.4570883"/>
+ <node id="6172365212" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:52:08Z" user="Amin Saleh" uid="6270762" lat="35.6934151" lon="51.4568281"/>
+ <node id="6172365213" visible="true" version="2" changeset="84485786" timestamp="2020-05-01T17:43:20Z" user="ali dini" uid="5864298" lat="35.6951316" lon="51.4566753"/>
+ <node id="6172365218" visible="true" version="2" changeset="68923715" timestamp="2019-04-05T14:17:23Z" user="Iran Map  28" uid="9594251" lat="35.7000492" lon="51.4480938"/>
+ <node id="6172365219" visible="true" version="2" changeset="68923715" timestamp="2019-04-05T14:17:23Z" user="Iran Map  28" uid="9594251" lat="35.6996754" lon="51.4501695"/>
+ <node id="6172365220" visible="true" version="3" changeset="84485786" timestamp="2020-05-01T17:43:20Z" user="ali dini" uid="5864298" lat="35.6983325" lon="51.4571071"/>
+ <node id="11871387870" visible="true" version="1" changeset="150739355" timestamp="2024-05-01T08:53:01Z" user="Khashayarmhm" uid="16351944" lat="35.6915872" lon="51.4475143"/>
+ <way id="455077690" visible="true" version="8" changeset="150739355" timestamp="2024-05-01T08:53:01Z" user="Khashayarmhm" uid="16351944">
+  <nd ref="4515294669"/>
+  <nd ref="11871387870"/>
+  <nd ref="4515294651"/>
+  <nd ref="2999983142"/>
+  <nd ref="6172365218"/>
+  <tag k="admin_level" v="9"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="name" v="مرز مناطق شهرداری"/>
+ </way>
+ <way id="659256955" visible="true" version="4" changeset="80341735" timestamp="2020-01-31T00:59:46Z" user="OSMIran" uid="10314471">
+  <nd ref="6172363581"/>
+  <nd ref="4515294669"/>
+  <tag k="admin_level" v="9"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="name" v="مرز مناطق شهرداری"/>
+ </way>
+ <way id="659257220" visible="true" version="4" changeset="80341735" timestamp="2020-01-31T00:59:46Z" user="OSMIran" uid="10314471">
+  <nd ref="6172365210"/>
+  <nd ref="6172363581"/>
+  <tag k="admin_level" v="9"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="name" v="مرز مناطق شهرداری"/>
+ </way>
+ <way id="659257222" visible="true" version="4" changeset="80341653" timestamp="2020-01-31T00:51:00Z" user="OSMIran" uid="10314471">
+  <nd ref="6172365220"/>
+  <nd ref="6172365219"/>
+  <nd ref="6172365218"/>
+  <tag k="admin_level" v="11"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="name" v="مرز محله"/>
+ </way>
+ <way id="659257296" visible="true" version="4" changeset="80341653" timestamp="2020-01-31T00:51:07Z" user="OSMIran" uid="10314471">
+  <nd ref="6172365220"/>
+  <nd ref="6172365213"/>
+  <nd ref="6172365212"/>
+  <nd ref="6172365211"/>
+  <nd ref="6105615232"/>
+  <nd ref="6172365210"/>
+  <tag k="admin_level" v="11"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="name" v="مرز محله"/>
+ </way>
+ <relation id="8321587" visible="true" version="5" changeset="80341653" timestamp="2020-01-31T00:51:07Z" user="OSMIran" uid="10314471">
+  <member type="node" ref="5637866612" role="admin_centre"/>
+  <member type="way" ref="659257296" role="outer"/>
+  <member type="way" ref="659257220" role="outer"/>
+  <member type="way" ref="659256955" role="outer"/>
+  <member type="way" ref="455077690" role="outer"/>
+  <member type="way" ref="659257222" role="outer"/>
+  <tag k="admin_level" v="11"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="is_in:city" v="تهران"/>
+  <tag k="name" v="صفا"/>
+  <tag k="name:en" v="Safa"/>
+  <tag k="place" v="neighbourhood"/>
+  <tag k="type" v="boundary"/>
+ </relation>
+</osm>

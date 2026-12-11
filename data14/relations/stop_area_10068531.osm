@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2006964 spike-07.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <relation id="7685436" visible="true" version="8" changeset="186805481" timestamp="2026-08-02T11:41:08Z" user="Gitasaleh Virast" uid="22419583">
+  <member type="node" ref="13426743990" role=""/>
+  <member type="node" ref="13426743991" role="stop"/>
+  <member type="node" ref="13426456063" role="entrance"/>
+  <member type="node" ref="13426501908" role="entrance"/>
+  <member type="node" ref="6818484835" role="entrance"/>
+  <tag k="description" v="Line 6 station"/>
+  <tag k="name" v="ایستگاه متروی امام حسین"/>
+  <tag k="name:en" v="Emam Hossein Metro Station"/>
+  <tag k="public_transport" v="stop_area"/>
+  <tag k="type" v="public_transport"/>
+ </relation>
+ <relation id="10068531" visible="true" version="3" changeset="176746589" timestamp="2026-01-02T14:38:57Z" user="Claudius Henrichs" uid="18069">
+  <member type="relation" ref="7685436" role=""/>
+  <member type="relation" ref="20039846" role=""/>
+  <tag k="name" v="امام حسین"/>
+  <tag k="name:en" v="Emam Hossein"/>
+  <tag k="public_transport" v="stop_area_group"/>
+  <tag k="type" v="public_transport"/>
+ </relation>
+ <relation id="20039846" visible="true" version="2" changeset="186805481" timestamp="2026-08-02T11:41:08Z" user="Gitasaleh Virast" uid="22419583">
+  <member type="node" ref="13426743990" role=""/>
+  <member type="node" ref="660628277" role="stop"/>
+  <member type="node" ref="13426456063" role="entrance"/>
+  <member type="node" ref="13426501908" role="entrance"/>
+  <member type="node" ref="6818484835" role="entrance"/>
+  <member type="node" ref="14068031448" role="stop"/>
+  <tag k="description" v="Line 2 station"/>
+  <tag k="name" v="ایستگاه متروی امام حسین"/>
+  <tag k="name:en" v="Emam Hossein Metro Station"/>
+  <tag k="public_transport" v="stop_area"/>
+  <tag k="type" v="public_transport"/>
+ </relation>
+</osm>

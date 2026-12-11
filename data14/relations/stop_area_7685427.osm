@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2066669 spike-07.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="2169732971" visible="true" version="20" changeset="187981952" timestamp="2026-08-25T10:46:51Z" user="Nastaran_Sabouri" uid="10924444" lat="35.6904715" lon="51.4567977">
+  <tag k="addr:city" v="تهران"/>
+  <tag k="addr:street" v="پیروزی"/>
+  <tag k="alt_name" v="شیخ الرئیس"/>
+  <tag k="internet_access" v="no"/>
+  <tag k="name" v="ایستگاه مترو ابن سینا"/>
+  <tag k="name:ar" v="ابن سينا"/>
+  <tag k="name:en" v="Ebn-e Sina metro station"/>
+  <tag k="name:fa" v="ابن سینا"/>
+  <tag k="name:hi" v="इब्न सीना"/>
+  <tag k="name:ml" v="ഇബ്നു സീന"/>
+  <tag k="network" v="متروی تهران"/>
+  <tag k="network:wikidata" v="Q714823"/>
+  <tag k="operator" v="Tehran Urban and Suburban Railway Company"/>
+  <tag k="public_transport" v="station"/>
+  <tag k="railway" v="station"/>
+  <tag k="station" v="subway"/>
+  <tag k="subway" v="yes"/>
+  <tag k="wikidata" v="Q55639627"/>
+  <tag k="wikipedia" v="fa:ایستگاه متروی ابن‌سینا"/>
+ </node>
+ <node id="2316962439" visible="true" version="16" changeset="173185380" timestamp="2025-10-12T14:53:52Z" user="Nastaran_Sabouri" uid="10924444" lat="35.6905879" lon="51.4566203">
+  <tag k="name" v="شمال شرقی"/>
+  <tag k="name:en" v="northeast"/>
+  <tag k="railway" v="subway_entrance"/>
+ </node>
+ <node id="9166566159" visible="true" version="2" changeset="173185380" timestamp="2025-10-12T14:53:52Z" user="Nastaran_Sabouri" uid="10924444" lat="35.6898012" lon="51.4566397">
+  <tag k="name" v="جنوب شرقی"/>
+  <tag k="name:en" v="southeast"/>
+  <tag k="railway" v="subway_entrance"/>
+ </node>
+ <node id="14075125226" visible="true" version="2" changeset="187981952" timestamp="2026-08-25T10:46:51Z" user="Nastaran_Sabouri" uid="10924444" lat="35.6904567" lon="51.4568004">
+  <tag k="alt_name" v="شیخ الرئیس"/>
+  <tag k="name" v="ایستگاه مترو ابن سینا"/>
+  <tag k="name:ar" v="ابن سينا"/>
+  <tag k="name:en" v="Ebn-e Sina metro station"/>
+  <tag k="name:fa" v="ابن سینا"/>
+  <tag k="name:hi" v="इब्न सीना"/>
+  <tag k="name:ml" v="ഇബ്നു സീന"/>
+  <tag k="public_transport" v="stop_position"/>
+  <tag k="railway" v="stop"/>
+  <tag k="subway" v="yes"/>
+ </node>
+ <relation id="7685427" visible="true" version="5" changeset="186989066" timestamp="2026-08-05T16:25:11Z" user="Gitasaleh Virast" uid="22419583">
+  <member type="node" ref="2169732971" role="station"/>
+  <member type="node" ref="2316962439" role=""/>
+  <member type="node" ref="9166566159" role=""/>
+  <member type="node" ref="14075125226" role="stop"/>
+  <tag k="name" v="ایستگاه مترو ابن سینا"/>
+  <tag k="name:en" v="Ebne Sina metro station"/>
+  <tag k="public_transport" v="stop_area"/>
+  <tag k="type" v="public_transport"/>
+ </relation>
+</osm>

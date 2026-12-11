@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (1952386 spike-07.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="3906462151" visible="true" version="16" changeset="188486917" timestamp="2026-09-03T17:46:17Z" user="Gitasaleh Virast" uid="22419583" lat="35.7015461" lon="51.4202190">
+  <tag k="bench" v="yes"/>
+  <tag k="bus" v="yes"/>
+  <tag k="check_date:shelter" v="2025-05-05"/>
+  <tag k="highway" v="bus_stop"/>
+  <tag k="name" v="فردوسی شرقی"/>
+  <tag k="name:en" v="East Ferdowsi"/>
+  <tag k="public_transport" v="platform"/>
+  <tag k="ref" v="3381"/>
+  <tag k="shelter" v="yes"/>
+  <tag k="tactile_paving" v="no"/>
+ </node>
+ <node id="14145031788" visible="true" version="1" changeset="188486917" timestamp="2026-09-03T17:46:17Z" user="Gitasaleh Virast" uid="22419583" lat="35.7015672" lon="51.4201878">
+  <tag k="bus" v="yes"/>
+  <tag k="name" v="فردوسی شرقی"/>
+  <tag k="public_transport" v="stop_position"/>
+  <tag k="subway" v="yes"/>
+ </node>
+ <node id="14145031789" visible="true" version="1" changeset="188486917" timestamp="2026-09-03T17:46:17Z" user="Gitasaleh Virast" uid="22419583" lat="35.7015707" lon="51.4204979"/>
+ <node id="14145031790" visible="true" version="1" changeset="188486917" timestamp="2026-09-03T17:46:17Z" user="Gitasaleh Virast" uid="22419583" lat="35.7015475" lon="51.4205003"/>
+ <node id="14145031791" visible="true" version="1" changeset="188486917" timestamp="2026-09-03T17:46:17Z" user="Gitasaleh Virast" uid="22419583" lat="35.7015346" lon="51.4198742"/>
+ <node id="14145031792" visible="true" version="1" changeset="188486917" timestamp="2026-09-03T17:46:17Z" user="Gitasaleh Virast" uid="22419583" lat="35.7015579" lon="51.4198743"/>
+ <way id="1554835320" visible="true" version="1" changeset="188486917" timestamp="2026-09-03T17:46:17Z" user="Gitasaleh Virast" uid="22419583">
+  <nd ref="14145031792"/>
+  <nd ref="14145031791"/>
+  <nd ref="14145031790"/>
+  <nd ref="14145031789"/>
+  <nd ref="14145031792"/>
+  <tag k="public_transport" v="platform"/>
+ </way>
+ <relation id="21322413" visible="true" version="1" changeset="188486917" timestamp="2026-09-03T17:46:17Z" user="Gitasaleh Virast" uid="22419583">
+  <member type="way" ref="1554835320" role="platform"/>
+  <member type="node" ref="3906462151" role="platform"/>
+  <member type="node" ref="14145031788" role="stop"/>
+  <tag k="name" v="فردوسی شرقی"/>
+  <tag k="public_transport" v="stop_area"/>
+  <tag k="type" v="public_transport"/>
+ </relation>
+</osm>

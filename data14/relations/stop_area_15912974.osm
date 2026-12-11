@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2050071 spike-07.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="3784648871" visible="true" version="16" changeset="188005180" timestamp="2026-08-25T18:15:55Z" user="Gitasaleh Virast" uid="22419583" lat="35.6692170" lon="51.4722000">
+  <tag k="name" v="ایستگاه مترو آهنگ"/>
+  <tag k="name:ar" v="آهنغ"/>
+  <tag k="name:en" v="Ahang metro station"/>
+  <tag k="name:fa" v="آهنگ"/>
+  <tag k="name:hi" v="आहंग"/>
+  <tag k="name:ml" v="ആഹംഗ്"/>
+  <tag k="public_transport" v="stop_position"/>
+  <tag k="railway" v="stop"/>
+  <tag k="subway" v="yes"/>
+ </node>
+ <node id="9266851430" visible="true" version="3" changeset="173113693" timestamp="2025-10-10T21:20:16Z" user="Nastaran_Sabouri" uid="10924444" lat="35.6693123" lon="51.4737026">
+  <tag k="name" v="آهنگ"/>
+  <tag k="name:en" v="Ahang"/>
+  <tag k="railway" v="subway_entrance"/>
+ </node>
+ <node id="14075125225" visible="true" version="4" changeset="188005180" timestamp="2026-08-25T18:15:55Z" user="Gitasaleh Virast" uid="22419583" lat="35.6692338" lon="51.4721700">
+  <tag k="addr:city" v="تهران"/>
+  <tag k="addr:street" v="بزرگراه محلاتی"/>
+  <tag k="internet_access" v="no"/>
+  <tag k="name" v="ایستگاه مترو آهنگ"/>
+  <tag k="name:ar" v="آهنغ"/>
+  <tag k="name:en" v="Ahang metro station"/>
+  <tag k="name:fa" v="آهنگ"/>
+  <tag k="name:hi" v="आहंग"/>
+  <tag k="name:ml" v="ആഹംഗ്"/>
+  <tag k="network" v="متروی تهران"/>
+  <tag k="network:wikidata" v="Q714823"/>
+  <tag k="operator" v="Tehran Urban and Suburban Railway Company"/>
+  <tag k="public_transport" v="station"/>
+  <tag k="railway" v="station"/>
+  <tag k="station" v="subway"/>
+  <tag k="subway" v="yes"/>
+  <tag k="wikidata" v="Q109548297"/>
+  <tag k="wikipedia" v="fa:ایستگاه متروی آهنگ"/>
+ </node>
+ <relation id="15912974" visible="true" version="4" changeset="186989066" timestamp="2026-08-05T16:25:11Z" user="Gitasaleh Virast" uid="22419583">
+  <member type="node" ref="3784648871" role="stop"/>
+  <member type="node" ref="9266851430" role=""/>
+  <member type="node" ref="14075125225" role="station"/>
+  <tag k="name" v="ایستگاه مترو آهنگ"/>
+  <tag k="name:en" v="Ahang metro station"/>
+  <tag k="public_transport" v="stop_area"/>
+  <tag k="type" v="public_transport"/>
+ </relation>
+</osm>

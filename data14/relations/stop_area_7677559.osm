@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2066652 spike-07.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="2169732950" visible="true" version="19" changeset="186757676" timestamp="2026-08-01T11:18:24Z" user="Gitasaleh Virast" uid="22419583" lat="35.6997500" lon="51.3325863">
+  <tag k="name" v="میدان آزادی"/>
+  <tag k="name:ar" v="ساحة آزادي"/>
+  <tag k="name:en" v="Meydan-e Azadi"/>
+  <tag k="name:fa" v="میدان آزادی"/>
+  <tag k="name:hi" v="आज़ादी मैदान"/>
+  <tag k="name:ml" v="മെയ്ദാനെ ആസാദി"/>
+  <tag k="public_transport" v="stop_position"/>
+  <tag k="railway" v="stop"/>
+  <tag k="subway" v="yes"/>
+ </node>
+ <node id="3870176576" visible="true" version="11" changeset="173178727" timestamp="2025-10-12T12:42:10Z" user="f_kia" uid="15483956" lat="35.7011852" lon="51.3334550">
+  <tag k="name" v="شمال غربی"/>
+  <tag k="name:en" v="North West"/>
+  <tag k="railway" v="subway_entrance"/>
+ </node>
+ <node id="5186234550" visible="true" version="15" changeset="186757676" timestamp="2026-08-01T11:18:24Z" user="Gitasaleh Virast" uid="22419583" lat="35.6999026" lon="51.3328335">
+  <tag k="addr:city" v="تهران"/>
+  <tag k="addr:street" v="زیر گذر شهید لشگری"/>
+  <tag k="internet_access" v="no"/>
+  <tag k="name" v="میدان آزادی"/>
+  <tag k="name:ar" v="ساحة آزادي"/>
+  <tag k="name:en" v="Meydan-e Azadi"/>
+  <tag k="name:fa" v="میدان آزادی"/>
+  <tag k="name:hi" v="आज़ादी मैदान"/>
+  <tag k="name:ml" v="മെയ്ദാനെ ആസാദി"/>
+  <tag k="network" v="متروی تهران"/>
+  <tag k="network:wikidata" v="Q714823"/>
+  <tag k="operator" v="Tehran Urban and Suburban Railway Company"/>
+  <tag k="public_transport" v="station"/>
+  <tag k="railway" v="station"/>
+  <tag k="station" v="subway"/>
+  <tag k="subway" v="yes"/>
+  <tag k="wikidata" v="Q6534346"/>
+  <tag k="wikipedia" v="fa:ایستگاه متروی میدان آزادی"/>
+ </node>
+ <node id="5211274175" visible="true" version="7" changeset="173178727" timestamp="2025-10-12T12:42:10Z" user="f_kia" uid="15483956" lat="35.6993314" lon="51.3338788">
+  <tag k="name" v="لشگری جنوب"/>
+  <tag k="name:en" v="Lashgari South"/>
+  <tag k="railway" v="subway_entrance"/>
+ </node>
+ <node id="6090395289" visible="true" version="3" changeset="173178727" timestamp="2025-10-12T12:42:10Z" user="f_kia" uid="15483956" lat="35.7002353" lon="51.3326191">
+  <tag k="name" v="لشگری شمال"/>
+  <tag k="name:en" v="Lashgari North"/>
+  <tag k="railway" v="subway_entrance"/>
+ </node>
+ <relation id="7677559" visible="true" version="9" changeset="173178957" timestamp="2025-10-12T12:46:15Z" user="f_kia" uid="15483956">
+  <member type="node" ref="5186234550" role="station"/>
+  <member type="node" ref="2169732950" role="stop"/>
+  <member type="node" ref="3870176576" role="entrance"/>
+  <member type="node" ref="5211274175" role="entrance"/>
+  <member type="node" ref="6090395289" role="entrance"/>
+  <tag k="name" v="ایستگاه مترو میدان آزادی"/>
+  <tag k="name:en" v="Meydan-e Azadi Metro Station"/>
+  <tag k="public_transport" v="stop_area"/>
+  <tag k="type" v="public_transport"/>
+ </relation>
+</osm>

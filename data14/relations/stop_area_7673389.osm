@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2066652 spike-07.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="3930789262" visible="true" version="13" changeset="186757676" timestamp="2026-08-01T11:18:24Z" user="Gitasaleh Virast" uid="22419583" lat="35.6995402" lon="51.3221163">
+  <tag k="name" v="بیمه"/>
+  <tag k="name:ar" v="بيمه"/>
+  <tag k="name:en" v="Bimeh"/>
+  <tag k="name:fa" v="بیمه"/>
+  <tag k="name:hi" v="बीमा"/>
+  <tag k="name:ml" v="ബീമെ"/>
+  <tag k="public_transport" v="stop_position"/>
+  <tag k="railway" v="stop"/>
+  <tag k="subway" v="yes"/>
+ </node>
+ <node id="4155885934" visible="true" version="8" changeset="173175536" timestamp="2025-10-12T11:32:19Z" user="f_kia" uid="15483956" lat="35.6997318" lon="51.3201514">
+  <tag k="name" v="شمالی"/>
+  <tag k="name:en" v="North"/>
+  <tag k="railway" v="subway_entrance"/>
+  <tag k="wheelchair" v="yes"/>
+ </node>
+ <node id="5183520307" visible="true" version="14" changeset="186757676" timestamp="2026-08-01T11:18:24Z" user="Gitasaleh Virast" uid="22419583" lat="35.6995082" lon="51.3222062">
+  <tag k="addr:city" v="شهر تهران"/>
+  <tag k="addr:street" v="بزرگراه لشگری"/>
+  <tag k="internet_access" v="no"/>
+  <tag k="name" v="بیمه"/>
+  <tag k="name:ar" v="بيمه"/>
+  <tag k="name:en" v="Bimeh"/>
+  <tag k="name:fa" v="بیمه"/>
+  <tag k="name:hi" v="बीमा"/>
+  <tag k="name:ml" v="ബീമെ"/>
+  <tag k="network" v="متروی تهران"/>
+  <tag k="network:wikidata" v="Q714823"/>
+  <tag k="operator" v="Tehran Urban and Suburban Railway Company"/>
+  <tag k="public_transport" v="station"/>
+  <tag k="railway" v="station"/>
+  <tag k="station" v="subway"/>
+  <tag k="subway" v="yes"/>
+  <tag k="wikidata" v="Q23962380"/>
+  <tag k="wikipedia" v="fa:ایستگاه متروی بیمه"/>
+ </node>
+ <node id="5211274170" visible="true" version="5" changeset="173175536" timestamp="2025-10-12T11:32:19Z" user="f_kia" uid="15483956" lat="35.6990443" lon="51.3201810">
+  <tag k="name" v="جنوبی"/>
+  <tag k="name:en" v="South"/>
+  <tag k="railway" v="subway_entrance"/>
+  <tag k="wheelchair" v="limited"/>
+ </node>
+ <node id="11417054144" visible="true" version="3" changeset="186757676" timestamp="2026-08-01T11:18:24Z" user="Gitasaleh Virast" uid="22419583" lat="35.6995040" lon="51.3221135">
+  <tag k="name" v="بیمه"/>
+  <tag k="name:ar" v="بيمه"/>
+  <tag k="name:en" v="Bimeh"/>
+  <tag k="name:fa" v="بیمه"/>
+  <tag k="name:hi" v="बीमा"/>
+  <tag k="name:ml" v="ബീമെ"/>
+  <tag k="public_transport" v="stop_position"/>
+  <tag k="railway" v="stop"/>
+  <tag k="subway" v="yes"/>
+ </node>
+ <node id="11417054145" visible="true" version="3" changeset="186757676" timestamp="2026-08-01T11:18:24Z" user="Gitasaleh Virast" uid="22419583" lat="35.6995125" lon="51.3220910">
+  <tag k="name" v="بیمه"/>
+  <tag k="name:ar" v="بيمه"/>
+  <tag k="name:en" v="Bimeh"/>
+  <tag k="name:fa" v="بیمه"/>
+  <tag k="name:hi" v="बीमा"/>
+  <tag k="name:ml" v="ബീമെ"/>
+  <tag k="public_transport" v="stop_position"/>
+  <tag k="railway" v="stop"/>
+  <tag k="subway" v="yes"/>
+ </node>
+ <relation id="7673389" visible="true" version="4" changeset="173175344" timestamp="2025-10-12T11:28:27Z" user="f_kia" uid="15483956">
+  <member type="node" ref="5183520307" role="station"/>
+  <member type="node" ref="3930789262" role="stop"/>
+  <member type="node" ref="11417054144" role="stop"/>
+  <member type="node" ref="11417054145" role="stop"/>
+  <member type="node" ref="4155885934" role="entrance"/>
+  <member type="node" ref="5211274170" role="entrance"/>
+  <tag k="name" v="ایستگاه مترو بیمه"/>
+  <tag k="name:en" v="Bimeh Metro Station"/>
+  <tag k="public_transport" v="stop_area"/>
+  <tag k="type" v="public_transport"/>
+ </relation>
+</osm>

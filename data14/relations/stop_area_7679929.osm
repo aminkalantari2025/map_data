@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2066675 spike-07.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="4219248422" visible="true" version="3" changeset="173003195" timestamp="2025-10-08T12:49:02Z" user="Elhamn1992" uid="15022952" lat="35.7014676" lon="51.4257538">
+  <tag k="name" v="جنوبی"/>
+  <tag k="name:en" v="Southern"/>
+  <tag k="railway" v="subway_entrance"/>
+ </node>
+ <node id="4219248423" visible="true" version="7" changeset="192792099" timestamp="2026-12-03T11:28:08Z" user="Mostafa Ahangarha" uid="3800783" lat="35.7017707" lon="51.4256948">
+  <tag k="name" v="شمال غربی"/>
+  <tag k="name:en" v="Northwest"/>
+  <tag k="railway" v="subway_entrance"/>
+  <tag k="wheelchair" v="no"/>
+ </node>
+ <node id="5188247275" visible="true" version="13" changeset="186640009" timestamp="2026-07-30T11:56:10Z" user="Gitasaleh Virast" uid="22419583" lat="35.7015783" lon="51.4260210">
+  <tag k="addr:city" v="تهران"/>
+  <tag k="addr:street" v="انقلاب اسلامی"/>
+  <tag k="internet_access" v="no"/>
+  <tag k="name" v="دروازه دولت"/>
+  <tag k="name:ar" v="بوابة الحكومة"/>
+  <tag k="name:en" v="Darvazeh Dowlat"/>
+  <tag k="name:fa" v="دروازه دولت"/>
+  <tag k="name:hi" v="दरवाज़ा दौलत"/>
+  <tag k="name:ml" v="ദർവാസെ ദൗലത്ത്"/>
+  <tag k="network" v="متروی تهران"/>
+  <tag k="network:wikidata" v="Q714823"/>
+  <tag k="operator" v="Tehran Urban and Suburban Railway Company"/>
+  <tag k="public_transport" v="station"/>
+  <tag k="railway" v="station"/>
+  <tag k="station" v="subway"/>
+  <tag k="subway" v="yes"/>
+  <tag k="wikidata" v="Q2372159"/>
+  <tag k="wikipedia" v="fa:ایستگاه متروی دروازه دولت"/>
+ </node>
+ <node id="5188247276" visible="true" version="4" changeset="186640009" timestamp="2026-07-30T11:56:10Z" user="Gitasaleh Virast" uid="22419583" lat="35.7015620" lon="51.4260048">
+  <tag k="name" v="دروازه دولت"/>
+  <tag k="name:ar" v="بوابة الحكومة"/>
+  <tag k="name:en" v="Darvazeh Dowlat"/>
+  <tag k="name:fa" v="دروازه دولت"/>
+  <tag k="name:hi" v="दरवाज़ा दौलत"/>
+  <tag k="name:ml" v="ദർവാസെ ദൗലത്ത്"/>
+  <tag k="public_transport" v="stop_position"/>
+  <tag k="railway" v="stop"/>
+  <tag k="subway" v="yes"/>
+ </node>
+ <node id="13202636300" visible="true" version="1" changeset="173003195" timestamp="2025-10-08T12:49:02Z" user="Elhamn1992" uid="15022952" lat="35.7018677" lon="51.4264467">
+  <tag k="name" v="شمال شرقی"/>
+  <tag k="name:en" v="Northeast"/>
+  <tag k="railway" v="subway_entrance"/>
+ </node>
+ <relation id="7679929" visible="true" version="4" changeset="173186068" timestamp="2025-10-12T15:08:20Z" user="Nastaran_Sabouri" uid="10924444">
+  <member type="node" ref="5188247276" role="stop"/>
+  <member type="node" ref="5188247275" role=""/>
+  <member type="node" ref="13202636300" role=""/>
+  <member type="node" ref="4219248422" role=""/>
+  <member type="node" ref="4219248423" role=""/>
+  <tag k="name" v="ایستگاه مترو دروازه دولت"/>
+  <tag k="name:en" v="Darvazeh Dowlat Metro Station"/>
+  <tag k="public_transport" v="stop_area"/>
+  <tag k="type" v="public_transport"/>
+ </relation>
+</osm>

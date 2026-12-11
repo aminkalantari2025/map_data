@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2066674 spike-07.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="3815454726" visible="true" version="7" changeset="187877150" timestamp="2026-08-23T09:45:05Z" user="ChrissW-R1" uid="251543" lat="35.6687142" lon="51.4458510">
+  <tag k="construction:public_transport" v="stop_position"/>
+  <tag k="construction:railway" v="stop"/>
+  <tag k="name" v="شهدای هفده شهریور"/>
+  <tag k="name:ar" v="شهداء الثامن من سبتمبر"/>
+  <tag k="name:en" v="Shohada-ye Hefdah-e Shahrivar"/>
+  <tag k="name:fa" v="شهدای هفده شهریور"/>
+  <tag k="name:hi" v="शुहदा-ये हेफ़दहे शहरिवर"/>
+  <tag k="name:ml" v="ഷൊഹദായെ ഹെഫ്ദഹെ ഷഹറീവർ"/>
+  <tag k="proposed" v="station"/>
+  <tag k="railway" v="proposed"/>
+  <tag k="station" v="subway"/>
+  <tag k="subway" v="yes"/>
+ </node>
+ <node id="13207638758" visible="true" version="1" changeset="173112801" timestamp="2025-10-10T20:49:31Z" user="Nastaran_Sabouri" uid="10924444" lat="35.6685845" lon="51.4456098">
+  <tag k="name" v="شمال غربی"/>
+  <tag k="name:en" v="northwest"/>
+  <tag k="railway" v="subway_entrance"/>
+ </node>
+ <node id="13284688255" visible="true" version="4" changeset="186634513" timestamp="2026-07-30T10:04:04Z" user="Gitasaleh Virast" uid="22419583" lat="35.6684763" lon="51.4457800">
+  <tag k="addr:city" v="شهر تهران"/>
+  <tag k="addr:street" v="هفده شهریور"/>
+  <tag k="internet_access" v="no"/>
+  <tag k="name" v="شهدای هفده شهریور"/>
+  <tag k="name:ar" v="شهداء الثامن من سبتمبر"/>
+  <tag k="name:en" v="Shohada-ye Hefdah-e Shahrivar"/>
+  <tag k="name:fa" v="شهدای هفده شهریور"/>
+  <tag k="name:hi" v="शुहदा-ये हेफ़दहे शहरिवर"/>
+  <tag k="name:ml" v="ഷൊഹദായെ ഹെഫ്ദഹെ ഷഹറീവർ"/>
+  <tag k="network" v="متروی تهران"/>
+  <tag k="network:wikidata" v="Q714823"/>
+  <tag k="operator" v="Tehran Urban and Suburban Railway Company"/>
+  <tag k="public_transport" v="station"/>
+  <tag k="railway" v="station"/>
+  <tag k="station" v="subway"/>
+  <tag k="subway" v="yes"/>
+  <tag k="wikidata" v="Q123097286"/>
+  <tag k="wikipedia" v="fa:ایستگاه متروی شهدای هفده شهریور"/>
+ </node>
+ <relation id="19798578" visible="true" version="1" changeset="174275890" timestamp="2025-11-06T08:43:28Z" user="Claudius Henrichs" uid="18069">
+  <member type="node" ref="13284688255" role=""/>
+  <member type="node" ref="3815454726" role=""/>
+  <member type="node" ref="13207638758" role=""/>
+  <tag k="description" v="Line 6 station"/>
+  <tag k="name" v="ایستگاه مترو شهدای هفده شهریور"/>
+  <tag k="name:en" v="Shohada-ye Hefdah-e Shahrivar"/>
+  <tag k="public_transport" v="stop_area"/>
+  <tag k="type" v="public_transport"/>
+ </relation>
+</osm>

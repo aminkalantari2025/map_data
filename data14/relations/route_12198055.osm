@@ -1,0 +1,1586 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2060186 spike-07.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="26460110" visible="true" version="6" changeset="42879891" timestamp="2016-10-13T19:42:13Z" user="Khalil Laleh" uid="4449060" lat="35.7157909" lon="51.4909333"/>
+ <node id="26460114" visible="true" version="7" changeset="46387128" timestamp="2017-02-25T08:15:08Z" user="Mehdikhodadadi" uid="3575013" lat="35.7147835" lon="51.4906637"/>
+ <node id="26460117" visible="true" version="13" changeset="42879891" timestamp="2016-10-13T19:42:13Z" user="Khalil Laleh" uid="4449060" lat="35.7175376" lon="51.4913699"/>
+ <node id="26460121" visible="true" version="12" changeset="42879891" timestamp="2016-10-13T19:42:13Z" user="Khalil Laleh" uid="4449060" lat="35.7196420" lon="51.4917915"/>
+ <node id="26460128" visible="true" version="17" changeset="42879891" timestamp="2016-10-13T19:42:13Z" user="Khalil Laleh" uid="4449060" lat="35.7266480" lon="51.4931272"/>
+ <node id="86945623" visible="true" version="13" changeset="42879891" timestamp="2016-10-13T19:43:17Z" user="Khalil Laleh" uid="4449060" lat="35.7260483" lon="51.4930138"/>
+ <node id="91574233" visible="true" version="8" changeset="42879891" timestamp="2016-10-13T19:43:17Z" user="Khalil Laleh" uid="4449060" lat="35.7245262" lon="51.4927147"/>
+ <node id="371079195" visible="true" version="6" changeset="42879891" timestamp="2016-10-13T19:46:55Z" user="Khalil Laleh" uid="4449060" lat="35.7210114" lon="51.4919772"/>
+ <node id="371084141" visible="true" version="10" changeset="42879891" timestamp="2016-10-13T19:46:55Z" user="Khalil Laleh" uid="4449060" lat="35.7307971" lon="51.4942352"/>
+ <node id="371236645" visible="true" version="10" changeset="42879891" timestamp="2016-10-13T19:46:56Z" user="Khalil Laleh" uid="4449060" lat="35.7354843" lon="51.4962427"/>
+ <node id="371237011" visible="true" version="7" changeset="146143281" timestamp="2024-01-11T13:28:12Z" user="elsy1" uid="2038741" lat="35.7353168" lon="51.4975046"/>
+ <node id="371237051" visible="true" version="6" changeset="42879891" timestamp="2016-10-13T19:46:56Z" user="Khalil Laleh" uid="4449060" lat="35.7352107" lon="51.4983558"/>
+ <node id="371237238" visible="true" version="5" changeset="42879891" timestamp="2016-10-13T19:46:57Z" user="Khalil Laleh" uid="4449060" lat="35.7351095" lon="51.4991740"/>
+ <node id="424091795" visible="true" version="3" changeset="42879891" timestamp="2016-10-13T19:47:56Z" user="Khalil Laleh" uid="4449060" lat="35.7281690" lon="51.4934452"/>
+ <node id="424099515" visible="true" version="5" changeset="142273575" timestamp="2023-10-07T15:15:57Z" user="shokrian" uid="3790533" lat="35.7345128" lon="51.5036168"/>
+ <node id="424121054" visible="true" version="7" changeset="57170537" timestamp="2018-03-14T09:02:20Z" user="kiaraSh-Q" uid="2693232" lat="35.7131962" lon="51.4896416"/>
+ <node id="424121067" visible="true" version="7" changeset="57170537" timestamp="2018-03-14T09:02:21Z" user="kiaraSh-Q" uid="2693232" lat="35.7133697" lon="51.4901697"/>
+ <node id="433575224" visible="true" version="3" changeset="42879891" timestamp="2016-10-13T19:50:50Z" user="Khalil Laleh" uid="4449060" lat="35.7224652" lon="51.4922762"/>
+ <node id="440060869" visible="true" version="4" changeset="42879891" timestamp="2016-10-13T19:51:13Z" user="Khalil Laleh" uid="4449060" lat="35.7187063" lon="51.4916700"/>
+ <node id="600904755" visible="true" version="6" changeset="69528785" timestamp="2019-04-24T14:33:05Z" user="DharmaBum" uid="2886100" lat="35.6928986" lon="51.4949241"/>
+ <node id="600904756" visible="true" version="5" changeset="69526060" timestamp="2019-04-24T13:20:01Z" user="DharmaBum" uid="2886100" lat="35.6929987" lon="51.4948000"/>
+ <node id="600913051" visible="true" version="5" changeset="82016924" timestamp="2020-03-10T16:57:01Z" user="geo_roads" uid="6849512" lat="35.6828136" lon="51.4929213"/>
+ <node id="601488208" visible="true" version="3" changeset="42879891" timestamp="2016-10-13T19:53:54Z" user="Khalil Laleh" uid="4449060" lat="35.6958755" lon="51.4923413"/>
+ <node id="602146932" visible="true" version="3" changeset="42879891" timestamp="2016-10-13T19:53:58Z" user="Khalil Laleh" uid="4449060" lat="35.7035291" lon="51.4888156"/>
+ <node id="602146936" visible="true" version="3" changeset="146813634" timestamp="2024-01-29T09:51:38Z" user="elsy1" uid="2038741" lat="35.7028970" lon="51.4891068"/>
+ <node id="602146939" visible="true" version="2" changeset="42879891" timestamp="2016-10-13T19:53:58Z" user="Khalil Laleh" uid="4449060" lat="35.7047754" lon="51.4882478"/>
+ <node id="602146986" visible="true" version="4" changeset="146813634" timestamp="2024-01-29T09:51:38Z" user="elsy1" uid="2038741" lat="35.7005240" lon="51.4902000"/>
+ <node id="602147005" visible="true" version="3" changeset="146813634" timestamp="2024-01-29T09:51:38Z" user="elsy1" uid="2038741" lat="35.7011233" lon="51.4899239"/>
+ <node id="602147023" visible="true" version="3" changeset="146813634" timestamp="2024-01-29T09:51:38Z" user="elsy1" uid="2038741" lat="35.7023001" lon="51.4893818"/>
+ <node id="602147073" visible="true" version="2" changeset="42879891" timestamp="2016-10-13T19:53:59Z" user="Khalil Laleh" uid="4449060" lat="35.7041730" lon="51.4885223"/>
+ <node id="602147076" visible="true" version="4" changeset="146813634" timestamp="2024-01-29T09:51:38Z" user="elsy1" uid="2038741" lat="35.6975805" lon="51.4915559"/>
+ <node id="602147080" visible="true" version="4" changeset="146813634" timestamp="2024-01-29T09:51:38Z" user="elsy1" uid="2038741" lat="35.6969757" lon="51.4918345"/>
+ <node id="602147083" visible="true" version="4" changeset="146813634" timestamp="2024-01-29T09:51:38Z" user="elsy1" uid="2038741" lat="35.6986665" lon="51.4910556"/>
+ <node id="602147088" visible="true" version="4" changeset="69526060" timestamp="2019-04-24T13:20:01Z" user="DharmaBum" uid="2886100" lat="35.6931111" lon="51.4946576"/>
+ <node id="602147118" visible="true" version="3" changeset="146813634" timestamp="2024-01-29T09:51:38Z" user="elsy1" uid="2038741" lat="35.6980907" lon="51.4913209"/>
+ <node id="602147141" visible="true" version="4" changeset="146813634" timestamp="2024-01-29T09:51:38Z" user="elsy1" uid="2038741" lat="35.6961627" lon="51.4922090"/>
+ <node id="602147171" visible="true" version="4" changeset="146813634" timestamp="2024-01-29T09:51:38Z" user="elsy1" uid="2038741" lat="35.6999100" lon="51.4904828"/>
+ <node id="602147257" visible="true" version="4" changeset="146813634" timestamp="2024-01-29T09:51:38Z" user="elsy1" uid="2038741" lat="35.6992753" lon="51.4907752"/>
+ <node id="602147264" visible="true" version="3" changeset="42879891" timestamp="2016-10-13T19:53:59Z" user="Khalil Laleh" uid="4449060" lat="35.6933126" lon="51.4936801"/>
+ <node id="602147266" visible="true" version="4" changeset="69526060" timestamp="2019-04-24T13:20:01Z" user="DharmaBum" uid="2886100" lat="35.6936578" lon="51.4933734"/>
+ <node id="602758495" visible="true" version="2" changeset="42879891" timestamp="2016-10-13T19:54:04Z" user="Khalil Laleh" uid="4449060" lat="35.7060253" lon="51.4876783"/>
+ <node id="602758509" visible="true" version="2" changeset="42879891" timestamp="2016-10-13T19:54:04Z" user="Khalil Laleh" uid="4449060" lat="35.7066096" lon="51.4874121"/>
+ <node id="602758526" visible="true" version="2" changeset="42879891" timestamp="2016-10-13T19:54:04Z" user="Khalil Laleh" uid="4449060" lat="35.7072117" lon="51.4872883"/>
+ <node id="602758541" visible="true" version="2" changeset="42879891" timestamp="2016-10-13T19:54:04Z" user="Khalil Laleh" uid="4449060" lat="35.7080504" lon="51.4876668"/>
+ <node id="602758553" visible="true" version="2" changeset="42879891" timestamp="2016-10-13T19:54:04Z" user="Khalil Laleh" uid="4449060" lat="35.7088526" lon="51.4880289"/>
+ <node id="602758575" visible="true" version="2" changeset="42879891" timestamp="2016-10-13T19:54:04Z" user="Khalil Laleh" uid="4449060" lat="35.7070458" lon="51.4872134"/>
+ <node id="602758578" visible="true" version="6" changeset="68922202" timestamp="2019-04-05T13:37:42Z" user="Iran Map  28" uid="9594251" lat="35.7092955" lon="51.4882267"/>
+ <node id="602758582" visible="true" version="3" changeset="42879891" timestamp="2016-10-13T19:54:04Z" user="Khalil Laleh" uid="4449060" lat="35.7096097" lon="51.4883648"/>
+ <node id="602758584" visible="true" version="3" changeset="42879891" timestamp="2016-10-13T19:54:04Z" user="Khalil Laleh" uid="4449060" lat="35.7098059" lon="51.4884488"/>
+ <node id="602758692" visible="true" version="2" changeset="42879891" timestamp="2016-10-13T19:54:04Z" user="Khalil Laleh" uid="4449060" lat="35.7054123" lon="51.4879576"/>
+ <node id="675620646" visible="true" version="4" changeset="70047355" timestamp="2019-05-08T21:04:17Z" user="DharmaBum" uid="2886100" lat="35.6559900" lon="51.4884447"/>
+ <node id="675620733" visible="true" version="6" changeset="82016924" timestamp="2020-03-10T16:57:01Z" user="geo_roads" uid="6849512" lat="35.6585687" lon="51.4893155"/>
+ <node id="675620739" visible="true" version="3" changeset="70054108" timestamp="2019-05-09T00:26:13Z" user="DharmaBum" uid="2886100" lat="35.6480620" lon="51.4857036"/>
+ <node id="675620740" visible="true" version="2" changeset="42879891" timestamp="2016-10-13T19:54:23Z" user="Khalil Laleh" uid="4449060" lat="35.6487311" lon="51.4859463"/>
+ <node id="675620742" visible="true" version="6" changeset="82016924" timestamp="2020-03-10T16:57:01Z" user="geo_roads" uid="6849512" lat="35.6577270" lon="51.4890325"/>
+ <node id="675620743" visible="true" version="5" changeset="82016924" timestamp="2020-03-10T16:57:01Z" user="geo_roads" uid="6849512" lat="35.6581484" lon="51.4891816"/>
+ <node id="675620744" visible="true" version="5" changeset="82016924" timestamp="2020-03-10T16:57:01Z" user="geo_roads" uid="6849512" lat="35.6594472" lon="51.4896268"/>
+ <node id="675835343" visible="true" version="3" changeset="71205166" timestamp="2019-06-13T06:58:25Z" user="shokrian" uid="3790533" lat="35.6386025" lon="51.4841527"/>
+ <node id="675835602" visible="true" version="2" changeset="42879891" timestamp="2016-10-13T19:54:24Z" user="Khalil Laleh" uid="4449060" lat="35.6424663" lon="51.4847150"/>
+ <node id="675835622" visible="true" version="3" changeset="42879891" timestamp="2016-10-13T19:54:24Z" user="Khalil Laleh" uid="4449060" lat="35.6390104" lon="51.4842448"/>
+ <node id="675835778" visible="true" version="2" changeset="42879891" timestamp="2016-10-13T19:54:24Z" user="Khalil Laleh" uid="4449060" lat="35.6452303" lon="51.4851204"/>
+ <node id="675835804" visible="true" version="2" changeset="42879891" timestamp="2016-10-13T19:54:24Z" user="Khalil Laleh" uid="4449060" lat="35.6443176" lon="51.4849854"/>
+ <node id="675835823" visible="true" version="2" changeset="42879891" timestamp="2016-10-13T19:54:24Z" user="Khalil Laleh" uid="4449060" lat="35.6433586" lon="51.4848454"/>
+ <node id="675835839" visible="true" version="2" changeset="42879891" timestamp="2016-10-13T19:54:24Z" user="Khalil Laleh" uid="4449060" lat="35.6429216" lon="51.4847815"/>
+ <node id="675836111" visible="true" version="6" changeset="92477113" timestamp="2020-10-14T13:47:31Z" user="Mehdi Azimi" uid="4356388" lat="35.6392777" lon="51.4792338">
+  <tag k="highway" v="motorway_junction"/>
+ </node>
+ <node id="675836363" visible="true" version="4" changeset="82962032" timestamp="2020-04-02T07:38:44Z" user="Claudius Henrichs" uid="18069" lat="35.6364085" lon="51.4823006"/>
+ <node id="675836445" visible="true" version="6" changeset="92477113" timestamp="2020-10-14T13:47:31Z" user="Mehdi Azimi" uid="4356388" lat="35.6360287" lon="51.4820885">
+  <tag k="highway" v="motorway_junction"/>
+ </node>
+ <node id="675836447" visible="true" version="4" changeset="69572709" timestamp="2019-04-25T16:37:42Z" user="DharmaBum" uid="2886100" lat="35.6355985" lon="51.4823244"/>
+ <node id="675836450" visible="true" version="4" changeset="69572709" timestamp="2019-04-25T16:37:42Z" user="DharmaBum" uid="2886100" lat="35.6353366" lon="51.4823190"/>
+ <node id="675836454" visible="true" version="4" changeset="69572709" timestamp="2019-04-25T16:37:42Z" user="DharmaBum" uid="2886100" lat="35.6351336" lon="51.4821948"/>
+ <node id="675836458" visible="true" version="4" changeset="69572709" timestamp="2019-04-25T16:37:42Z" user="DharmaBum" uid="2886100" lat="35.6350498" lon="51.4820870"/>
+ <node id="675836463" visible="true" version="4" changeset="69572709" timestamp="2019-04-25T16:37:42Z" user="DharmaBum" uid="2886100" lat="35.6349509" lon="51.4818349"/>
+ <node id="675836466" visible="true" version="4" changeset="69572709" timestamp="2019-04-25T16:37:42Z" user="DharmaBum" uid="2886100" lat="35.6349421" lon="51.4815998"/>
+ <node id="675836469" visible="true" version="3" changeset="42879891" timestamp="2016-10-13T19:54:26Z" user="Khalil Laleh" uid="4449060" lat="35.6350081" lon="51.4813638"/>
+ <node id="675836472" visible="true" version="3" changeset="69572709" timestamp="2019-04-25T16:37:42Z" user="DharmaBum" uid="2886100" lat="35.6351256" lon="51.4811948"/>
+ <node id="675836475" visible="true" version="3" changeset="69572709" timestamp="2019-04-25T16:37:42Z" user="DharmaBum" uid="2886100" lat="35.6353004" lon="51.4810754"/>
+ <node id="675836477" visible="true" version="3" changeset="69572709" timestamp="2019-04-25T16:37:42Z" user="DharmaBum" uid="2886100" lat="35.6355092" lon="51.4810379"/>
+ <node id="675836479" visible="true" version="3" changeset="69572709" timestamp="2019-04-25T16:37:42Z" user="DharmaBum" uid="2886100" lat="35.6356569" lon="51.4810748"/>
+ <node id="675836481" visible="true" version="3" changeset="69572709" timestamp="2019-04-25T16:37:42Z" user="DharmaBum" uid="2886100" lat="35.6358174" lon="51.4811791"/>
+ <node id="675836483" visible="true" version="3" changeset="42879891" timestamp="2016-10-13T19:54:26Z" user="Khalil Laleh" uid="4449060" lat="35.6359848" lon="51.4813508"/>
+ <node id="675836484" visible="true" version="2" changeset="42879891" timestamp="2016-10-13T19:54:26Z" user="Khalil Laleh" uid="4449060" lat="35.6362095" lon="51.4817097"/>
+ <node id="675836514" visible="true" version="6" changeset="92477113" timestamp="2020-10-14T13:47:31Z" user="Mehdi Azimi" uid="4356388" lat="35.6368629" lon="51.4813595"/>
+ <node id="675836701" visible="true" version="2" changeset="42879891" timestamp="2016-10-13T19:54:27Z" user="Khalil Laleh" uid="4449060" lat="35.6365480" lon="51.4826439"/>
+ <node id="675836702" visible="true" version="4" changeset="69572709" timestamp="2019-04-25T16:37:41Z" user="DharmaBum" uid="2886100" lat="35.6366913" lon="51.4829168"/>
+ <node id="675836703" visible="true" version="4" changeset="69572709" timestamp="2019-04-25T16:37:41Z" user="DharmaBum" uid="2886100" lat="35.6368962" lon="51.4832009"/>
+ <node id="675836705" visible="true" version="5" changeset="69572709" timestamp="2019-04-25T16:37:41Z" user="DharmaBum" uid="2886100" lat="35.6371074" lon="51.4834392"/>
+ <node id="675836707" visible="true" version="5" changeset="69572709" timestamp="2019-04-25T16:37:41Z" user="DharmaBum" uid="2886100" lat="35.6375177" lon="51.4837862"/>
+ <node id="675836709" visible="true" version="4" changeset="69572709" timestamp="2019-04-25T16:37:41Z" user="DharmaBum" uid="2886100" lat="35.6378003" lon="51.4839596"/>
+ <node id="675836711" visible="true" version="3" changeset="69572709" timestamp="2019-04-25T16:37:40Z" user="DharmaBum" uid="2886100" lat="35.6380379" lon="51.4840420"/>
+ <node id="675836793" visible="true" version="2" changeset="42879891" timestamp="2016-10-13T19:54:27Z" user="Khalil Laleh" uid="4449060" lat="35.6398687" lon="51.4843395"/>
+ <node id="675837139" visible="true" version="2" changeset="42879891" timestamp="2016-10-13T19:54:27Z" user="Khalil Laleh" uid="4449060" lat="35.6394508" lon="51.4842978"/>
+ <node id="675837174" visible="true" version="2" changeset="42879891" timestamp="2016-10-13T19:54:27Z" user="Khalil Laleh" uid="4449060" lat="35.6407243" lon="51.4844606"/>
+ <node id="675837200" visible="true" version="2" changeset="42879891" timestamp="2016-10-13T19:54:27Z" user="Khalil Laleh" uid="4449060" lat="35.6402968" lon="51.4843982"/>
+ <node id="675837270" visible="true" version="2" changeset="42879891" timestamp="2016-10-13T19:54:27Z" user="Khalil Laleh" uid="4449060" lat="35.6420313" lon="51.4846515"/>
+ <node id="675837299" visible="true" version="2" changeset="42879891" timestamp="2016-10-13T19:54:27Z" user="Khalil Laleh" uid="4449060" lat="35.6411785" lon="51.4845269"/>
+ <node id="675837319" visible="true" version="2" changeset="42879891" timestamp="2016-10-13T19:54:27Z" user="Khalil Laleh" uid="4449060" lat="35.6415973" lon="51.4845881"/>
+ <node id="675837537" visible="true" version="2" changeset="42879891" timestamp="2016-10-13T19:54:27Z" user="Khalil Laleh" uid="4449060" lat="35.6438204" lon="51.4849128"/>
+ <node id="675837615" visible="true" version="2" changeset="42879891" timestamp="2016-10-13T19:54:27Z" user="Khalil Laleh" uid="4449060" lat="35.6447612" lon="51.4850502"/>
+ <node id="675837861" visible="true" version="3" changeset="70054108" timestamp="2019-05-09T00:26:15Z" user="DharmaBum" uid="2886100" lat="35.6465286" lon="51.4853175"/>
+ <node id="675837888" visible="true" version="2" changeset="42879891" timestamp="2016-10-13T19:54:28Z" user="Khalil Laleh" uid="4449060" lat="35.6456565" lon="51.4851842"/>
+ <node id="675837940" visible="true" version="2" changeset="42879891" timestamp="2016-10-13T19:54:28Z" user="Khalil Laleh" uid="4449060" lat="35.6460931" lon="51.4852520"/>
+ <node id="675839336" visible="true" version="3" changeset="77524412" timestamp="2019-11-25T13:25:56Z" user="Geofab OSM" uid="7623285" lat="35.6470181" lon="51.4854144"/>
+ <node id="675839341" visible="true" version="4" changeset="77524412" timestamp="2019-11-25T13:25:56Z" user="Geofab OSM" uid="7623285" lat="35.6474615" lon="51.4855133"/>
+ <node id="675839345" visible="true" version="4" changeset="77524412" timestamp="2019-11-25T13:25:56Z" user="Geofab OSM" uid="7623285" lat="35.6478992" lon="51.4856451"/>
+ <node id="675839348" visible="true" version="2" changeset="42879891" timestamp="2016-10-13T19:54:30Z" user="Khalil Laleh" uid="4449060" lat="35.6485048" lon="51.4858703"/>
+ <node id="675839354" visible="true" version="2" changeset="42879891" timestamp="2016-10-13T19:54:30Z" user="Khalil Laleh" uid="4449060" lat="35.6489388" lon="51.4860186"/>
+ <node id="675839360" visible="true" version="2" changeset="42879891" timestamp="2016-10-13T19:54:30Z" user="Khalil Laleh" uid="4449060" lat="35.6493951" lon="51.4861773"/>
+ <node id="675839365" visible="true" version="2" changeset="42879891" timestamp="2016-10-13T19:54:30Z" user="Khalil Laleh" uid="4449060" lat="35.6498238" lon="51.4863265"/>
+ <node id="675839370" visible="true" version="2" changeset="42879891" timestamp="2016-10-13T19:54:30Z" user="Khalil Laleh" uid="4449060" lat="35.6502479" lon="51.4864740"/>
+ <node id="675839375" visible="true" version="2" changeset="42879891" timestamp="2016-10-13T19:54:30Z" user="Khalil Laleh" uid="4449060" lat="35.6506933" lon="51.4866268"/>
+ <node id="675839379" visible="true" version="3" changeset="44494429" timestamp="2016-12-18T15:53:09Z" user="Mehdi Azimi" uid="4356388" lat="35.6511255" lon="51.4867775"/>
+ <node id="675839383" visible="true" version="4" changeset="70054108" timestamp="2019-05-09T00:26:13Z" user="DharmaBum" uid="2886100" lat="35.6515675" lon="51.4868957"/>
+ <node id="675839388" visible="true" version="4" changeset="70054108" timestamp="2019-05-09T00:26:13Z" user="DharmaBum" uid="2886100" lat="35.6519781" lon="51.4870358"/>
+ <node id="675839393" visible="true" version="4" changeset="70054108" timestamp="2019-05-09T00:26:13Z" user="DharmaBum" uid="2886100" lat="35.6524205" lon="51.4871910"/>
+ <node id="675839399" visible="true" version="5" changeset="70054108" timestamp="2019-05-09T00:26:13Z" user="DharmaBum" uid="2886100" lat="35.6528838" lon="51.4873540"/>
+ <node id="675839406" visible="true" version="5" changeset="70054108" timestamp="2019-05-09T00:26:12Z" user="DharmaBum" uid="2886100" lat="35.6533301" lon="51.4875022"/>
+ <node id="736867060" visible="true" version="6" changeset="57170537" timestamp="2018-03-14T09:02:21Z" user="kiaraSh-Q" uid="2693232" lat="35.7134952" lon="51.4897932"/>
+ <node id="736867061" visible="true" version="6" changeset="57170537" timestamp="2018-03-14T09:02:22Z" user="kiaraSh-Q" uid="2693232" lat="35.7135137" lon="51.4898894"/>
+ <node id="736867063" visible="true" version="7" changeset="57170537" timestamp="2018-03-14T09:02:23Z" user="kiaraSh-Q" uid="2693232" lat="35.7134573" lon="51.4897188"/>
+ <node id="736867064" visible="true" version="7" changeset="57170537" timestamp="2018-03-14T09:02:24Z" user="kiaraSh-Q" uid="2693232" lat="35.7134098" lon="51.4901437"/>
+ <node id="736867065" visible="true" version="6" changeset="57170537" timestamp="2018-03-14T09:02:25Z" user="kiaraSh-Q" uid="2693232" lat="35.7134027" lon="51.4896622"/>
+ <node id="736867066" visible="true" version="6" changeset="57170537" timestamp="2018-03-14T09:02:25Z" user="kiaraSh-Q" uid="2693232" lat="35.7131206" lon="51.4897027"/>
+ <node id="736867067" visible="true" version="6" changeset="57170537" timestamp="2018-03-14T09:02:26Z" user="kiaraSh-Q" uid="2693232" lat="35.7131058" lon="51.4900891"/>
+ <node id="736867068" visible="true" version="6" changeset="57170537" timestamp="2018-03-14T09:02:27Z" user="kiaraSh-Q" uid="2693232" lat="35.7130685" lon="51.4900128"/>
+ <node id="736867071" visible="true" version="6" changeset="57170537" timestamp="2018-03-14T09:02:28Z" user="kiaraSh-Q" uid="2693232" lat="35.7130797" lon="51.4897695"/>
+ <node id="736867072" visible="true" version="6" changeset="57170537" timestamp="2018-03-14T09:02:28Z" user="kiaraSh-Q" uid="2693232" lat="35.7134682" lon="51.4900759"/>
+ <node id="736867073" visible="true" version="6" changeset="57170537" timestamp="2018-03-14T09:02:29Z" user="kiaraSh-Q" uid="2693232" lat="35.7130563" lon="51.4898480"/>
+ <node id="736867074" visible="true" version="6" changeset="57170537" timestamp="2018-03-14T09:02:30Z" user="kiaraSh-Q" uid="2693232" lat="35.7133368" lon="51.4896288"/>
+ <node id="761580010" visible="true" version="3" changeset="42879891" timestamp="2016-10-13T19:56:21Z" user="Khalil Laleh" uid="4449060" lat="35.6400124" lon="51.4786331"/>
+ <node id="1637110166" visible="true" version="4" changeset="46387128" timestamp="2017-02-25T08:15:08Z" user="Mehdikhodadadi" uid="3575013" lat="35.7135966" lon="51.4901454"/>
+ <node id="1637110173" visible="true" version="7" changeset="68922202" timestamp="2019-04-05T13:38:45Z" user="Iran Map  28" uid="9594251" lat="35.7145749" lon="51.4905939"/>
+ <node id="1637587503" visible="true" version="6" changeset="122327916" timestamp="2022-06-13T14:18:17Z" user="f_kia" uid="15483956" lat="35.6817610" lon="51.4929271"/>
+ <node id="1637587598" visible="true" version="7" changeset="82016924" timestamp="2020-03-10T16:57:01Z" user="geo_roads" uid="6849512" lat="35.6855038" lon="51.4929734">
+  <tag k="highway" v="motorway_junction"/>
+ </node>
+ <node id="1637587620" visible="true" version="5" changeset="69530277" timestamp="2019-04-24T15:14:51Z" user="DharmaBum" uid="2886100" lat="35.6866079" lon="51.4931290"/>
+ <node id="1637587631" visible="true" version="4" changeset="69530277" timestamp="2019-04-24T15:14:51Z" user="DharmaBum" uid="2886100" lat="35.6874073" lon="51.4932205">
+  <tag k="highway" v="motorway_junction"/>
+ </node>
+ <node id="1637587640" visible="true" version="4" changeset="69530277" timestamp="2019-04-24T15:14:51Z" user="DharmaBum" uid="2886100" lat="35.6880802" lon="51.4932713"/>
+ <node id="1637587645" visible="true" version="3" changeset="69530277" timestamp="2019-04-24T15:14:51Z" user="DharmaBum" uid="2886100" lat="35.6890164" lon="51.4933056"/>
+ <node id="1637587660" visible="true" version="2" changeset="42880322" timestamp="2016-10-13T20:05:47Z" user="Khalil Laleh" uid="4449060" lat="35.6891665" lon="51.4933048"/>
+ <node id="1637587675" visible="true" version="2" changeset="42880322" timestamp="2016-10-13T20:05:47Z" user="Khalil Laleh" uid="4449060" lat="35.6894190" lon="51.4933114"/>
+ <node id="1637587677" visible="true" version="2" changeset="42880322" timestamp="2016-10-13T20:05:47Z" user="Khalil Laleh" uid="4449060" lat="35.6897183" lon="51.4933256"/>
+ <node id="1637587679" visible="true" version="2" changeset="42880322" timestamp="2016-10-13T20:05:47Z" user="Khalil Laleh" uid="4449060" lat="35.6899858" lon="51.4933645"/>
+ <node id="1637587683" visible="true" version="2" changeset="42880322" timestamp="2016-10-13T20:05:47Z" user="Khalil Laleh" uid="4449060" lat="35.6903501" lon="51.4934501"/>
+ <node id="1637587691" visible="true" version="2" changeset="42880322" timestamp="2016-10-13T20:05:47Z" user="Khalil Laleh" uid="4449060" lat="35.6907945" lon="51.4935745"/>
+ <node id="1637587693" visible="true" version="3" changeset="69528785" timestamp="2019-04-24T14:33:04Z" user="DharmaBum" uid="2886100" lat="35.6910289" lon="51.4936618"/>
+ <node id="1637587700" visible="true" version="3" changeset="69528785" timestamp="2019-04-24T14:33:05Z" user="DharmaBum" uid="2886100" lat="35.6914139" lon="51.4939541"/>
+ <node id="1637587703" visible="true" version="2" changeset="42880322" timestamp="2016-10-13T20:05:48Z" user="Khalil Laleh" uid="4449060" lat="35.6916200" lon="51.4942202"/>
+ <node id="1637587713" visible="true" version="3" changeset="51792849" timestamp="2017-09-06T20:32:38Z" user="SuperUser1" uid="5380652" lat="35.6918051" lon="51.4945354"/>
+ <node id="1637587723" visible="true" version="3" changeset="42880322" timestamp="2016-10-13T20:05:48Z" user="Khalil Laleh" uid="4449060" lat="35.6919182" lon="51.4947130"/>
+ <node id="1637587725" visible="true" version="6" changeset="77554790" timestamp="2019-11-26T06:50:04Z" user="Geofab OSM" uid="7623285" lat="35.6920561" lon="51.4948769"/>
+ <node id="1637587727" visible="true" version="4" changeset="69535482" timestamp="2019-04-24T17:29:18Z" user="DharmaBum" uid="2886100" lat="35.6921013" lon="51.4949114"/>
+ <node id="1637587731" visible="true" version="5" changeset="69528785" timestamp="2019-04-24T14:33:05Z" user="DharmaBum" uid="2886100" lat="35.6923665" lon="51.4949949"/>
+ <node id="1637587735" visible="true" version="4" changeset="69528785" timestamp="2019-04-24T14:33:05Z" user="DharmaBum" uid="2886100" lat="35.6924787" lon="51.4950186"/>
+ <node id="1637587742" visible="true" version="4" changeset="69528785" timestamp="2019-04-24T14:33:05Z" user="DharmaBum" uid="2886100" lat="35.6926633" lon="51.4950287"/>
+ <node id="1637587752" visible="true" version="3" changeset="69528785" timestamp="2019-04-24T14:33:05Z" user="DharmaBum" uid="2886100" lat="35.6928258" lon="51.4949776"/>
+ <node id="1637587780" visible="true" version="4" changeset="69526060" timestamp="2019-04-24T13:20:01Z" user="DharmaBum" uid="2886100" lat="35.6931796" lon="51.4945318"/>
+ <node id="1637587784" visible="true" version="4" changeset="69526060" timestamp="2019-04-24T13:20:01Z" user="DharmaBum" uid="2886100" lat="35.6932066" lon="51.4942844"/>
+ <node id="1637587807" visible="true" version="3" changeset="69526060" timestamp="2019-04-24T13:20:01Z" user="DharmaBum" uid="2886100" lat="35.6934056" lon="51.4935545"/>
+ <node id="1637587837" visible="true" version="2" changeset="42880322" timestamp="2016-10-13T20:05:49Z" user="Khalil Laleh" uid="4449060" lat="35.6942696" lon="51.4931098"/>
+ <node id="1637587842" visible="true" version="2" changeset="42880322" timestamp="2016-10-13T20:05:49Z" user="Khalil Laleh" uid="4449060" lat="35.6944774" lon="51.4929989"/>
+ <node id="1637587850" visible="true" version="2" changeset="42880322" timestamp="2016-10-13T20:05:49Z" user="Khalil Laleh" uid="4449060" lat="35.6950421" lon="51.4926975"/>
+ <node id="1637587864" visible="true" version="2" changeset="42880322" timestamp="2016-10-13T20:05:50Z" user="Khalil Laleh" uid="4449060" lat="35.6957180" lon="51.4924013"/>
+ <node id="1638070393" visible="true" version="2" changeset="42880322" timestamp="2016-10-13T20:05:56Z" user="Khalil Laleh" uid="4449060" lat="35.7100503" lon="51.4885579"/>
+ <node id="1638070476" visible="true" version="3" changeset="42880322" timestamp="2016-10-13T20:05:56Z" user="Khalil Laleh" uid="4449060" lat="35.7110311" lon="51.4889954"/>
+ <node id="1638070565" visible="true" version="4" changeset="50181316" timestamp="2017-07-10T16:43:41Z" user="roses7" uid="5725248" lat="35.7120371" lon="51.4894473"/>
+ <node id="1638070687" visible="true" version="2" changeset="42880322" timestamp="2016-10-13T20:05:57Z" user="Khalil Laleh" uid="4449060" lat="35.7129374" lon="51.4898410"/>
+ <node id="1638070710" visible="true" version="5" changeset="57170537" timestamp="2018-03-14T09:02:31Z" user="kiaraSh-Q" uid="2693232" lat="35.7131605" lon="51.4901475"/>
+ <node id="1638070717" visible="true" version="5" changeset="57170537" timestamp="2018-03-14T09:02:32Z" user="kiaraSh-Q" uid="2693232" lat="35.7132271" lon="51.4901822"/>
+ <node id="1638140316" visible="true" version="2" changeset="42880322" timestamp="2016-10-13T20:06:04Z" user="Khalil Laleh" uid="4449060" lat="35.7151903" lon="51.4907632"/>
+ <node id="1638140321" visible="true" version="2" changeset="42880322" timestamp="2016-10-13T20:06:04Z" user="Khalil Laleh" uid="4449060" lat="35.7161871" lon="51.4910293"/>
+ <node id="1638140327" visible="true" version="3" changeset="64871303" timestamp="2018-11-25T16:42:26Z" user="Osm1980" uid="3743902" lat="35.7172916" lon="51.4913079"/>
+ <node id="1638140330" visible="true" version="2" changeset="42880322" timestamp="2016-10-13T20:06:04Z" user="Khalil Laleh" uid="4449060" lat="35.7181095" lon="51.4915303"/>
+ <node id="1638140342" visible="true" version="2" changeset="42880322" timestamp="2016-10-13T20:06:04Z" user="Khalil Laleh" uid="4449060" lat="35.7191715" lon="51.4917433"/>
+ <node id="1638140360" visible="true" version="5" changeset="68923542" timestamp="2019-04-05T14:12:50Z" user="Iran Map  28" uid="9594251" lat="35.7202657" lon="51.4918376"/>
+ <node id="1638140407" visible="true" version="2" changeset="42880322" timestamp="2016-10-13T20:06:05Z" user="Khalil Laleh" uid="4449060" lat="35.7207433" lon="51.4919242"/>
+ <node id="1638141681" visible="true" version="3" changeset="49175556" timestamp="2017-06-01T19:57:17Z" user="SuperUser1" uid="5380652" lat="35.7285639" lon="51.4935230"/>
+ <node id="1638141726" visible="true" version="3" changeset="42880322" timestamp="2016-10-13T20:06:09Z" user="Khalil Laleh" uid="4449060" lat="35.7288155" lon="51.4936529"/>
+ <node id="1638141770" visible="true" version="3" changeset="49175456" timestamp="2017-06-01T19:53:45Z" user="SuperUser1" uid="5380652" lat="35.7309466" lon="51.4941779"/>
+ <node id="1638141782" visible="true" version="3" changeset="49175456" timestamp="2017-06-01T19:53:46Z" user="SuperUser1" uid="5380652" lat="35.7310336" lon="51.4940966"/>
+ <node id="1638141784" visible="true" version="3" changeset="49175456" timestamp="2017-06-01T19:53:46Z" user="SuperUser1" uid="5380652" lat="35.7311000" lon="51.4939973"/>
+ <node id="1638141790" visible="true" version="2" changeset="42880322" timestamp="2016-10-13T20:06:09Z" user="Khalil Laleh" uid="4449060" lat="35.7340611" lon="51.5039890"/>
+ <node id="1861590441" visible="true" version="4" changeset="142273575" timestamp="2023-10-07T15:15:57Z" user="shokrian" uid="3790533" lat="35.7342563" lon="51.5039270"/>
+ <node id="1861591856" visible="true" version="3" changeset="42880693" timestamp="2016-10-13T20:15:36Z" user="Khalil Laleh" uid="4449060" lat="35.7291502" lon="51.4939600"/>
+ <node id="1862672534" visible="true" version="3" changeset="64871303" timestamp="2018-11-25T16:42:26Z" user="Osm1980" uid="3743902" lat="35.7230717" lon="51.4924027"/>
+ <node id="1920801121" visible="true" version="2" changeset="42880693" timestamp="2016-10-13T20:21:59Z" user="Khalil Laleh" uid="4449060" lat="35.7289823" lon="51.4938785"/>
+ <node id="2055636270" visible="true" version="2" changeset="42881084" timestamp="2016-10-13T20:27:26Z" user="Khalil Laleh" uid="4449060" lat="35.7114205" lon="51.4891680"/>
+ <node id="2055638145" visible="true" version="2" changeset="42881084" timestamp="2016-10-13T20:27:26Z" user="Khalil Laleh" uid="4449060" lat="35.7106743" lon="51.4888362"/>
+ <node id="2299606492" visible="true" version="3" changeset="42881084" timestamp="2016-10-13T20:39:25Z" user="Khalil Laleh" uid="4449060" lat="35.7339251" lon="51.5039623"/>
+ <node id="2299606563" visible="true" version="2" changeset="42881084" timestamp="2016-10-13T20:39:26Z" user="Khalil Laleh" uid="4449060" lat="35.7347049" lon="51.5021871"/>
+ <node id="2299606575" visible="true" version="2" changeset="42881084" timestamp="2016-10-13T20:39:26Z" user="Khalil Laleh" uid="4449060" lat="35.7349021" lon="51.5007202"/>
+ <node id="2317727207" visible="true" version="2" changeset="42881084" timestamp="2016-10-13T20:40:39Z" user="Khalil Laleh" uid="4449060" lat="35.6397432" lon="51.4788660"/>
+ <node id="3158130824" visible="true" version="3" changeset="92477113" timestamp="2020-10-14T13:47:31Z" user="Mehdi Azimi" uid="4356388" lat="35.6357564" lon="51.4822241"/>
+ <node id="3158130825" visible="true" version="2" changeset="69572709" timestamp="2019-04-25T16:37:42Z" user="DharmaBum" uid="2886100" lat="35.6355351" lon="51.4823397"/>
+ <node id="3158130826" visible="true" version="2" changeset="69572709" timestamp="2019-04-25T16:37:42Z" user="DharmaBum" uid="2886100" lat="35.6354680" lon="51.4823463"/>
+ <node id="3158130827" visible="true" version="2" changeset="69572709" timestamp="2019-04-25T16:37:42Z" user="DharmaBum" uid="2886100" lat="35.6352870" lon="51.4823014"/>
+ <node id="3158130828" visible="true" version="2" changeset="69572709" timestamp="2019-04-25T16:37:42Z" user="DharmaBum" uid="2886100" lat="35.6352274" lon="51.4822691"/>
+ <node id="3158130829" visible="true" version="2" changeset="69572709" timestamp="2019-04-25T16:37:42Z" user="DharmaBum" uid="2886100" lat="35.6350925" lon="51.4821478"/>
+ <node id="3158130830" visible="true" version="2" changeset="69572709" timestamp="2019-04-25T16:37:42Z" user="DharmaBum" uid="2886100" lat="35.6350042" lon="51.4820063"/>
+ <node id="3158130831" visible="true" version="2" changeset="69572709" timestamp="2019-04-25T16:37:42Z" user="DharmaBum" uid="2886100" lat="35.6349743" lon="51.4819274"/>
+ <node id="3158130832" visible="true" version="2" changeset="69572709" timestamp="2019-04-25T16:37:42Z" user="DharmaBum" uid="2886100" lat="35.6349394" lon="51.4817185"/>
+ <node id="3158130833" visible="true" version="1" changeset="26442806" timestamp="2014-10-30T16:58:30Z" user="Ali Zangeneh" uid="1878927" lat="35.6349645" lon="51.4814729"/>
+ <node id="3158130834" visible="true" version="1" changeset="26442806" timestamp="2014-10-30T16:58:30Z" user="Ali Zangeneh" uid="1878927" lat="35.6350611" lon="51.4812792"/>
+ <node id="3158130835" visible="true" version="2" changeset="69572709" timestamp="2019-04-25T16:37:42Z" user="DharmaBum" uid="2886100" lat="35.6352381" lon="51.4811074"/>
+ <node id="3158130836" visible="true" version="2" changeset="69572709" timestamp="2019-04-25T16:37:42Z" user="DharmaBum" uid="2886100" lat="35.6353772" lon="51.4810454"/>
+ <node id="3158130837" visible="true" version="2" changeset="69572709" timestamp="2019-04-25T16:37:42Z" user="DharmaBum" uid="2886100" lat="35.6355920" lon="51.4810516"/>
+ <node id="3158130838" visible="true" version="2" changeset="69572709" timestamp="2019-04-25T16:37:42Z" user="DharmaBum" uid="2886100" lat="35.6357215" lon="51.4811105"/>
+ <node id="3811394529" visible="true" version="1" changeset="34996503" timestamp="2015-10-31T17:23:52Z" user="hmdz105" uid="3339558" lat="35.7345404" lon="51.5034113"/>
+ <node id="3904640443" visible="true" version="2" changeset="69526060" timestamp="2019-04-24T13:20:01Z" user="DharmaBum" uid="2886100" lat="35.6931981" lon="51.4943923"/>
+ <node id="3904640447" visible="true" version="2" changeset="69526060" timestamp="2019-04-24T13:20:01Z" user="DharmaBum" uid="2886100" lat="35.6936037" lon="51.4933970"/>
+ <node id="4081371603" visible="true" version="1" changeset="38102161" timestamp="2016-03-27T15:52:26Z" user="Mehdikhodadadi" uid="3575013" lat="35.7066467" lon="51.4873952"/>
+ <node id="4081371606" visible="true" version="1" changeset="38102161" timestamp="2016-03-27T15:52:26Z" user="Mehdikhodadadi" uid="3575013" lat="35.7070106" lon="51.4872295"/>
+ <node id="4167271089" visible="true" version="7" changeset="166028055" timestamp="2025-05-09T13:20:49Z" user="Finn" uid="135590" lat="35.6407336" lon="51.4843300">
+  <tag k="bus" v="yes"/>
+  <tag k="highway" v="bus_stop"/>
+  <tag k="name" v="ایستگاه بسیج"/>
+  <tag k="public_transport" v="platform"/>
+  <tag k="ref" v="5727"/>
+  <tag k="shelter" v="yes"/>
+ </node>
+ <node id="4241453912" visible="true" version="1" changeset="39994431" timestamp="2016-06-13T14:56:59Z" user="Osm1980" uid="3743902" lat="35.7356317" lon="51.4951114"/>
+ <node id="4287476218" visible="true" version="1" changeset="40537252" timestamp="2016-07-07T09:18:05Z" user="Osm1980" uid="3743902" lat="35.7338861" lon="51.5043032"/>
+ <node id="4287476219" visible="true" version="1" changeset="40537252" timestamp="2016-07-07T09:18:05Z" user="Osm1980" uid="3743902" lat="35.7338381" lon="51.5047230"/>
+ <node id="4289184338" visible="true" version="8" changeset="162791703" timestamp="2025-02-21T18:08:14Z" user="Nina The Goofy Doctor" uid="21912413" lat="35.7198953" lon="51.4917482">
+  <tag k="bench" v="yes"/>
+  <tag k="bin" v="yes"/>
+  <tag k="bus" v="yes"/>
+  <tag k="highway" v="bus_stop"/>
+  <tag k="name" v="ایستگاه تلفخانه جنوبی"/>
+  <tag k="public_transport" v="platform"/>
+  <tag k="ref" v="4025"/>
+  <tag k="shelter" v="yes"/>
+ </node>
+ <node id="4296872309" visible="true" version="7" changeset="166027640" timestamp="2025-05-09T13:13:48Z" user="Finn" uid="135590" lat="35.6796448" lon="51.4926099">
+  <tag k="bus" v="yes"/>
+  <tag k="highway" v="bus_stop"/>
+  <tag k="name" v="ایستگاه ائمه اطهار"/>
+  <tag k="public_transport" v="platform"/>
+  <tag k="ref" v="5409"/>
+  <tag k="shelter" v="yes"/>
+ </node>
+ <node id="4307342677" visible="true" version="1" changeset="40798635" timestamp="2016-07-17T13:47:21Z" user="Osm1980" uid="3743902" lat="35.7337380" lon="51.5055985"/>
+ <node id="4309832102" visible="true" version="10" changeset="162765649" timestamp="2025-02-21T06:01:03Z" user="Nina The Goofy Doctor" uid="21912413" lat="35.7275201" lon="51.4932477">
+  <tag k="bench" v="yes"/>
+  <tag k="bin" v="yes"/>
+  <tag k="bus" v="yes"/>
+  <tag k="check_date:shelter" v="2025-02-21"/>
+  <tag k="highway" v="bus_stop"/>
+  <tag k="name" v="ایستگاه نبوت"/>
+  <tag k="public_transport" v="platform"/>
+  <tag k="ref" v="4019"/>
+  <tag k="shelter" v="yes"/>
+ </node>
+ <node id="4314658586" visible="true" version="1" changeset="40927600" timestamp="2016-07-21T17:33:31Z" user="Osm1980" uid="3743902" lat="35.7290645" lon="51.4939184"/>
+ <node id="4314659189" visible="true" version="1" changeset="40927600" timestamp="2016-07-21T17:33:31Z" user="Osm1980" uid="3743902" lat="35.7295355" lon="51.4940348"/>
+ <node id="4314684311" visible="true" version="1" changeset="40928202" timestamp="2016-07-21T17:49:24Z" user="Osm1980" uid="3743902" lat="35.7293623" lon="51.4940012"/>
+ <node id="4314684315" visible="true" version="3" changeset="110758330" timestamp="2021-09-05T17:05:02Z" user="Hadi Omid" uid="3817321" lat="35.7296496" lon="51.4940551"/>
+ <node id="4314708994" visible="true" version="1" changeset="40928965" timestamp="2016-07-21T18:11:29Z" user="Osm1980" uid="3743902" lat="35.7292258" lon="51.4939747"/>
+ <node id="4317246992" visible="true" version="1" changeset="40974309" timestamp="2016-07-23T15:45:23Z" user="Osm1980" uid="3743902" lat="35.7338308" lon="51.5047873"/>
+ <node id="4345404213" visible="true" version="1" changeset="41381740" timestamp="2016-08-11T06:44:01Z" user="hamid5300" uid="2324635" lat="35.6426985" lon="51.4847489"/>
+ <node id="4345404230" visible="true" version="1" changeset="41381740" timestamp="2016-08-11T06:44:01Z" user="hamid5300" uid="2324635" lat="35.6440423" lon="51.4849452"/>
+ <node id="4376745371" visible="true" version="2" changeset="69528785" timestamp="2019-04-24T14:33:05Z" user="DharmaBum" uid="2886100" lat="35.6921723" lon="51.4949626"/>
+ <node id="4405543592" visible="true" version="11" changeset="121058314" timestamp="2022-05-16T15:12:49Z" user="Shahinnia" uid="3844346" lat="35.7074432" lon="51.4872851">
+  <tag k="bench" v="yes"/>
+  <tag k="bin" v="no"/>
+  <tag k="bus" v="yes"/>
+  <tag k="highway" v="bus_stop"/>
+  <tag k="lit" v="yes"/>
+  <tag k="name" v="ایستگاه امامت"/>
+  <tag k="name:en" v="Emamat"/>
+  <tag k="public_transport" v="platform"/>
+  <tag k="ref" v="5267"/>
+  <tag k="shelter" v="yes"/>
+ </node>
+ <node id="4455299296" visible="true" version="3" changeset="57170537" timestamp="2018-03-14T09:02:47Z" user="kiaraSh-Q" uid="2693232" lat="35.7135043" lon="51.4899876"/>
+ <node id="4455299297" visible="true" version="3" changeset="57170537" timestamp="2018-03-14T09:02:48Z" user="kiaraSh-Q" uid="2693232" lat="35.7132657" lon="51.4896217"/>
+ <node id="4455299298" visible="true" version="3" changeset="57170537" timestamp="2018-03-14T09:02:49Z" user="kiaraSh-Q" uid="2693232" lat="35.7131559" lon="51.4896676"/>
+ <node id="4455299299" visible="true" version="3" changeset="57170537" timestamp="2018-03-14T09:02:50Z" user="kiaraSh-Q" uid="2693232" lat="35.7130525" lon="51.4899315"/>
+ <node id="4455299300" visible="true" version="3" changeset="57170537" timestamp="2018-03-14T09:02:50Z" user="kiaraSh-Q" uid="2693232" lat="35.7132992" lon="51.4901899"/>
+ <node id="4466855542" visible="true" version="2" changeset="48184851" timestamp="2017-04-27T07:11:42Z" user="madjidf" uid="3360520" lat="35.7288468" lon="51.4937168"/>
+ <node id="4466855544" visible="true" version="1" changeset="43227042" timestamp="2016-10-27T19:32:38Z" user="Osm1980" uid="3743902" lat="35.7291313" lon="51.4939508"/>
+ <node id="4469086008" visible="true" version="1" changeset="43254759" timestamp="2016-10-28T20:26:50Z" user="Osm1980" uid="3743902" lat="35.7308835" lon="51.4942108"/>
+ <node id="4547187786" visible="true" version="1" changeset="44292888" timestamp="2016-12-09T21:36:15Z" user="Osm1980" uid="3743902" lat="35.7349691" lon="51.5002209"/>
+ <node id="4560289609" visible="true" version="3" changeset="70054108" timestamp="2019-05-09T00:26:12Z" user="DharmaBum" uid="2886100" lat="35.6537445" lon="51.4876448"/>
+ <node id="4560289613" visible="true" version="2" changeset="70054108" timestamp="2019-05-09T00:26:12Z" user="DharmaBum" uid="2886100" lat="35.6541653" lon="51.4877936"/>
+ <node id="4561874080" visible="true" version="2" changeset="70047355" timestamp="2019-05-08T21:04:17Z" user="DharmaBum" uid="2886100" lat="35.6549988" lon="51.4880756"/>
+ <node id="4562008510" visible="true" version="2" changeset="70047355" timestamp="2019-05-08T21:04:17Z" user="DharmaBum" uid="2886100" lat="35.6545912" lon="51.4879583">
+  <tag k="highway" v="motorway_junction"/>
+  <tag k="junction" v="exit"/>
+ </node>
+ <node id="4583062336" visible="true" version="4" changeset="82016924" timestamp="2020-03-10T16:57:01Z" user="geo_roads" uid="6849512" lat="35.6564179" lon="51.4885782"/>
+ <node id="4583062337" visible="true" version="4" changeset="82016924" timestamp="2020-03-10T16:57:01Z" user="geo_roads" uid="6849512" lat="35.6568593" lon="51.4887200"/>
+ <node id="4583062339" visible="true" version="4" changeset="82016924" timestamp="2020-03-10T16:57:01Z" user="geo_roads" uid="6849512" lat="35.6572545" lon="51.4888583"/>
+ <node id="4600433588" visible="true" version="1" changeset="45061127" timestamp="2017-01-10T20:36:32Z" user="Shahinnia" uid="3844346" lat="35.6404043" lon="51.4783621"/>
+ <node id="4600467433" visible="true" version="2" changeset="69572709" timestamp="2019-04-25T16:37:41Z" user="DharmaBum" uid="2886100" lat="35.6372115" lon="51.4835428"/>
+ <node id="4790147524" visible="true" version="1" changeset="47697946" timestamp="2017-04-12T15:17:07Z" user="Osm1980" uid="3743902" lat="35.7345796" lon="51.5031194"/>
+ <node id="4962242446" visible="true" version="1" changeset="50181316" timestamp="2017-07-10T16:43:40Z" user="roses7" uid="5725248" lat="35.7135166" lon="51.4901277"/>
+ <node id="4962242449" visible="true" version="1" changeset="50181316" timestamp="2017-07-10T16:43:40Z" user="roses7" uid="5725248" lat="35.7130037" lon="51.4899065"/>
+ <node id="5041827904" visible="true" version="5" changeset="166027640" timestamp="2025-05-09T13:15:15Z" user="Finn" uid="135590" lat="35.6743761" lon="51.4924159">
+  <tag k="bus" v="yes"/>
+  <tag k="highway" v="bus_stop"/>
+  <tag k="name" v="ایستگاه قصر فیروزه"/>
+  <tag k="public_transport" v="platform"/>
+  <tag k="ref" v="5415"/>
+  <tag k="shelter" v="yes"/>
+ </node>
+ <node id="5041827907" visible="true" version="9" changeset="120713168" timestamp="2022-05-08T18:06:16Z" user="Shahinnia" uid="3844346" lat="35.7016695" lon="51.4895997">
+  <tag k="bench" v="yes"/>
+  <tag k="bin" v="no"/>
+  <tag k="bus" v="yes"/>
+  <tag k="highway" v="bus_stop"/>
+  <tag k="lit" v="yes"/>
+  <tag k="name" v="نیروی هوایی"/>
+  <tag k="public_transport" v="platform"/>
+  <tag k="ref" v="5207"/>
+  <tag k="shelter" v="yes"/>
+ </node>
+ <node id="5041827908" visible="true" version="4" changeset="166028055" timestamp="2025-05-09T13:19:43Z" user="Finn" uid="135590" lat="35.6473765" lon="51.4853887">
+  <tag k="bus" v="yes"/>
+  <tag k="highway" v="bus_stop"/>
+  <tag k="name" v="ایستگاه ولیعصر"/>
+  <tag k="public_transport" v="platform"/>
+  <tag k="ref" v="5717"/>
+  <tag k="shelter" v="yes"/>
+ </node>
+ <node id="5041827909" visible="true" version="4" changeset="187051974" timestamp="2026-08-06T19:04:24Z" user="Gitasaleh Virast" uid="22419583" lat="35.6659955" lon="51.4917607">
+  <tag k="bus" v="yes"/>
+  <tag k="highway" v="bus_stop"/>
+  <tag k="name" v="شهید محلاتی"/>
+  <tag k="public_transport" v="platform"/>
+  <tag k="ref" v="5427"/>
+ </node>
+ <node id="5041827910" visible="true" version="4" changeset="97617264" timestamp="2021-01-16T19:33:14Z" user="Hadi Omid" uid="3817321" lat="35.6431931" lon="51.4847127">
+  <tag k="bus" v="yes"/>
+  <tag k="highway" v="bus_stop"/>
+  <tag k="name" v="ایستگاه رحمانی"/>
+  <tag k="public_transport" v="platform"/>
+  <tag k="ref" v="5723"/>
+ </node>
+ <node id="5041827911" visible="true" version="4" changeset="97617264" timestamp="2021-01-16T19:33:14Z" user="Hadi Omid" uid="3817321" lat="35.6965046" lon="51.4920276">
+  <tag k="bus" v="yes"/>
+  <tag k="highway" v="bus_stop"/>
+  <tag k="name" v="ایستگاه پیروزی"/>
+  <tag k="public_transport" v="platform"/>
+  <tag k="ref" v="5211"/>
+ </node>
+ <node id="5041827913" visible="true" version="6" changeset="166027643" timestamp="2025-05-09T13:16:53Z" user="Finn" uid="135590" lat="35.6614233" lon="51.4901899">
+  <tag k="bench" v="yes"/>
+  <tag k="bus" v="yes"/>
+  <tag k="highway" v="bus_stop"/>
+  <tag k="name" v="ایستگاه رحیمی"/>
+  <tag k="public_transport" v="platform"/>
+  <tag k="ref" v="5701"/>
+  <tag k="shelter" v="yes"/>
+ </node>
+ <node id="5041827914" visible="true" version="6" changeset="111393330" timestamp="2021-09-19T02:36:08Z" user="Shahinnia" uid="3844346" lat="35.6538183" lon="51.4876016">
+  <tag k="bench" v="yes"/>
+  <tag k="bus" v="yes"/>
+  <tag k="highway" v="bus_stop"/>
+  <tag k="name" v="ایستگاه آهنگ"/>
+  <tag k="public_transport" v="platform"/>
+  <tag k="ref" v="5705"/>
+  <tag k="shelter" v="yes"/>
+ </node>
+ <node id="5041827915" visible="true" version="5" changeset="166028055" timestamp="2025-05-09T13:19:11Z" user="Finn" uid="135590" lat="35.6505457" lon="51.4864612">
+  <tag k="bus" v="yes"/>
+  <tag k="highway" v="bus_stop"/>
+  <tag k="name" v="ایستگاه آشوری"/>
+  <tag k="public_transport" v="platform"/>
+  <tag k="ref" v="5711"/>
+  <tag k="shelter" v="yes"/>
+ </node>
+ <node id="5041868206" visible="true" version="4" changeset="97617264" timestamp="2021-01-16T19:33:14Z" user="Hadi Omid" uid="3817321" lat="35.7142307" lon="51.4903103">
+  <tag k="bus" v="yes"/>
+  <tag k="highway" v="bus_stop"/>
+  <tag k="name" v="ایستگاه آیت جنوبی"/>
+  <tag k="public_transport" v="platform"/>
+  <tag k="ref" v="5257"/>
+ </node>
+ <node id="5084624047" visible="true" version="1" changeset="51792849" timestamp="2017-09-06T20:32:38Z" user="SuperUser1" uid="5380652" lat="35.6932735" lon="51.4937621"/>
+ <node id="5144400515" visible="true" version="1" changeset="52584296" timestamp="2017-10-03T05:32:37Z" user="Osm1980" uid="3743902" lat="35.7351207" lon="51.4990833"/>
+ <node id="5582724144" visible="true" version="2" changeset="173000738" timestamp="2025-10-08T11:57:19Z" user="Claudius Henrichs" uid="18069" lat="35.6407832" lon="51.4783468"/>
+ <node id="5758102588" visible="true" version="3" changeset="97617264" timestamp="2021-01-16T19:33:14Z" user="Hadi Omid" uid="3817321" lat="35.6877663" lon="51.4932628"/>
+ <node id="5770180703" visible="true" version="2" changeset="173000738" timestamp="2025-10-08T11:57:19Z" user="Claudius Henrichs" uid="18069" lat="35.6410516" lon="51.4780888"/>
+ <node id="5770180730" visible="true" version="5" changeset="185770516" timestamp="2026-07-15T09:01:02Z" user="Gitasaleh Virast" uid="22419583" lat="35.6413016" lon="51.4778630">
+  <tag k="bus" v="yes"/>
+  <tag k="name" v="پایانه خاوران"/>
+  <tag k="public_transport" v="stop_position"/>
+  <tag k="ref" v="5770"/>
+ </node>
+ <node id="6172363761" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:42Z" user="Amin Saleh" uid="6270762" lat="35.6677978" lon="51.4922520"/>
+ <node id="6342604816" visible="true" version="2" changeset="68223514" timestamp="2019-03-17T09:40:39Z" user="Bastor1492" uid="2712159" lat="35.7201486" lon="51.4918289"/>
+ <node id="6425730178" visible="true" version="1" changeset="69526060" timestamp="2019-04-24T13:19:53Z" user="DharmaBum" uid="2886100" lat="35.6933598" lon="51.4936043"/>
+ <node id="6425730182" visible="true" version="1" changeset="69526060" timestamp="2019-04-24T13:19:54Z" user="DharmaBum" uid="2886100" lat="35.6935532" lon="51.4934454"/>
+ <node id="6425730183" visible="true" version="1" changeset="69526060" timestamp="2019-04-24T13:19:54Z" user="DharmaBum" uid="2886100" lat="35.6934796" lon="51.4934914"/>
+ <node id="6425930004" visible="true" version="1" changeset="69528785" timestamp="2019-04-24T14:32:58Z" user="DharmaBum" uid="2886100" lat="35.6915442" lon="51.4941033"/>
+ <node id="6425930005" visible="true" version="1" changeset="69528785" timestamp="2019-04-24T14:32:58Z" user="DharmaBum" uid="2886100" lat="35.6912952" lon="51.4938462"/>
+ <node id="6425930041" visible="true" version="1" changeset="69528785" timestamp="2019-04-24T14:32:59Z" user="DharmaBum" uid="2886100" lat="35.6927455" lon="51.4950105"/>
+ <node id="6425930043" visible="true" version="1" changeset="69528785" timestamp="2019-04-24T14:32:59Z" user="DharmaBum" uid="2886100" lat="35.6925678" lon="51.4950305"/>
+ <node id="6425930316" visible="true" version="2" changeset="79494084" timestamp="2020-01-13T03:25:00Z" user="ali dini" uid="5864298" lat="35.6858836" lon="51.4930457"/>
+ <node id="6425930317" visible="true" version="2" changeset="79494084" timestamp="2020-01-13T03:25:00Z" user="ali dini" uid="5864298" lat="35.6856972" lon="51.4930166"/>
+ <node id="6426042507" visible="true" version="1" changeset="69530277" timestamp="2019-04-24T15:14:47Z" user="DharmaBum" uid="2886100" lat="35.6871758" lon="51.4931847"/>
+ <node id="6426042508" visible="true" version="1" changeset="69530277" timestamp="2019-04-24T15:14:47Z" user="DharmaBum" uid="2886100" lat="35.6870151" lon="51.4931674"/>
+ <node id="6426042509" visible="true" version="1" changeset="69530277" timestamp="2019-04-24T15:14:47Z" user="DharmaBum" uid="2886100" lat="35.6867806" lon="51.4931419"/>
+ <node id="6426042510" visible="true" version="1" changeset="69530277" timestamp="2019-04-24T15:14:47Z" user="DharmaBum" uid="2886100" lat="35.6862594" lon="51.4931048"/>
+ <node id="6426042521" visible="true" version="1" changeset="69530277" timestamp="2019-04-24T15:14:47Z" user="DharmaBum" uid="2886100" lat="35.6882556" lon="51.4932690"/>
+ <node id="6426042598" visible="true" version="3" changeset="82016924" timestamp="2020-03-10T16:57:01Z" user="geo_roads" uid="6849512" lat="35.6813617" lon="51.4929032"/>
+ <node id="6426376821" visible="true" version="1" changeset="69535482" timestamp="2019-04-24T17:29:15Z" user="DharmaBum" uid="2886100" lat="35.6919828" lon="51.4948017"/>
+ <node id="6428758533" visible="true" version="2" changeset="71205166" timestamp="2019-06-13T06:58:25Z" user="shokrian" uid="3790533" lat="35.6381449" lon="51.4840695"/>
+ <node id="6428758674" visible="true" version="1" changeset="69572709" timestamp="2019-04-25T16:37:37Z" user="DharmaBum" uid="2886100" lat="35.6366099" lon="51.4827703"/>
+ <node id="6428758675" visible="true" version="1" changeset="69572709" timestamp="2019-04-25T16:37:37Z" user="DharmaBum" uid="2886100" lat="35.6373817" lon="51.4836929"/>
+ <node id="6428758676" visible="true" version="1" changeset="69572709" timestamp="2019-04-25T16:37:37Z" user="DharmaBum" uid="2886100" lat="35.6376517" lon="51.4838745"/>
+ <node id="6428758677" visible="true" version="1" changeset="69572709" timestamp="2019-04-25T16:37:37Z" user="DharmaBum" uid="2886100" lat="35.6379436" lon="51.4840169"/>
+ <node id="6428758723" visible="true" version="1" changeset="69572709" timestamp="2019-04-25T16:37:37Z" user="DharmaBum" uid="2886100" lat="35.6359094" lon="51.4812675"/>
+ <node id="6428758724" visible="true" version="1" changeset="69572709" timestamp="2019-04-25T16:37:37Z" user="DharmaBum" uid="2886100" lat="35.6360401" lon="51.4814266"/>
+ <node id="6428758725" visible="true" version="1" changeset="69572709" timestamp="2019-04-25T16:37:37Z" user="DharmaBum" uid="2886100" lat="35.6357723" lon="51.4811439"/>
+ <node id="6428758726" visible="true" version="1" changeset="69572709" timestamp="2019-04-25T16:37:37Z" user="DharmaBum" uid="2886100" lat="35.6354459" lon="51.4810373"/>
+ <node id="6428758731" visible="true" version="1" changeset="69572709" timestamp="2019-04-25T16:37:37Z" user="DharmaBum" uid="2886100" lat="35.6351778" lon="51.4811470"/>
+ <node id="6428758754" visible="true" version="1" changeset="69572709" timestamp="2019-04-25T16:37:38Z" user="DharmaBum" uid="2886100" lat="35.6351669" lon="51.4822249"/>
+ <node id="6428758755" visible="true" version="1" changeset="69572709" timestamp="2019-04-25T16:37:38Z" user="DharmaBum" uid="2886100" lat="35.6353986" lon="51.4823378"/>
+ <node id="6428758756" visible="true" version="2" changeset="92477113" timestamp="2020-10-14T13:47:31Z" user="Mehdi Azimi" uid="4356388" lat="35.6356798" lon="51.4822855"/>
+ <node id="6428758757" visible="true" version="2" changeset="92477113" timestamp="2020-10-14T13:47:31Z" user="Mehdi Azimi" uid="4356388" lat="35.6358554" lon="51.4821558"/>
+ <node id="6459848352" visible="true" version="1" changeset="70047355" timestamp="2019-05-08T21:04:15Z" user="DharmaBum" uid="2886100" lat="35.6547781" lon="51.4880042"/>
+ <node id="6460415873" visible="true" version="1" changeset="70054108" timestamp="2019-05-09T00:26:11Z" user="DharmaBum" uid="2886100" lat="35.6476255" lon="51.4855536"/>
+ <node id="6460417313" visible="true" version="1" changeset="70054108" timestamp="2019-05-09T00:26:12Z" user="DharmaBum" uid="2886100" lat="35.6467599" lon="51.4853492"/>
+ <node id="6757648617" visible="true" version="1" changeset="73894116" timestamp="2019-08-29T17:46:44Z" user="TorCguy" uid="338843" lat="35.7147056" lon="51.4906376"/>
+ <node id="6757648618" visible="true" version="1" changeset="73894116" timestamp="2019-08-29T17:46:44Z" user="TorCguy" uid="338843" lat="35.7146259" lon="51.4906110"/>
+ <node id="7057629007" visible="true" version="1" changeset="78424332" timestamp="2019-12-15T08:45:42Z" user="Isaac Nickaein" uid="9461697" lat="35.7203428" lon="51.4918493"/>
+ <node id="7200659712" visible="true" version="1" changeset="80801417" timestamp="2020-02-10T14:21:59Z" user="Hadi Omid" uid="3817321" lat="35.6932194" lon="51.4940940"/>
+ <node id="7200659713" visible="true" version="1" changeset="80801417" timestamp="2020-02-10T14:21:59Z" user="Hadi Omid" uid="3817321" lat="35.6932351" lon="51.4939092"/>
+ <node id="7226744205" visible="true" version="5" changeset="185804641" timestamp="2026-07-15T19:07:15Z" user="Gitasaleh Virast" uid="22419583" lat="35.7337045" lon="51.5059072">
+  <tag k="bus" v="yes"/>
+  <tag k="name" v="پایانه علم و صنعت"/>
+  <tag k="public_transport" v="stop_position"/>
+ </node>
+ <node id="7306240180" visible="true" version="2" changeset="97617264" timestamp="2021-01-16T19:33:14Z" user="Hadi Omid" uid="3817321" lat="35.6659456" lon="51.4917330"/>
+ <node id="7693670584" visible="true" version="3" changeset="186288134" timestamp="2026-07-24T11:05:44Z" user="Gitasaleh Virast" uid="22419583" lat="35.7349708" lon="51.4947404">
+  <tag k="bus" v="yes"/>
+  <tag k="name" v="سرسبز"/>
+  <tag k="public_transport" v="stop_position"/>
+  <tag k="ref" v="4015"/>
+ </node>
+ <node id="7693681389" visible="true" version="2" changeset="186310450" timestamp="2026-07-24T18:16:08Z" user="Gitasaleh Virast" uid="22419583" lat="35.7343167" lon="51.4946135"/>
+ <node id="7693681411" visible="true" version="2" changeset="173000738" timestamp="2025-10-08T11:57:19Z" user="Claudius Henrichs" uid="18069" lat="35.7351578" lon="51.4947693"/>
+ <node id="7693681413" visible="true" version="1" changeset="87684835" timestamp="2020-07-08T05:06:28Z" user="iran map 28" uid="6081216" lat="35.7356667" lon="51.4948463"/>
+ <node id="7722149345" visible="true" version="1" changeset="88105473" timestamp="2020-07-16T20:36:15Z" user="iran map 28" uid="6081216" lat="35.6690107" lon="51.4923247"/>
+ <node id="7722149350" visible="true" version="1" changeset="88105473" timestamp="2020-07-16T20:36:15Z" user="iran map 28" uid="6081216" lat="35.6726208" lon="51.4924191"/>
+ <node id="7722149352" visible="true" version="1" changeset="88105473" timestamp="2020-07-16T20:36:15Z" user="iran map 28" uid="6081216" lat="35.6610576" lon="51.4900623"/>
+ <node id="7722149359" visible="true" version="1" changeset="88105473" timestamp="2020-07-16T20:36:15Z" user="iran map 28" uid="6081216" lat="35.6810328" lon="51.4928850"/>
+ <node id="7722149362" visible="true" version="1" changeset="88105473" timestamp="2020-07-16T20:36:15Z" user="iran map 28" uid="6081216" lat="35.6742219" lon="51.4924553"/>
+ <node id="7722149366" visible="true" version="1" changeset="88105473" timestamp="2020-07-16T20:36:15Z" user="iran map 28" uid="6081216" lat="35.6794153" lon="51.4926637"/>
+ <node id="7722149372" visible="true" version="1" changeset="88105473" timestamp="2020-07-16T20:36:15Z" user="iran map 28" uid="6081216" lat="35.6807764" lon="51.4927909"/>
+ <node id="7722151928" visible="true" version="1" changeset="88105473" timestamp="2020-07-16T20:36:15Z" user="iran map 28" uid="6081216" lat="35.6801959" lon="51.4927275"/>
+ <node id="7722151935" visible="true" version="1" changeset="88105473" timestamp="2020-07-16T20:36:15Z" user="iran map 28" uid="6081216" lat="35.6715518" lon="51.4923955"/>
+ <node id="7722151936" visible="true" version="1" changeset="88105473" timestamp="2020-07-16T20:36:15Z" user="iran map 28" uid="6081216" lat="35.6790048" lon="51.4926493"/>
+ <node id="7722151941" visible="true" version="1" changeset="88105473" timestamp="2020-07-16T20:36:15Z" user="iran map 28" uid="6081216" lat="35.6599050" lon="51.4896683"/>
+ <node id="7722151944" visible="true" version="1" changeset="88105473" timestamp="2020-07-16T20:36:15Z" user="iran map 28" uid="6081216" lat="35.6747228" lon="51.4924808"/>
+ <node id="7722151946" visible="true" version="1" changeset="88105473" timestamp="2020-07-16T20:36:15Z" user="iran map 28" uid="6081216" lat="35.6639428" lon="51.4910923"/>
+ <node id="7722151951" visible="true" version="1" changeset="88105473" timestamp="2020-07-16T20:36:15Z" user="iran map 28" uid="6081216" lat="35.6761616" lon="51.4925000"/>
+ <node id="7722151960" visible="true" version="1" changeset="88105473" timestamp="2020-07-16T20:36:15Z" user="iran map 28" uid="6081216" lat="35.6673784" lon="51.4921831"/>
+ <node id="7722151971" visible="true" version="1" changeset="88105473" timestamp="2020-07-16T20:36:15Z" user="iran map 28" uid="6081216" lat="35.6650431" lon="51.4914495"/>
+ <node id="7722151972" visible="true" version="1" changeset="88105473" timestamp="2020-07-16T20:36:15Z" user="iran map 28" uid="6081216" lat="35.6623877" lon="51.4905226"/>
+ <node id="7722151977" visible="true" version="1" changeset="88105473" timestamp="2020-07-16T20:36:15Z" user="iran map 28" uid="6081216" lat="35.6780346" lon="51.4925726"/>
+ <node id="8006799233" visible="true" version="1" changeset="92477113" timestamp="2020-10-14T13:47:31Z" user="Mehdi Azimi" uid="4356388" lat="35.6391770" lon="51.4793392"/>
+ <node id="8328557068" visible="true" version="1" changeset="97617264" timestamp="2021-01-16T19:33:14Z" user="Hadi Omid" uid="3817321" lat="35.6616655" lon="51.4902727"/>
+ <node id="8661564746" visible="true" version="1" changeset="103525438" timestamp="2021-04-24T09:13:06Z" user="Osm1980" uid="3743902" lat="35.7139025" lon="51.4902856"/>
+ <node id="8934098166" visible="true" version="1" changeset="108276067" timestamp="2021-07-19T21:30:10Z" user="AmirPasha8" uid="10990504" lat="35.6393300" lon="51.4842833"/>
+ <node id="9003348235" visible="true" version="1" changeset="109612731" timestamp="2021-08-13T08:09:07Z" user="tony_hny" uid="8794071" lat="35.6383247" lon="51.4841022"/>
+ <node id="9003348236" visible="true" version="1" changeset="109612731" timestamp="2021-08-13T08:09:07Z" user="tony_hny" uid="8794071" lat="35.6386652" lon="51.4841669"/>
+ <node id="9064318977" visible="true" version="1" changeset="110758330" timestamp="2021-09-05T17:05:02Z" user="Hadi Omid" uid="3817321" lat="35.7299209" lon="51.4941021"/>
+ <node id="9064318978" visible="true" version="1" changeset="110758330" timestamp="2021-09-05T17:05:02Z" user="Hadi Omid" uid="3817321" lat="35.7297800" lon="51.4940777"/>
+ <node id="9064318979" visible="true" version="1" changeset="110758330" timestamp="2021-09-05T17:05:02Z" user="Hadi Omid" uid="3817321" lat="35.7303197" lon="51.4941711"/>
+ <node id="9064318980" visible="true" version="1" changeset="110758330" timestamp="2021-09-05T17:05:02Z" user="Hadi Omid" uid="3817321" lat="35.7305502" lon="51.4942021"/>
+ <node id="9814880789" visible="true" version="1" changeset="122327916" timestamp="2022-06-13T14:18:17Z" user="f_kia" uid="15483956" lat="35.6821859" lon="51.4929159"/>
+ <node id="9906018524" visible="true" version="3" changeset="177779717" timestamp="2026-01-27T20:39:02Z" user="Smj7" uid="20896854" lat="35.7019296" lon="51.4895479"/>
+ <node id="9906018525" visible="true" version="2" changeset="146813634" timestamp="2024-01-29T09:51:38Z" user="elsy1" uid="2038741" lat="35.7014609" lon="51.4897684"/>
+ <node id="11016547433" visible="true" version="1" changeset="137969965" timestamp="2023-06-30T18:34:19Z" user="Osm1980" uid="3743902" lat="35.6955399" lon="51.4924794"/>
+ <node id="11245988924" visible="true" version="1" changeset="142273575" timestamp="2023-10-07T15:15:57Z" user="shokrian" uid="3790533" lat="35.7343770" lon="51.5038303"/>
+ <node id="12571062512" visible="true" version="1" changeset="162315922" timestamp="2025-02-09T14:09:19Z" user="SMSir" uid="22478284" lat="35.7068167" lon="51.4873178"/>
+ <node id="13202580512" visible="true" version="1" changeset="173000738" timestamp="2025-10-08T11:57:19Z" user="Claudius Henrichs" uid="18069" lat="35.7345865" lon="51.4946687"/>
+ <node id="13202580518" visible="true" version="1" changeset="173000738" timestamp="2025-10-08T11:57:19Z" user="Claudius Henrichs" uid="18069" lat="35.6406351" lon="51.4783160"/>
+ <node id="13202580519" visible="true" version="1" changeset="173000738" timestamp="2025-10-08T11:57:19Z" user="Claudius Henrichs" uid="18069" lat="35.6407128" lon="51.4783248"/>
+ <node id="13202580522" visible="true" version="3" changeset="186255475" timestamp="2026-07-23T19:56:12Z" user="Gitasaleh Virast" uid="22419583" lat="35.7336729" lon="51.5059018">
+  <tag k="bus" v="yes"/>
+  <tag k="highway" v="bus_stop"/>
+  <tag k="name" v="پایانه علم وصنعت جنوبی"/>
+  <tag k="public_transport" v="platform"/>
+  <tag k="ref" v="4048"/>
+ </node>
+ <node id="13202580523" visible="true" version="1" changeset="173000738" timestamp="2025-10-08T11:57:19Z" user="Claudius Henrichs" uid="18069" lat="35.6410770" lon="51.4781316"/>
+ <node id="13202580524" visible="true" version="1" changeset="173000738" timestamp="2025-10-08T11:57:19Z" user="Claudius Henrichs" uid="18069" lat="35.6415021" lon="51.4777373"/>
+ <node id="13308095837" visible="true" version="1" changeset="174724997" timestamp="2025-11-16T12:40:34Z" user="elsy1" uid="2038741" lat="35.7098012" lon="51.4884468"/>
+ <node id="13308095838" visible="true" version="1" changeset="174724997" timestamp="2025-11-16T12:40:34Z" user="elsy1" uid="2038741" lat="35.7096144" lon="51.4883668"/>
+ <node id="14046813509" visible="true" version="1" changeset="186310450" timestamp="2026-07-24T18:16:08Z" user="Gitasaleh Virast" uid="22419583" lat="35.7354967" lon="51.4948354"/>
+ <node id="14046813510" visible="true" version="1" changeset="186310450" timestamp="2026-07-24T18:16:08Z" user="Gitasaleh Virast" uid="22419583" lat="35.7355692" lon="51.4948864"/>
+ <node id="14046813511" visible="true" version="1" changeset="186310450" timestamp="2026-07-24T18:16:08Z" user="Gitasaleh Virast" uid="22419583" lat="35.7355964" lon="51.4949231"/>
+ <node id="14046813512" visible="true" version="1" changeset="186310450" timestamp="2026-07-24T18:16:08Z" user="Gitasaleh Virast" uid="22419583" lat="35.7356465" lon="51.4949996"/>
+ <node id="14046813513" visible="true" version="1" changeset="186310450" timestamp="2026-07-24T18:16:08Z" user="Gitasaleh Virast" uid="22419583" lat="35.7311084" lon="51.4939747"/>
+ <node id="14055835806" visible="true" version="1" changeset="186505970" timestamp="2026-07-28T08:55:52Z" user="GIS-MAN" uid="13196731" lat="35.7339088" lon="51.5041046"/>
+ <node id="14224961755" visible="true" version="1" changeset="189646836" timestamp="2026-09-27T19:19:34Z" user="amir-shimbal-hali" uid="24599656" lat="35.7049422" lon="51.4881718"/>
+ <way id="4344231" visible="true" version="35" changeset="184698136" timestamp="2026-06-27T14:49:00Z" user="Gitasaleh Virast" uid="22419583">
+  <nd ref="736867064"/>
+  <nd ref="4962242446"/>
+  <nd ref="1637110166"/>
+  <nd ref="8661564746"/>
+  <nd ref="1637110173"/>
+  <tag k="full_name:fa" v="خیابان امامت"/>
+  <tag k="highway" v="primary"/>
+  <tag k="maxspeed" v="50"/>
+  <tag k="name" v="امامت"/>
+  <tag k="name:en" v="Emamat St."/>
+  <tag k="name:fa" v="امامت"/>
+  <tag k="old_name" v="وثوق"/>
+  <tag k="old_name:en" v="Vousouq St."/>
+  <tag k="old_name:fa" v="وثوق"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="ref" v="331"/>
+  <tag k="shahrdari:districts" v="13"/>
+  <tag k="shahrdari:name:raw" v="امامت"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="47325453" visible="true" version="16" changeset="184698136" timestamp="2026-06-27T14:49:00Z" user="Gitasaleh Virast" uid="22419583">
+  <nd ref="602758575"/>
+  <nd ref="602758526"/>
+  <tag k="full_name:fa" v="خیابان امامت"/>
+  <tag k="highway" v="primary"/>
+  <tag k="maxspeed" v="50"/>
+  <tag k="name" v="امامت"/>
+  <tag k="name:en" v="Emamat St."/>
+  <tag k="name:fa" v="امامت"/>
+  <tag k="old_name" v="وثوق"/>
+  <tag k="old_name:en" v="Vousouq St."/>
+  <tag k="old_name:fa" v="وثوق"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="ref" v="331"/>
+  <tag k="shahrdari:districts" v="13"/>
+  <tag k="shahrdari:name:raw" v="امامت"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="53472471" visible="true" version="12" changeset="189623561" timestamp="2026-09-27T10:45:21Z" user="sajjad_samaei" uid="21834975">
+  <nd ref="675836445"/>
+  <nd ref="6428758757"/>
+  <nd ref="3158130824"/>
+  <nd ref="6428758756"/>
+  <nd ref="675836447"/>
+  <nd ref="3158130825"/>
+  <nd ref="3158130826"/>
+  <nd ref="6428758755"/>
+  <nd ref="675836450"/>
+  <nd ref="3158130827"/>
+  <nd ref="3158130828"/>
+  <nd ref="6428758754"/>
+  <nd ref="675836454"/>
+  <nd ref="3158130829"/>
+  <nd ref="675836458"/>
+  <nd ref="3158130830"/>
+  <nd ref="3158130831"/>
+  <nd ref="675836463"/>
+  <nd ref="3158130832"/>
+  <nd ref="675836466"/>
+  <nd ref="3158130833"/>
+  <nd ref="675836469"/>
+  <nd ref="3158130834"/>
+  <nd ref="675836472"/>
+  <nd ref="6428758731"/>
+  <nd ref="3158130835"/>
+  <nd ref="675836475"/>
+  <nd ref="3158130836"/>
+  <nd ref="6428758726"/>
+  <nd ref="675836477"/>
+  <nd ref="3158130837"/>
+  <nd ref="675836479"/>
+  <nd ref="3158130838"/>
+  <nd ref="6428758725"/>
+  <nd ref="675836481"/>
+  <nd ref="6428758723"/>
+  <nd ref="675836483"/>
+  <nd ref="6428758724"/>
+  <nd ref="675836484"/>
+  <tag k="destination:street" v="بزرگراه بسیج"/>
+  <tag k="highway" v="trunk_link"/>
+  <tag k="maxspeed" v="40"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="53472478" visible="true" version="12" changeset="141278156" timestamp="2023-09-14T22:12:40Z" user="secondaryhighway" uid="19233464">
+  <nd ref="675836514"/>
+  <nd ref="675836445"/>
+  <tag k="bridge" v="yes"/>
+  <tag k="full_name" v="بزرگراه امام رضا (ع)"/>
+  <tag k="highway" v="trunk"/>
+  <tag k="int_ref" v="AH1"/>
+  <tag k="layer" v="1"/>
+  <tag k="maxspeed" v="60"/>
+  <tag k="name" v="بزرگراه امام رضا"/>
+  <tag k="name:en" v="Imam Reza Expressway"/>
+  <tag k="name:etymology:wikidata" v="Q25105"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="ref" v="11"/>
+  <tag k="shahrdari:name:main" v="امام رضا (ع)"/>
+  <tag k="shahrdari:name:raw" v="امام رضا (ع)"/>
+  <tag k="short_name" v="امام رضا"/>
+  <tag k="short_name:en" v="Imam Reza"/>
+ </way>
+ <way id="59421464" visible="true" version="12" changeset="190287665" timestamp="2026-10-10T08:28:10Z" user="snapp-map-editor" uid="24334510">
+  <nd ref="1638070717"/>
+  <nd ref="4455299300"/>
+  <nd ref="424121067"/>
+  <nd ref="736867064"/>
+  <nd ref="736867072"/>
+  <nd ref="4455299296"/>
+  <nd ref="736867061"/>
+  <nd ref="736867060"/>
+  <nd ref="736867063"/>
+  <nd ref="736867065"/>
+  <nd ref="736867074"/>
+  <nd ref="4455299297"/>
+  <nd ref="424121054"/>
+  <nd ref="4455299298"/>
+  <nd ref="736867066"/>
+  <nd ref="736867071"/>
+  <nd ref="736867073"/>
+  <nd ref="4455299299"/>
+  <nd ref="736867068"/>
+  <nd ref="736867067"/>
+  <nd ref="1638070710"/>
+  <nd ref="1638070717"/>
+  <tag k="highway" v="primary"/>
+  <tag k="junction" v="roundabout"/>
+  <tag k="maxspeed" v="30"/>
+  <tag k="name" v="میدان امامت"/>
+  <tag k="name:en" v="Emamat Sq."/>
+  <tag k="name:fa" v="میدان امامت"/>
+  <tag k="old_name" v="میدان وثوق"/>
+  <tag k="old_name:en" v="Vousouq St."/>
+  <tag k="old_name:fa" v="میدان وثوق"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="150894167" visible="true" version="13" changeset="150683773" timestamp="2024-04-29T22:51:34Z" user="Spaghetti Monster🍝" uid="8758904">
+  <nd ref="600904755"/>
+  <nd ref="600904756"/>
+  <nd ref="602147088"/>
+  <tag k="bridge" v="yes"/>
+  <tag k="highway" v="primary"/>
+  <tag k="layer" v="1"/>
+  <tag k="maxspeed" v="60"/>
+  <tag k="name" v="میدان بسیج"/>
+  <tag k="oneway" v="yes"/>
+ </way>
+ <way id="150894186" visible="true" version="16" changeset="101529565" timestamp="2021-03-22T21:12:14Z" user="Hadi Omid" uid="3817321">
+  <nd ref="1637587645"/>
+  <nd ref="1637587660"/>
+  <nd ref="1637587675"/>
+  <nd ref="1637587677"/>
+  <nd ref="1637587679"/>
+  <nd ref="1637587683"/>
+  <nd ref="1637587691"/>
+  <nd ref="1637587693"/>
+  <tag k="destination" v="پیروزی;نیروی هوایی"/>
+  <tag k="highway" v="trunk_link"/>
+  <tag k="lanes" v="1"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="150894191" visible="true" version="9" changeset="184075283" timestamp="2026-06-13T23:26:39Z" user="amta68" uid="23419894">
+  <nd ref="602147088"/>
+  <nd ref="1637587780"/>
+  <nd ref="3904640443"/>
+  <nd ref="1637587784"/>
+  <nd ref="7200659712"/>
+  <nd ref="7200659713"/>
+  <nd ref="5084624047"/>
+  <nd ref="602147264"/>
+  <tag k="bridge" v="yes"/>
+  <tag k="destination" v="نیروی هوایی"/>
+  <tag k="highway" v="primary"/>
+  <tag k="layer" v="1"/>
+  <tag k="maxspeed" v="60"/>
+  <tag k="oneway" v="yes"/>
+ </way>
+ <way id="150956513" visible="true" version="20" changeset="184698136" timestamp="2026-06-27T14:49:00Z" user="Gitasaleh Virast" uid="22419583">
+  <nd ref="1637110173"/>
+  <nd ref="6757648618"/>
+  <tag k="full_name:fa" v="خیابان شهید دکتر آیت"/>
+  <tag k="highway" v="primary"/>
+  <tag k="maxspeed" v="40"/>
+  <tag k="name" v="شهید دکتر آیت"/>
+  <tag k="name:en" v="Shahid Dr. Ayat St."/>
+  <tag k="name:fa" v="شهید دکتر آیت"/>
+  <tag k="old_name" v="نارمک"/>
+  <tag k="old_name:en" v="Narmak St."/>
+  <tag k="old_name:fa" v="نارمک"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="ref" v="241"/>
+  <tag k="shahrdari:districts" v="4;8"/>
+  <tag k="shahrdari:name:main" v="شهید آیت"/>
+  <tag k="shahrdari:name:raw" v="شهید آیت"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="193436770" visible="true" version="21" changeset="186505970" timestamp="2026-07-28T08:55:52Z" user="GIS-MAN" uid="13196731">
+  <nd ref="4317246992"/>
+  <nd ref="4307342677"/>
+  <nd ref="7226744205"/>
+  <tag k="access" v="destination"/>
+  <tag k="bicycle" v="no"/>
+  <tag k="bus" v="yes"/>
+  <tag k="busway" v="yes"/>
+  <tag k="foot" v="yes"/>
+  <tag k="highway" v="service"/>
+  <tag k="horse" v="no"/>
+  <tag k="maxspeed" v="30"/>
+  <tag k="motor_vehicle" v="no"/>
+  <tag k="name" v="ورودی اتوبوس های بی آرتی علم و صنعت"/>
+  <tag k="oneway" v="no"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="220881924" visible="true" version="8" changeset="184689064" timestamp="2026-06-27T10:35:04Z" user="Gitasaleh Virast" uid="22419583">
+  <nd ref="424099515"/>
+  <nd ref="11245988924"/>
+  <nd ref="1861590441"/>
+  <nd ref="1638141790"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="maxspeed" v="40"/>
+  <tag k="name" v="دردشت"/>
+  <tag k="name:en" v="Dardasht St."/>
+  <tag k="name:fa" v="دردشت"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="ref" v="231"/>
+  <tag k="shahrdari:districts" v="8"/>
+  <tag k="shahrdari:name:full" v="دردشت"/>
+  <tag k="shahrdari:name:main" v="دردشت"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="406508265" visible="true" version="11" changeset="141278156" timestamp="2023-09-14T22:12:40Z" user="secondaryhighway" uid="19233464">
+  <nd ref="675836111"/>
+  <nd ref="8006799233"/>
+  <nd ref="675836514"/>
+  <tag k="full_name" v="بزرگراه امام رضا (ع)"/>
+  <tag k="highway" v="trunk"/>
+  <tag k="int_ref" v="AH1"/>
+  <tag k="maxspeed" v="60"/>
+  <tag k="name" v="بزرگراه امام رضا"/>
+  <tag k="name:en" v="Imam Reza Expressway"/>
+  <tag k="name:etymology:wikidata" v="Q25105"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="ref" v="11"/>
+  <tag k="shahrdari:name:main" v="امام رضا (ع)"/>
+  <tag k="shahrdari:name:raw" v="امام رضا (ع)"/>
+  <tag k="short_name" v="امام رضا"/>
+  <tag k="short_name:en" v="Imam Reza"/>
+ </way>
+ <way id="439967431" visible="true" version="7" changeset="82962032" timestamp="2020-04-02T07:38:44Z" user="Claudius Henrichs" uid="18069">
+  <nd ref="4376745371"/>
+  <nd ref="1637587731"/>
+  <nd ref="1637587735"/>
+  <nd ref="6425930043"/>
+  <nd ref="1637587742"/>
+  <nd ref="6425930041"/>
+  <nd ref="1637587752"/>
+  <nd ref="600904755"/>
+  <tag k="highway" v="primary"/>
+  <tag k="maxspeed" v="60"/>
+  <tag k="name" v="میدان بسیج"/>
+  <tag k="oneway" v="yes"/>
+ </way>
+ <way id="523284841" visible="true" version="16" changeset="191600962" timestamp="2026-11-07T12:06:34Z" user="snapp-map-editor" uid="24334510">
+  <nd ref="675835343"/>
+  <nd ref="9003348236"/>
+  <nd ref="675835622"/>
+  <nd ref="8934098166"/>
+  <nd ref="675837139"/>
+  <nd ref="675836793"/>
+  <nd ref="675837200"/>
+  <nd ref="675837174"/>
+  <nd ref="675837299"/>
+  <nd ref="675837319"/>
+  <nd ref="675837270"/>
+  <nd ref="675835602"/>
+  <nd ref="4345404213"/>
+  <nd ref="675835839"/>
+  <nd ref="675835823"/>
+  <nd ref="675837537"/>
+  <nd ref="4345404230"/>
+  <nd ref="675835804"/>
+  <nd ref="675837615"/>
+  <nd ref="675835778"/>
+  <nd ref="675837888"/>
+  <nd ref="675837940"/>
+  <nd ref="675837861"/>
+  <nd ref="6460417313"/>
+  <nd ref="675839336"/>
+  <nd ref="675839341"/>
+  <nd ref="6460415873"/>
+  <nd ref="675839345"/>
+  <nd ref="675620739"/>
+  <nd ref="675839348"/>
+  <nd ref="675620740"/>
+  <nd ref="675839354"/>
+  <nd ref="675839360"/>
+  <nd ref="675839365"/>
+  <nd ref="675839370"/>
+  <nd ref="675839375"/>
+  <nd ref="675839379"/>
+  <nd ref="675839383"/>
+  <nd ref="675839388"/>
+  <nd ref="675839393"/>
+  <nd ref="675839399"/>
+  <nd ref="675839406"/>
+  <nd ref="4560289609"/>
+  <nd ref="4560289613"/>
+  <nd ref="4562008510"/>
+  <nd ref="6459848352"/>
+  <nd ref="4561874080"/>
+  <nd ref="675620646"/>
+  <tag k="highway" v="trunk"/>
+  <tag k="lit" v="yes"/>
+  <tag k="loc_name" v="افسریه"/>
+  <tag k="maxspeed" v="80"/>
+  <tag k="name" v="بزرگراه بسیج"/>
+  <tag k="name:en" v="Basij Expressway"/>
+  <tag k="old_name" v="افسریه"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="ref" v="51"/>
+ </way>
+ <way id="632478251" visible="true" version="7" changeset="184698136" timestamp="2026-06-27T14:49:00Z" user="Gitasaleh Virast" uid="22419583">
+  <nd ref="1638140407"/>
+  <nd ref="371079195"/>
+  <nd ref="433575224"/>
+  <nd ref="1862672534"/>
+  <nd ref="91574233"/>
+  <nd ref="86945623"/>
+  <nd ref="26460128"/>
+  <nd ref="424091795"/>
+  <nd ref="1638141681"/>
+  <nd ref="1638141726"/>
+  <tag k="full_name:fa" v="خیابان شهید دکتر آیت"/>
+  <tag k="highway" v="primary"/>
+  <tag k="maxspeed" v="40"/>
+  <tag k="name" v="شهید دکتر آیت"/>
+  <tag k="name:en" v="Shahid Dr. Ayat St."/>
+  <tag k="name:fa" v="شهید دکتر آیت"/>
+  <tag k="old_name" v="نارمک"/>
+  <tag k="old_name:en" v="Narmak St."/>
+  <tag k="old_name:fa" v="نارمک"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="ref" v="241"/>
+  <tag k="shahrdari:districts" v="4;8"/>
+  <tag k="shahrdari:name:main" v="شهید آیت"/>
+  <tag k="shahrdari:name:raw" v="شهید آیت"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="685762335" visible="true" version="11" changeset="141138366" timestamp="2023-09-12T01:12:46Z" user="secondaryhighway" uid="19233464">
+  <nd ref="675836363"/>
+  <nd ref="675836701"/>
+  <nd ref="6428758674"/>
+  <nd ref="675836702"/>
+  <nd ref="675836703"/>
+  <nd ref="675836705"/>
+  <nd ref="4600467433"/>
+  <nd ref="6428758675"/>
+  <nd ref="675836707"/>
+  <nd ref="6428758676"/>
+  <nd ref="675836709"/>
+  <nd ref="6428758677"/>
+  <nd ref="675836711"/>
+  <nd ref="6428758533"/>
+  <nd ref="9003348235"/>
+  <nd ref="675835343"/>
+  <tag k="highway" v="trunk_link"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="706424708" visible="true" version="18" changeset="183359539" timestamp="2026-05-29T14:43:14Z" user="amta68" uid="23419894">
+  <nd ref="371237238"/>
+  <nd ref="4547187786"/>
+  <nd ref="2299606575"/>
+  <nd ref="2299606563"/>
+  <nd ref="4790147524"/>
+  <nd ref="3811394529"/>
+  <nd ref="424099515"/>
+  <tag k="highway" v="trunk"/>
+  <tag k="maxspeed" v="40"/>
+  <tag k="name" v="بزرگراه شهید سلیمانی"/>
+  <tag k="name:en" v="Shahid Soleimani Expressway"/>
+  <tag k="name:etymology:wikidata" v="Q892014"/>
+  <tag k="old_name" v="بزرگراه رسالت"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="ref" v="24"/>
+ </way>
+ <way id="706645956" visible="true" version="22" changeset="186310450" timestamp="2026-07-24T18:16:08Z" user="Gitasaleh Virast" uid="22419583">
+  <nd ref="7693681413"/>
+  <nd ref="14046813512"/>
+  <nd ref="4241453912"/>
+  <nd ref="371236645"/>
+  <nd ref="371237011"/>
+  <nd ref="371237051"/>
+  <nd ref="5144400515"/>
+  <nd ref="371237238"/>
+  <tag k="highway" v="trunk"/>
+  <tag k="maxspeed" v="50"/>
+  <tag k="name" v="بزرگراه شهید سلیمانی"/>
+  <tag k="name:etymology:wikidata" v="Q892014"/>
+  <tag k="old_name" v="بزرگراه رسالت"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="ref" v="24"/>
+ </way>
+ <way id="706764933" visible="true" version="13" changeset="184698136" timestamp="2026-06-27T14:49:00Z" user="Gitasaleh Virast" uid="22419583">
+  <nd ref="601488208"/>
+  <nd ref="602147141"/>
+  <nd ref="602147080"/>
+  <nd ref="602147076"/>
+  <nd ref="602147118"/>
+  <nd ref="602147083"/>
+  <nd ref="602147257"/>
+  <tag k="highway" v="primary"/>
+  <tag k="lit" v="yes"/>
+  <tag k="maxspeed" v="60"/>
+  <tag k="name" v="سی متری نیروی هوایی"/>
+  <tag k="name:en" v="30m Nirooye Havayi St."/>
+  <tag k="name:fa" v="سی متری نیروی هوایی"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="ref" v="341"/>
+  <tag k="shahrdari:districts" v="13"/>
+  <tag k="shahrdari:name:main" v="30 متری نیروی هوایی"/>
+  <tag k="shahrdari:name:raw" v="30 متری نیروی هوایی"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="755588233" visible="true" version="7" changeset="184075283" timestamp="2026-06-13T23:26:39Z" user="amta68" uid="23419894">
+  <nd ref="1638140360"/>
+  <nd ref="7057629007"/>
+  <tag k="access" v="no"/>
+  <tag k="bus" v="yes"/>
+  <tag k="busway" v="yes"/>
+  <tag k="covered" v="no"/>
+  <tag k="full_name:fa" v="خیابان شهید دکتر آیت"/>
+  <tag k="highway" v="primary"/>
+  <tag k="loc_name" v="نارمک"/>
+  <tag k="maxspeed" v="40"/>
+  <tag k="name" v="دکتر آیت"/>
+  <tag k="name:en" v="Shahid Dr. Ayat"/>
+  <tag k="old_name" v="نارمک"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="ref" v="241"/>
+  <tag k="shahrdari:districts" v="4;8"/>
+  <tag k="shahrdari:name:main" v="شهید آیت"/>
+  <tag k="shahrdari:name:raw" v="شهید آیت"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="764330491" visible="true" version="4" changeset="82962032" timestamp="2020-04-02T07:38:44Z" user="Claudius Henrichs" uid="18069">
+  <nd ref="1637587693"/>
+  <nd ref="6425930005"/>
+  <nd ref="1637587700"/>
+  <nd ref="6425930004"/>
+  <nd ref="1637587703"/>
+  <nd ref="1637587713"/>
+  <nd ref="1637587723"/>
+  <nd ref="6426376821"/>
+  <nd ref="1637587725"/>
+  <nd ref="1637587727"/>
+  <nd ref="4376745371"/>
+  <tag k="destination" v="پیروزی;نیروی هوایی"/>
+  <tag k="highway" v="trunk_link"/>
+  <tag k="lanes" v="1"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="827132466" visible="true" version="2" changeset="97617264" timestamp="2021-01-16T19:33:14Z" user="Hadi Omid" uid="3817321">
+  <nd ref="675620744"/>
+  <nd ref="7722151941"/>
+  <nd ref="7722149352"/>
+  <nd ref="8328557068"/>
+  <nd ref="7722151972"/>
+  <nd ref="7722151946"/>
+  <nd ref="7722151971"/>
+  <nd ref="7306240180"/>
+  <nd ref="7722151960"/>
+  <nd ref="6172363761"/>
+  <nd ref="7722149345"/>
+  <nd ref="7722151935"/>
+  <nd ref="7722149350"/>
+  <nd ref="7722149362"/>
+  <nd ref="7722151944"/>
+  <nd ref="7722151951"/>
+  <nd ref="7722151977"/>
+  <nd ref="7722151936"/>
+  <nd ref="7722149366"/>
+  <nd ref="7722151928"/>
+  <nd ref="7722149372"/>
+  <nd ref="7722149359"/>
+  <tag k="access" v="no"/>
+  <tag k="bus" v="yes"/>
+  <tag k="highway" v="service"/>
+  <tag k="name" v="مسیر بی ارتی"/>
+  <tag k="oneway" v="yes"/>
+ </way>
+ <way id="878613726" visible="true" version="6" changeset="184698136" timestamp="2026-06-27T14:49:00Z" user="Gitasaleh Virast" uid="22419583">
+  <nd ref="26460114"/>
+  <nd ref="1638140316"/>
+  <nd ref="26460110"/>
+  <nd ref="1638140321"/>
+  <nd ref="1638140327"/>
+  <nd ref="26460117"/>
+  <nd ref="1638140330"/>
+  <nd ref="440060869"/>
+  <nd ref="1638140342"/>
+  <nd ref="26460121"/>
+  <nd ref="6342604816"/>
+  <nd ref="1638140360"/>
+  <tag k="full_name:fa" v="خیابان شهید دکتر آیت"/>
+  <tag k="highway" v="primary"/>
+  <tag k="maxspeed" v="40"/>
+  <tag k="name" v="شهید دکتر آیت"/>
+  <tag k="name:en" v="Shahid Dr. Ayat St."/>
+  <tag k="name:fa" v="شهید دکتر آیت"/>
+  <tag k="old_name" v="نارمک"/>
+  <tag k="old_name:en" v="Narmak St."/>
+  <tag k="old_name:fa" v="نارمک"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="ref" v="241"/>
+  <tag k="shahrdari:districts" v="4;8"/>
+  <tag k="shahrdari:name:main" v="شهید آیت"/>
+  <tag k="shahrdari:name:raw" v="شهید آیت"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="878613727" visible="true" version="6" changeset="184698136" timestamp="2026-06-27T14:49:00Z" user="Gitasaleh Virast" uid="22419583">
+  <nd ref="6757648617"/>
+  <nd ref="26460114"/>
+  <tag k="full_name:fa" v="خیابان شهید دکتر آیت"/>
+  <tag k="highway" v="primary"/>
+  <tag k="maxspeed" v="40"/>
+  <tag k="name" v="شهید دکتر آیت"/>
+  <tag k="name:en" v="Shahid Dr. Ayat St."/>
+  <tag k="name:fa" v="شهید دکتر آیت"/>
+  <tag k="old_name" v="نارمک"/>
+  <tag k="old_name:en" v="Narmak St."/>
+  <tag k="old_name:fa" v="نارمک"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="ref" v="241"/>
+  <tag k="shahrdari:districts" v="4;8"/>
+  <tag k="shahrdari:name:main" v="شهید آیت"/>
+  <tag k="shahrdari:name:raw" v="شهید آیت"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="878613729" visible="true" version="7" changeset="184698136" timestamp="2026-06-27T14:49:00Z" user="Gitasaleh Virast" uid="22419583">
+  <nd ref="6757648618"/>
+  <nd ref="6757648617"/>
+  <tag k="full_name:fa" v="خیابان شهید دکتر آیت"/>
+  <tag k="highway" v="primary"/>
+  <tag k="maxspeed" v="40"/>
+  <tag k="name" v="شهید دکتر آیت"/>
+  <tag k="name:en" v="Shahid Dr. Ayat St."/>
+  <tag k="name:fa" v="شهید دکتر آیت"/>
+  <tag k="old_name" v="نارمک"/>
+  <tag k="old_name:en" v="Narmak St."/>
+  <tag k="old_name:fa" v="نارمک"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="ref" v="241"/>
+  <tag k="shahrdari:districts" v="4;8"/>
+  <tag k="shahrdari:name:main" v="شهید آیت"/>
+  <tag k="shahrdari:name:raw" v="شهید آیت"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="888178137" visible="true" version="5" changeset="184689064" timestamp="2026-06-27T10:35:04Z" user="Gitasaleh Virast" uid="22419583">
+  <nd ref="1638141790"/>
+  <nd ref="2299606492"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="maxspeed" v="40"/>
+  <tag k="name" v="دردشت"/>
+  <tag k="name:en" v="Dardasht St."/>
+  <tag k="name:fa" v="دردشت"/>
+  <tag k="ref" v="231"/>
+  <tag k="shahrdari:districts" v="8"/>
+  <tag k="shahrdari:name:full" v="دردشت"/>
+  <tag k="shahrdari:name:main" v="دردشت"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="895975285" visible="true" version="4" changeset="141037087" timestamp="2023-09-09T19:23:51Z" user="secondaryhighway" uid="19233464">
+  <nd ref="4600433588"/>
+  <nd ref="761580010"/>
+  <tag k="alt_name" v="بزرگراه خاوران"/>
+  <tag k="alt_name:en" v="Khavaran Expressway"/>
+  <tag k="highway" v="primary"/>
+  <tag k="maxspeed" v="60"/>
+  <tag k="name" v="خاوران"/>
+  <tag k="name:en" v="Khavaran"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="ref" v="178"/>
+ </way>
+ <way id="895975286" visible="true" version="4" changeset="141797250" timestamp="2023-09-27T02:56:12Z" user="secondaryhighway" uid="19233464">
+  <nd ref="675836484"/>
+  <nd ref="675836363"/>
+  <tag k="highway" v="trunk_link"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="895975288" visible="true" version="3" changeset="187051974" timestamp="2026-08-06T19:04:24Z" user="Gitasaleh Virast" uid="22419583">
+  <nd ref="675620646"/>
+  <nd ref="4583062336"/>
+  <nd ref="4583062337"/>
+  <nd ref="4583062339"/>
+  <nd ref="675620742"/>
+  <nd ref="675620743"/>
+  <nd ref="675620733"/>
+  <tag k="highway" v="trunk"/>
+  <tag k="lit" v="yes"/>
+  <tag k="loc_name" v="افسریه"/>
+  <tag k="maxspeed" v="80"/>
+  <tag k="name" v="بزرگراه بسیج"/>
+  <tag k="name:en" v="Basij Expressway"/>
+  <tag k="old_name" v="افسریه"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="ref" v="51"/>
+ </way>
+ <way id="895975290" visible="true" version="3" changeset="150619679" timestamp="2024-04-28T13:51:05Z" user="Khashayarmhm" uid="16351944">
+  <nd ref="1637587503"/>
+  <nd ref="9814880789"/>
+  <nd ref="600913051"/>
+  <nd ref="1637587598"/>
+  <tag k="highway" v="trunk"/>
+  <tag k="loc_name" v="افسریه"/>
+  <tag k="maxspeed" v="80"/>
+  <tag k="name" v="بزرگراه بسیج"/>
+  <tag k="name:en" v="Basij Expressway"/>
+  <tag k="old_name" v="افسریه"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="ref" v="51"/>
+ </way>
+ <way id="895975293" visible="true" version="5" changeset="186310554" timestamp="2026-07-24T18:20:59Z" user="Gitasaleh Virast" uid="22419583">
+  <nd ref="14046813513"/>
+  <nd ref="7693681389"/>
+  <nd ref="13202580512"/>
+  <nd ref="7693670584"/>
+  <nd ref="7693681411"/>
+  <tag k="access" v="no"/>
+  <tag k="bus" v="yes"/>
+  <tag k="highway" v="busway"/>
+  <tag k="name" v="تندرو خاوران به علم و صنعت"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="895980316" visible="true" version="6" changeset="189623561" timestamp="2026-09-27T10:45:21Z" user="sajjad_samaei" uid="21834975">
+  <nd ref="761580010"/>
+  <nd ref="2317727207"/>
+  <nd ref="675836111"/>
+  <tag k="alt_name" v="بزرگراه خاوران"/>
+  <tag k="alt_name:en" v="Khavaran Expressway"/>
+  <tag k="highway" v="primary"/>
+  <tag k="maxspeed" v="60"/>
+  <tag k="name" v="خاوران"/>
+  <tag k="name:en" v="Khavaran"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="ref" v="178"/>
+ </way>
+ <way id="895980317" visible="true" version="3" changeset="173000738" timestamp="2025-10-08T11:57:19Z" user="Claudius Henrichs" uid="18069">
+  <nd ref="5582724144"/>
+  <nd ref="13202580519"/>
+  <nd ref="13202580518"/>
+  <nd ref="4600433588"/>
+  <tag k="access" v="no"/>
+  <tag k="bus" v="yes"/>
+  <tag k="highway" v="service"/>
+  <tag k="oneway" v="yes"/>
+ </way>
+ <way id="921069300" visible="true" version="1" changeset="101529565" timestamp="2021-03-22T21:12:14Z" user="Hadi Omid" uid="3817321">
+  <nd ref="1637587598"/>
+  <nd ref="6425930317"/>
+  <nd ref="6425930316"/>
+  <nd ref="6426042510"/>
+  <nd ref="1637587620"/>
+  <nd ref="6426042509"/>
+  <nd ref="6426042508"/>
+  <nd ref="6426042507"/>
+  <nd ref="1637587631"/>
+  <tag k="destination" v="پیروزی;نیروی هوایی"/>
+  <tag k="highway" v="trunk_link"/>
+  <tag k="lanes" v="1"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="921069301" visible="true" version="1" changeset="101529565" timestamp="2021-03-22T21:12:14Z" user="Hadi Omid" uid="3817321">
+  <nd ref="1637587631"/>
+  <nd ref="5758102588"/>
+  <tag k="destination" v="پیروزی;نیروی هوایی"/>
+  <tag k="highway" v="trunk_link"/>
+  <tag k="lanes" v="1"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="921069302" visible="true" version="1" changeset="101529565" timestamp="2021-03-22T21:12:14Z" user="Hadi Omid" uid="3817321">
+  <nd ref="5758102588"/>
+  <nd ref="1637587640"/>
+  <nd ref="6426042521"/>
+  <nd ref="1637587645"/>
+  <tag k="destination" v="پیروزی;نیروی هوایی"/>
+  <tag k="highway" v="trunk_link"/>
+  <tag k="lanes" v="1"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="954608897" visible="true" version="7" changeset="184698136" timestamp="2026-06-27T14:49:00Z" user="Gitasaleh Virast" uid="22419583">
+  <nd ref="7057629007"/>
+  <nd ref="1638140407"/>
+  <tag k="full_name:fa" v="خیابان شهید دکتر آیت"/>
+  <tag k="highway" v="primary"/>
+  <tag k="maxspeed" v="40"/>
+  <tag k="name" v="شهید دکتر آیت"/>
+  <tag k="name:en" v="Shahid Dr. Ayat St."/>
+  <tag k="name:fa" v="شهید دکتر آیت"/>
+  <tag k="old_name" v="نارمک"/>
+  <tag k="old_name:en" v="Narmak St."/>
+  <tag k="old_name:fa" v="نارمک"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="ref" v="241"/>
+  <tag k="shahrdari:districts" v="4;8"/>
+  <tag k="shahrdari:name:main" v="شهید آیت"/>
+  <tag k="shahrdari:name:raw" v="شهید آیت"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="979838432" visible="true" version="9" changeset="191598838" timestamp="2026-11-07T11:26:36Z" user="snapp-map-editor" uid="24334510">
+  <nd ref="1638141726"/>
+  <nd ref="4466855542"/>
+  <nd ref="1920801121"/>
+  <nd ref="4314658586"/>
+  <nd ref="4466855544"/>
+  <nd ref="1861591856"/>
+  <nd ref="4314708994"/>
+  <nd ref="4314684311"/>
+  <nd ref="4314659189"/>
+  <nd ref="4314684315"/>
+  <nd ref="9064318978"/>
+  <nd ref="9064318977"/>
+  <nd ref="9064318979"/>
+  <nd ref="9064318980"/>
+  <nd ref="371084141"/>
+  <nd ref="4469086008"/>
+  <nd ref="1638141770"/>
+  <nd ref="1638141782"/>
+  <nd ref="1638141784"/>
+  <nd ref="14046813513"/>
+  <tag k="highway" v="primary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="maxspeed" v="30"/>
+  <tag k="name" v="میدان نبوت"/>
+  <tag k="name:en" v="Nobovat Sq."/>
+  <tag k="name:fa" v="میدان نبوت"/>
+  <tag k="old_name" v="میدان هفت حوض"/>
+  <tag k="old_name:en" v="Haft Hous Sq."/>
+  <tag k="old_name:fa" v="میدان هفت حوض"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="surface" v="asphalt"/>
+  <tag k="wikidata" v="Q5638432"/>
+  <tag k="wikipedia" v="fa:هفت حوض (تهران)"/>
+ </way>
+ <way id="991764264" visible="true" version="3" changeset="184075283" timestamp="2026-06-13T23:26:39Z" user="amta68" uid="23419894">
+  <nd ref="4081371606"/>
+  <nd ref="602758575"/>
+  <tag k="highway" v="primary"/>
+  <tag k="maxspeed" v="60"/>
+  <tag k="name" v="سی متری نیروی هوایی"/>
+  <tag k="name:en" v="30 Metri Nirooye Havayi"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="ref" v="341"/>
+  <tag k="shahrdari:districts" v="13"/>
+  <tag k="shahrdari:name:main" v="30 متری نیروی هوایی"/>
+  <tag k="shahrdari:name:raw" v="30 متری نیروی هوایی"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="991764265" visible="true" version="7" changeset="184698136" timestamp="2026-06-27T14:49:00Z" user="Gitasaleh Virast" uid="22419583">
+  <nd ref="13308095837"/>
+  <nd ref="602758584"/>
+  <nd ref="1638070393"/>
+  <nd ref="2055638145"/>
+  <nd ref="1638070476"/>
+  <nd ref="2055636270"/>
+  <nd ref="1638070565"/>
+  <nd ref="1638070687"/>
+  <nd ref="4962242449"/>
+  <nd ref="736867068"/>
+  <tag k="full_name:fa" v="خیابان امامت"/>
+  <tag k="highway" v="primary"/>
+  <tag k="maxspeed" v="50"/>
+  <tag k="name" v="امامت"/>
+  <tag k="name:en" v="Emamat St."/>
+  <tag k="name:fa" v="امامت"/>
+  <tag k="old_name" v="وثوق"/>
+  <tag k="old_name:en" v="Vousouq St."/>
+  <tag k="old_name:fa" v="وثوق"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="ref" v="331"/>
+  <tag k="shahrdari:districts" v="13"/>
+  <tag k="shahrdari:name:raw" v="امامت"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="991764268" visible="true" version="7" changeset="189646836" timestamp="2026-09-27T19:19:34Z" user="amir-shimbal-hali" uid="24599656">
+  <nd ref="602146932"/>
+  <nd ref="602147073"/>
+  <nd ref="602146939"/>
+  <nd ref="14224961755"/>
+  <nd ref="602758692"/>
+  <nd ref="602758495"/>
+  <nd ref="602758509"/>
+  <nd ref="4081371603"/>
+  <nd ref="12571062512"/>
+  <nd ref="4081371606"/>
+  <tag k="highway" v="primary"/>
+  <tag k="lit" v="yes"/>
+  <tag k="maxspeed" v="60"/>
+  <tag k="name" v="سی متری نیروی هوایی"/>
+  <tag k="name:en" v="30m Nirooye Havayi St."/>
+  <tag k="name:fa" v="سی متری نیروی هوایی"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="ref" v="341"/>
+  <tag k="shahrdari:districts" v="13"/>
+  <tag k="shahrdari:name:main" v="30 متری نیروی هوایی"/>
+  <tag k="shahrdari:name:raw" v="30 متری نیروی هوایی"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="991764269" visible="true" version="7" changeset="184698136" timestamp="2026-06-27T14:49:00Z" user="Gitasaleh Virast" uid="22419583">
+  <nd ref="602147257"/>
+  <nd ref="602147171"/>
+  <nd ref="602146986"/>
+  <nd ref="602147005"/>
+  <nd ref="9906018525"/>
+  <nd ref="9906018524"/>
+  <nd ref="602147023"/>
+  <nd ref="602146936"/>
+  <nd ref="602146932"/>
+  <tag k="highway" v="primary"/>
+  <tag k="lit" v="yes"/>
+  <tag k="maxspeed" v="60"/>
+  <tag k="name" v="سی متری نیروی هوایی"/>
+  <tag k="name:en" v="30m Nirooye Havayi St."/>
+  <tag k="name:fa" v="سی متری نیروی هوایی"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="ref" v="341"/>
+  <tag k="shahrdari:districts" v="13"/>
+  <tag k="shahrdari:name:main" v="30 متری نیروی هوایی"/>
+  <tag k="shahrdari:name:raw" v="30 متری نیروی هوایی"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="1054325400" visible="true" version="2" changeset="186505970" timestamp="2026-07-28T08:55:52Z" user="GIS-MAN" uid="13196731">
+  <nd ref="2299606492"/>
+  <nd ref="14055835806"/>
+  <nd ref="4287476218"/>
+  <nd ref="4287476219"/>
+  <nd ref="4317246992"/>
+  <tag k="bicycle" v="no"/>
+  <tag k="bus" v="yes"/>
+  <tag k="busway" v="yes"/>
+  <tag k="foot" v="yes"/>
+  <tag k="highway" v="service"/>
+  <tag k="horse" v="no"/>
+  <tag k="maxspeed" v="30"/>
+  <tag k="motor_vehicle" v="yes"/>
+  <tag k="name" v="ورودی اتوبوس های بی آرتی علم و صنعت"/>
+  <tag k="oneway" v="no"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="1242464430" visible="true" version="2" changeset="184075283" timestamp="2026-06-13T23:26:39Z" user="amta68" uid="23419894">
+  <nd ref="602147264"/>
+  <nd ref="6425730178"/>
+  <nd ref="1637587807"/>
+  <nd ref="6425730183"/>
+  <nd ref="6425730182"/>
+  <nd ref="3904640447"/>
+  <tag k="highway" v="primary"/>
+  <tag k="maxspeed" v="60"/>
+  <tag k="name" v="سی متری نیروی هوایی"/>
+  <tag k="name:en" v="30 Metri Nirooye Havayi"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="ref" v="341"/>
+  <tag k="shahrdari:districts" v="13"/>
+  <tag k="shahrdari:name:main" v="30 متری نیروی هوایی"/>
+  <tag k="shahrdari:name:raw" v="30 متری نیروی هوایی"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="1242464431" visible="true" version="3" changeset="184698136" timestamp="2026-06-27T14:49:00Z" user="Gitasaleh Virast" uid="22419583">
+  <nd ref="3904640447"/>
+  <nd ref="602147266"/>
+  <nd ref="1637587837"/>
+  <nd ref="1637587842"/>
+  <nd ref="1637587850"/>
+  <nd ref="11016547433"/>
+  <nd ref="1637587864"/>
+  <nd ref="601488208"/>
+  <tag k="highway" v="primary"/>
+  <tag k="lit" v="yes"/>
+  <tag k="maxspeed" v="60"/>
+  <tag k="name" v="سی متری نیروی هوایی"/>
+  <tag k="name:en" v="30m Nirooye Havayi St."/>
+  <tag k="name:fa" v="سی متری نیروی هوایی"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="ref" v="341"/>
+  <tag k="shahrdari:districts" v="13"/>
+  <tag k="shahrdari:name:main" v="30 متری نیروی هوایی"/>
+  <tag k="shahrdari:name:raw" v="30 متری نیروی هوایی"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="1277831013" visible="true" version="1" changeset="150619679" timestamp="2024-04-28T13:51:05Z" user="Khashayarmhm" uid="16351944">
+  <nd ref="7722149359"/>
+  <nd ref="6426042598"/>
+  <nd ref="1637587503"/>
+  <tag k="highway" v="trunk"/>
+  <tag k="loc_name" v="افسریه"/>
+  <tag k="maxspeed" v="80"/>
+  <tag k="name" v="بزرگراه بسیج"/>
+  <tag k="name:en" v="Basij Expressway"/>
+  <tag k="old_name" v="افسریه"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="ref" v="51"/>
+ </way>
+ <way id="1436412599" visible="true" version="1" changeset="173000738" timestamp="2025-10-08T11:57:19Z" user="Claudius Henrichs" uid="18069">
+  <nd ref="5770180730"/>
+  <nd ref="5770180703"/>
+  <nd ref="5582724144"/>
+  <tag k="access" v="no"/>
+  <tag k="bus" v="yes"/>
+  <tag k="highway" v="service"/>
+  <tag k="oneway" v="yes"/>
+ </way>
+ <way id="1436412600" visible="true" version="1" changeset="173000738" timestamp="2025-10-08T11:57:19Z" user="Claudius Henrichs" uid="18069">
+  <nd ref="13202580524"/>
+  <nd ref="13202580523"/>
+  <tag k="bus" v="yes"/>
+  <tag k="name" v="خط ۳ سامانه اتوبوسهای تندروی تهران (پایانه خاوران - پایانه علم و صنعت)"/>
+  <tag k="public_transport" v="platform"/>
+ </way>
+ <way id="1451057100" visible="true" version="3" changeset="184698136" timestamp="2026-06-27T14:49:00Z" user="Gitasaleh Virast" uid="22419583">
+  <nd ref="602758526"/>
+  <nd ref="602758541"/>
+  <nd ref="602758553"/>
+  <nd ref="602758578"/>
+  <nd ref="602758582"/>
+  <nd ref="13308095838"/>
+  <tag k="full_name:fa" v="خیابان امامت"/>
+  <tag k="highway" v="primary"/>
+  <tag k="maxspeed" v="50"/>
+  <tag k="name" v="امامت"/>
+  <tag k="name:en" v="Emamat St."/>
+  <tag k="name:fa" v="امامت"/>
+  <tag k="old_name" v="وثوق"/>
+  <tag k="old_name:en" v="Vousouq St."/>
+  <tag k="old_name:fa" v="وثوق"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="ref" v="331"/>
+  <tag k="shahrdari:districts" v="13"/>
+  <tag k="shahrdari:name:raw" v="امامت"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="1451057101" visible="true" version="3" changeset="184698136" timestamp="2026-06-27T14:49:00Z" user="Gitasaleh Virast" uid="22419583">
+  <nd ref="13308095838"/>
+  <nd ref="13308095837"/>
+  <tag k="bridge" v="yes"/>
+  <tag k="full_name:fa" v="خیابان امامت"/>
+  <tag k="highway" v="primary"/>
+  <tag k="layer" v="1"/>
+  <tag k="maxspeed" v="50"/>
+  <tag k="name" v="امامت"/>
+  <tag k="name:en" v="Emamat St."/>
+  <tag k="name:fa" v="امامت"/>
+  <tag k="old_name" v="وثوق"/>
+  <tag k="old_name:en" v="Vousouq St."/>
+  <tag k="old_name:fa" v="وثوق"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="ref" v="331"/>
+  <tag k="shahrdari:districts" v="13"/>
+  <tag k="shahrdari:name:raw" v="امامت"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="1544189993" visible="true" version="2" changeset="186310554" timestamp="2026-07-24T18:20:59Z" user="Gitasaleh Virast" uid="22419583">
+  <nd ref="7693681411"/>
+  <nd ref="14046813509"/>
+  <nd ref="14046813510"/>
+  <nd ref="14046813511"/>
+  <nd ref="14046813512"/>
+  <tag k="highway" v="busway"/>
+  <tag k="name" v="تندرو خاوران به علم و صنعت"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="1547767773" visible="true" version="1" changeset="187051974" timestamp="2026-08-06T19:04:24Z" user="Gitasaleh Virast" uid="22419583">
+  <nd ref="675620733"/>
+  <nd ref="675620744"/>
+  <tag k="highway" v="trunk"/>
+  <tag k="lit" v="yes"/>
+  <tag k="loc_name" v="افسریه"/>
+  <tag k="maxspeed" v="80"/>
+  <tag k="name" v="بزرگراه بسیج"/>
+  <tag k="name:en" v="Basij Expressway"/>
+  <tag k="old_name" v="افسریه"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="ref" v="51"/>
+ </way>
+ <relation id="12198055" visible="true" version="23" changeset="188540341" timestamp="2026-09-04T18:50:24Z" user="Gitasaleh Virast" uid="22419583">
+  <member type="node" ref="5770180730" role="stop_entry_only"/>
+  <member type="way" ref="1436412600" role="platform"/>
+  <member type="node" ref="4167271089" role="platform"/>
+  <member type="node" ref="5041827910" role="platform"/>
+  <member type="node" ref="5041827908" role="platform"/>
+  <member type="node" ref="5041827915" role="platform"/>
+  <member type="node" ref="5041827914" role="platform"/>
+  <member type="node" ref="5041827913" role="platform"/>
+  <member type="node" ref="5041827909" role="platform"/>
+  <member type="node" ref="5041827904" role="platform"/>
+  <member type="node" ref="4296872309" role="platform"/>
+  <member type="node" ref="5041827911" role="platform"/>
+  <member type="node" ref="5041827907" role="platform"/>
+  <member type="node" ref="4405543592" role="platform"/>
+  <member type="node" ref="5041868206" role="platform"/>
+  <member type="node" ref="4289184338" role="platform"/>
+  <member type="node" ref="4309832102" role="platform"/>
+  <member type="node" ref="7693670584" role="stop"/>
+  <member type="node" ref="13202580522" role="platform_exit_only"/>
+  <member type="way" ref="1436412599" role=""/>
+  <member type="way" ref="895980317" role=""/>
+  <member type="way" ref="895975285" role=""/>
+  <member type="way" ref="895980316" role=""/>
+  <member type="way" ref="406508265" role=""/>
+  <member type="way" ref="53472478" role=""/>
+  <member type="way" ref="53472471" role=""/>
+  <member type="way" ref="895975286" role=""/>
+  <member type="way" ref="685762335" role=""/>
+  <member type="way" ref="523284841" role=""/>
+  <member type="way" ref="895975288" role=""/>
+  <member type="way" ref="1547767773" role=""/>
+  <member type="way" ref="827132466" role=""/>
+  <member type="way" ref="1277831013" role=""/>
+  <member type="way" ref="895975290" role=""/>
+  <member type="way" ref="921069300" role=""/>
+  <member type="way" ref="921069301" role=""/>
+  <member type="way" ref="921069302" role=""/>
+  <member type="way" ref="150894186" role=""/>
+  <member type="way" ref="764330491" role=""/>
+  <member type="way" ref="439967431" role=""/>
+  <member type="way" ref="150894167" role=""/>
+  <member type="way" ref="150894191" role=""/>
+  <member type="way" ref="1242464430" role=""/>
+  <member type="way" ref="1242464431" role=""/>
+  <member type="way" ref="706764933" role=""/>
+  <member type="way" ref="991764269" role=""/>
+  <member type="way" ref="991764268" role=""/>
+  <member type="way" ref="991764264" role=""/>
+  <member type="way" ref="47325453" role=""/>
+  <member type="way" ref="1451057100" role=""/>
+  <member type="way" ref="1451057101" role=""/>
+  <member type="way" ref="991764265" role=""/>
+  <member type="way" ref="59421464" role=""/>
+  <member type="way" ref="4344231" role=""/>
+  <member type="way" ref="150956513" role=""/>
+  <member type="way" ref="878613729" role=""/>
+  <member type="way" ref="878613727" role=""/>
+  <member type="way" ref="878613726" role=""/>
+  <member type="way" ref="755588233" role=""/>
+  <member type="way" ref="954608897" role=""/>
+  <member type="way" ref="632478251" role=""/>
+  <member type="way" ref="979838432" role=""/>
+  <member type="way" ref="895975293" role=""/>
+  <member type="way" ref="1544189993" role=""/>
+  <member type="way" ref="706645956" role=""/>
+  <member type="way" ref="706424708" role=""/>
+  <member type="way" ref="220881924" role=""/>
+  <member type="way" ref="888178137" role=""/>
+  <member type="way" ref="1054325400" role=""/>
+  <member type="way" ref="193436770" role=""/>
+  <tag k="colour" v="#039239"/>
+  <tag k="from" v="پایانه خاوران"/>
+  <tag k="name" v="خاوران به علم و صنعت"/>
+  <tag k="name:en" v="103 in days &amp; 903 in nights: Khavaran Terminal → Elmo Sanat Terminal"/>
+  <tag k="name:fa" v="خاوران به علم و صنعت"/>
+  <tag k="network" v="سامانه ۳"/>
+  <tag k="operator" v="شرکت واحد اتوبوسرانی تهران و حومه"/>
+  <tag k="public_transport:version" v="2"/>
+  <tag k="ref" v="103;903"/>
+  <tag k="route" v="bus"/>
+  <tag k="to" v="پایانه علم و صنعت"/>
+  <tag k="type" v="route"/>
+ </relation>
+</osm>

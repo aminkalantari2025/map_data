@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2085790 spike-07.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="4447043734" visible="true" version="4" changeset="173185175" timestamp="2025-10-12T14:50:18Z" user="Nastaran_Sabouri" uid="10924444" lat="35.6908955" lon="51.4679657">
+  <tag k="description" v="ورودی ایستگاه پیروزی اینجاست لطفا پاکش نکنید"/>
+  <tag k="name" v="پیروزی"/>
+  <tag k="name:en" v="Piroozi"/>
+  <tag k="railway" v="subway_entrance"/>
+ </node>
+ <node id="4544628125" visible="true" version="16" changeset="187980937" timestamp="2026-08-25T10:21:35Z" user="Nastaran_Sabouri" uid="10924444" lat="35.6909860" lon="51.4678610">
+  <tag k="name" v="ایستگاه مترو پیروزی"/>
+  <tag k="name:ar" v="بيروزي"/>
+  <tag k="name:en" v="Pirouzi metro station"/>
+  <tag k="name:fa" v="پیروزی"/>
+  <tag k="name:hi" v="पीरूज़ी"/>
+  <tag k="name:ml" v="പിറൂസി"/>
+  <tag k="public_transport" v="stop_position"/>
+  <tag k="railway" v="stop"/>
+  <tag k="subway" v="yes"/>
+ </node>
+ <node id="14075125227" visible="true" version="2" changeset="187980937" timestamp="2026-08-25T10:21:35Z" user="Nastaran_Sabouri" uid="10924444" lat="35.6910017" lon="51.4678624">
+  <tag k="addr:city" v="شهر تهران"/>
+  <tag k="addr:street" v="پیروزی"/>
+  <tag k="internet_access" v="no"/>
+  <tag k="name" v="ایستگاه مترو پیروزی"/>
+  <tag k="name:ar" v="بيروزي"/>
+  <tag k="name:en" v="Pirouzi metro station"/>
+  <tag k="name:fa" v="پیروزی"/>
+  <tag k="name:hi" v="पीरूज़ी"/>
+  <tag k="name:ml" v="പിറൂസി"/>
+  <tag k="network" v="متروی تهران"/>
+  <tag k="network:wikidata" v="Q714823"/>
+  <tag k="operator" v="Tehran Urban and Suburban Railway Company"/>
+  <tag k="public_transport" v="station"/>
+  <tag k="railway" v="station"/>
+  <tag k="station" v="subway"/>
+  <tag k="subway" v="yes"/>
+  <tag k="wikidata" v="Q5701801"/>
+  <tag k="wikipedia" v="fa:ایستگاه متروی پیروزی"/>
+ </node>
+ <relation id="7685433" visible="true" version="3" changeset="186989066" timestamp="2026-08-05T16:25:11Z" user="Gitasaleh Virast" uid="22419583">
+  <member type="node" ref="4544628125" role="stop"/>
+  <member type="node" ref="4447043734" role=""/>
+  <member type="node" ref="14075125227" role="station"/>
+  <tag k="name" v="ایستگاه مترو پیروزی"/>
+  <tag k="name:en" v="Piroozi metro station"/>
+  <tag k="public_transport" v="stop_area"/>
+  <tag k="type" v="public_transport"/>
+ </relation>
+</osm>

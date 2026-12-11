@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2030267 spike-07.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="2103969893" visible="true" version="4" changeset="158086788" timestamp="2024-10-19T11:51:09Z" user="sajjad_samaei" uid="21834975" lat="35.6545856" lon="51.4554658"/>
+ <node id="2103969898" visible="true" version="3" changeset="122247102" timestamp="2022-06-11T12:18:39Z" user="tvchkisdsd" uid="14540902" lat="35.6550749" lon="51.4554980"/>
+ <node id="2103969899" visible="true" version="3" changeset="122247102" timestamp="2022-06-11T12:18:39Z" user="tvchkisdsd" uid="14540902" lat="35.6543797" lon="51.4554521"/>
+ <node id="4515294643" visible="true" version="2" changeset="65880552" timestamp="2018-12-30T05:53:58Z" user="Amin Saleh" uid="6270762" lat="35.6593534" lon="51.4602780"/>
+ <node id="4515294644" visible="true" version="2" changeset="65880552" timestamp="2018-12-30T05:53:58Z" user="Amin Saleh" uid="6270762" lat="35.6601663" lon="51.4574657"/>
+ <node id="4515294645" visible="true" version="2" changeset="65880552" timestamp="2018-12-30T05:53:58Z" user="Amin Saleh" uid="6270762" lat="35.6603482" lon="51.4568435"/>
+ <node id="4515294652" visible="true" version="2" changeset="65880552" timestamp="2018-12-30T05:53:59Z" user="Amin Saleh" uid="6270762" lat="35.6597707" lon="51.4588699"/>
+ <node id="4515294664" visible="true" version="2" changeset="65880552" timestamp="2018-12-30T05:53:59Z" user="Amin Saleh" uid="6270762" lat="35.6589372" lon="51.4609633"/>
+ <node id="5637867556" visible="true" version="4" changeset="65890542" timestamp="2018-12-30T15:54:26Z" user="Navid Hosseinzadeh" uid="3479687" lat="35.6522919" lon="51.4560313">
+  <tag k="name" v="مینایی"/>
+  <tag k="name:en" v="Minayi"/>
+  <tag k="place" v="neighbourhood"/>
+ </node>
+ <node id="6172363410" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:35Z" user="Amin Saleh" uid="6270762" lat="35.6560692" lon="51.4555208"/>
+ <node id="6172363430" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:36Z" user="Amin Saleh" uid="6270762" lat="35.6571437" lon="51.4606851"/>
+ <node id="6172363431" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:36Z" user="Amin Saleh" uid="6270762" lat="35.6561347" lon="51.4606395"/>
+ <node id="6172363432" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:36Z" user="Amin Saleh" uid="6270762" lat="35.6547911" lon="51.4607334"/>
+ <node id="6172363433" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:36Z" user="Amin Saleh" uid="6270762" lat="35.6507580" lon="51.4592233"/>
+ <node id="6172363434" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:36Z" user="Amin Saleh" uid="6270762" lat="35.6456757" lon="51.4572459"/>
+ <node id="6172363435" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:36Z" user="Amin Saleh" uid="6270762" lat="35.6603004" lon="51.4567141"/>
+ <node id="6172363436" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:36Z" user="Amin Saleh" uid="6270762" lat="35.6598177" lon="51.4565130"/>
+ <node id="6172363437" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:36Z" user="Amin Saleh" uid="6270762" lat="35.6589689" lon="51.4562085"/>
+ <node id="6172363438" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:36Z" user="Amin Saleh" uid="6270762" lat="35.6588174" lon="51.4561991"/>
+ <node id="6172363439" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:36Z" user="Amin Saleh" uid="6270762" lat="35.6585014" lon="51.4562353"/>
+ <node id="6172363440" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:36Z" user="Amin Saleh" uid="6270762" lat="35.6581081" lon="51.4561830"/>
+ <node id="6172363441" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:36Z" user="Amin Saleh" uid="6270762" lat="35.6575545" lon="51.4558531"/>
+ <node id="6172363442" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:36Z" user="Amin Saleh" uid="6270762" lat="35.6570336" lon="51.4556345"/>
+ <node id="6172363443" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:36Z" user="Amin Saleh" uid="6270762" lat="35.6566206" lon="51.4555554"/>
+ <node id="6172363444" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:36Z" user="Amin Saleh" uid="6270762" lat="35.6537111" lon="51.4553744"/>
+ <node id="6172363445" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:36Z" user="Amin Saleh" uid="6270762" lat="35.6527565" lon="51.4552483"/>
+ <node id="6172363446" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:36Z" user="Amin Saleh" uid="6270762" lat="35.6517921" lon="51.4549264"/>
+ <node id="6172363447" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:36Z" user="Amin Saleh" uid="6270762" lat="35.6503068" lon="51.4540064"/>
+ <node id="6172363448" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:36Z" user="Amin Saleh" uid="6270762" lat="35.6503242" lon="51.4538804"/>
+ <node id="6172363449" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:36Z" user="Amin Saleh" uid="6270762" lat="35.6493652" lon="51.4530663"/>
+ <node id="6172363450" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:36Z" user="Amin Saleh" uid="6270762" lat="35.6478880" lon="51.4518694"/>
+ <node id="6172363457" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:36Z" user="Amin Saleh" uid="6270762" lat="35.6454899" lon="51.4499080"/>
+ <node id="6172363458" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:36Z" user="Amin Saleh" uid="6270762" lat="35.6455465" lon="51.4521423"/>
+ <node id="6172363459" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:36Z" user="Amin Saleh" uid="6270762" lat="35.6454114" lon="51.4546609"/>
+ <node id="6172363460" visible="true" version="2" changeset="137334057" timestamp="2023-06-14T15:25:37Z" user="shokrian" uid="3790533" lat="35.6450064" lon="51.4569793"/>
+ <node id="6848941862" visible="true" version="1" changeset="75255628" timestamp="2019-10-03T23:58:06Z" user="ali dini" uid="5864298" lat="35.6452119" lon="51.4558786"/>
+ <node id="7483914604" visible="true" version="1" changeset="84664269" timestamp="2020-05-05T05:27:13Z" user="Nastaran_Sabouri" uid="10924444" lat="35.6575092" lon="51.4607418"/>
+ <way id="659256885" visible="true" version="4" changeset="122247102" timestamp="2022-06-11T12:18:39Z" user="tvchkisdsd" uid="14540902">
+  <nd ref="6172363448"/>
+  <nd ref="6172363447"/>
+  <nd ref="6172363446"/>
+  <nd ref="6172363445"/>
+  <nd ref="6172363444"/>
+  <nd ref="2103969899"/>
+  <nd ref="2103969893"/>
+  <nd ref="2103969898"/>
+  <nd ref="6172363410"/>
+  <tag k="admin_level" v="11"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="name" v="مرز محله"/>
+ </way>
+ <way id="659256886" visible="true" version="3" changeset="80341653" timestamp="2020-01-31T00:51:00Z" user="OSMIran" uid="10314471">
+  <nd ref="6172363457"/>
+  <nd ref="6172363450"/>
+  <nd ref="6172363449"/>
+  <nd ref="6172363448"/>
+  <tag k="admin_level" v="11"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="name" v="مرز محله"/>
+ </way>
+ <way id="659256889" visible="true" version="4" changeset="80341653" timestamp="2020-01-31T00:51:00Z" user="OSMIran" uid="10314471">
+  <nd ref="6172363460"/>
+  <nd ref="6848941862"/>
+  <nd ref="6172363459"/>
+  <nd ref="6172363458"/>
+  <nd ref="6172363457"/>
+  <tag k="admin_level" v="11"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="name" v="مرز محله"/>
+ </way>
+ <way id="659256921" visible="true" version="6" changeset="188146316" timestamp="2026-08-28T12:51:19Z" user="Gitasaleh Virast" uid="22419583">
+  <nd ref="6172363432"/>
+  <nd ref="6172363431"/>
+  <nd ref="6172363430"/>
+  <nd ref="7483914604"/>
+  <nd ref="4515294664"/>
+  <tag k="admin_level" v="11"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="name" v="مرز محله"/>
+ </way>
+ <way id="659256922" visible="true" version="3" changeset="80341653" timestamp="2020-01-31T00:51:00Z" user="OSMIran" uid="10314471">
+  <nd ref="6172363410"/>
+  <nd ref="6172363443"/>
+  <nd ref="6172363442"/>
+  <nd ref="6172363441"/>
+  <nd ref="6172363440"/>
+  <nd ref="6172363439"/>
+  <nd ref="6172363438"/>
+  <nd ref="6172363437"/>
+  <nd ref="6172363436"/>
+  <nd ref="6172363435"/>
+  <nd ref="4515294645"/>
+  <tag k="admin_level" v="11"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="name" v="مرز محله"/>
+ </way>
+ <way id="659256942" visible="true" version="4" changeset="80341735" timestamp="2020-01-31T00:59:46Z" user="OSMIran" uid="10314471">
+  <nd ref="4515294645"/>
+  <nd ref="4515294644"/>
+  <nd ref="4515294652"/>
+  <nd ref="4515294643"/>
+  <nd ref="4515294664"/>
+  <tag k="admin_level" v="9"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="name" v="مرز مناطق شهرداری"/>
+ </way>
+ <way id="1553193920" visible="true" version="1" changeset="188146316" timestamp="2026-08-28T12:51:19Z" user="Gitasaleh Virast" uid="22419583">
+  <nd ref="6172363460"/>
+  <nd ref="6172363434"/>
+  <nd ref="6172363433"/>
+  <nd ref="6172363432"/>
+  <tag k="admin_level" v="11"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="name" v="مرز محله"/>
+ </way>
+ <relation id="8321727" visible="true" version="6" changeset="188146316" timestamp="2026-08-28T12:51:19Z" user="Gitasaleh Virast" uid="22419583">
+  <member type="node" ref="5637867556" role="admin_centre"/>
+  <member type="way" ref="1553193920" role="outer"/>
+  <member type="way" ref="659256921" role="outer"/>
+  <member type="way" ref="659256942" role="outer"/>
+  <member type="way" ref="659256922" role="outer"/>
+  <member type="way" ref="659256885" role="outer"/>
+  <member type="way" ref="659256886" role="outer"/>
+  <member type="way" ref="659256889" role="outer"/>
+  <tag k="admin_level" v="11"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="is_in:city" v="تهران"/>
+  <tag k="name" v="مینایی"/>
+  <tag k="name:en" v="Minayi"/>
+  <tag k="place" v="neighbourhood"/>
+  <tag k="type" v="boundary"/>
+ </relation>
+</osm>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2035694 spike-07.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="3898405563" visible="true" version="3" changeset="78509345" timestamp="2019-12-17T06:38:49Z" user="shokrian" uid="3790533" lat="35.6680979" lon="51.4814983">
+  <tag k="proposed" v="station"/>
+  <tag k="public_transport" v="stop_position"/>
+  <tag k="railway" v="proposed"/>
+  <tag k="station" v="subway"/>
+ </node>
+ <relation id="7685456" visible="true" version="1" changeset="53285625" timestamp="2017-10-27T10:03:57Z" user="Zverik" uid="290271">
+  <member type="node" ref="3898405563" role="stop"/>
+  <tag k="name" v="station_with_no_name"/>
+  <tag k="public_transport" v="stop_area"/>
+  <tag k="type" v="public_transport"/>
+ </relation>
+</osm>

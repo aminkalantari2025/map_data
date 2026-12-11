@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2078309 spike-07.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <relation id="7645440" visible="true" version="6" changeset="173190028" timestamp="2025-10-12T16:24:44Z" user="f_kia" uid="15483956">
+  <member type="node" ref="5162910432" role="station"/>
+  <member type="node" ref="5162910434" role="stop"/>
+  <member type="node" ref="4443841290" role="entrance"/>
+  <member type="node" ref="4443793550" role="entrance"/>
+  <member type="node" ref="4443793548" role="entrance"/>
+  <member type="node" ref="4443793547" role="entrance"/>
+  <member type="node" ref="4443793545" role="entrance"/>
+  <member type="node" ref="2192231217" role="entrance"/>
+  <member type="node" ref="4443793556" role="entrance"/>
+  <member type="node" ref="9033082250" role="entrance"/>
+  <tag k="alt_name" v="ایستگاه مترو چهارراه ولیعصر"/>
+  <tag k="name" v="ایستگاه مترو تئاترشهر"/>
+  <tag k="name:en" v="Teatr-e Shahr Metro Station"/>
+  <tag k="public_transport" v="stop_area"/>
+  <tag k="type" v="public_transport"/>
+ </relation>
+ <relation id="7645441" visible="true" version="5" changeset="173190028" timestamp="2025-10-12T16:24:44Z" user="f_kia" uid="15483956">
+  <member type="node" ref="5162910432" role="station"/>
+  <member type="node" ref="2169732979" role="stop"/>
+  <member type="node" ref="4443841290" role="entrance"/>
+  <member type="node" ref="4443793550" role="entrance"/>
+  <member type="node" ref="4443793548" role="entrance"/>
+  <member type="node" ref="4443793547" role="entrance"/>
+  <member type="node" ref="4443793545" role="entrance"/>
+  <member type="node" ref="2192231217" role="entrance"/>
+  <member type="node" ref="4443793556" role="entrance"/>
+  <member type="node" ref="9033082250" role="entrance"/>
+  <tag k="alt_name" v="ایستگاه مترو چهارراه ولیعصر"/>
+  <tag k="name" v="ایستگاه مترو تئاترشهر"/>
+  <tag k="name:en" v="Teatr-e Shahr Metro Station"/>
+  <tag k="public_transport" v="stop_area"/>
+  <tag k="type" v="public_transport"/>
+ </relation>
+ <relation id="7645444" visible="true" version="1" changeset="52857737" timestamp="2017-10-12T11:51:20Z" user="Claudius Henrichs" uid="18069">
+  <member type="relation" ref="7645440" role=""/>
+  <member type="relation" ref="7645441" role=""/>
+  <tag k="name" v="تئاترشهر"/>
+  <tag k="name:en" v="Teatr-e Shahr"/>
+  <tag k="public_transport" v="stop_area_group"/>
+  <tag k="type" v="public_transport"/>
+ </relation>
+</osm>
