@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2060174 spike-07.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="5930756414" visible="true" version="11" changeset="187982246" timestamp="2026-08-25T10:53:11Z" user="Nastaran_Sabouri" uid="10924444" lat="35.6448426" lon="51.4446370">
+  <tag k="name" v="ایستگاه مترو بعثت"/>
+  <tag k="name:ar" v="بعثت"/>
+  <tag k="name:en" v="Be'sat metro station"/>
+  <tag k="public_transport" v="stop_position"/>
+  <tag k="railway" v="stop"/>
+  <tag k="subway" v="yes"/>
+ </node>
+ <node id="6388937499" visible="true" version="3" changeset="173210584" timestamp="2025-10-13T06:56:13Z" user="Elhamn1992" uid="15022952" lat="35.6447510" lon="51.4441738">
+  <tag k="name" v="بعثت شرق"/>
+  <tag k="name:en" v="Be'sat East"/>
+  <tag k="railway" v="subway_entrance"/>
+  <tag k="source" v="map.ir"/>
+ </node>
+ <node id="6444462277" visible="true" version="11" changeset="187982246" timestamp="2026-08-25T10:53:11Z" user="Nastaran_Sabouri" uid="10924444" lat="35.6448382" lon="51.4445887">
+  <tag k="addr:city" v="شهر تهران"/>
+  <tag k="addr:street" v="بزرگراه شهید رئیسی"/>
+  <tag k="internet_access" v="no"/>
+  <tag k="name" v="ایستگاه مترو بعثت"/>
+  <tag k="name:ar" v="بعثت"/>
+  <tag k="name:en" v="Be'sat metro station"/>
+  <tag k="name:fa" v="بعثت"/>
+  <tag k="name:hi" v="बेसत"/>
+  <tag k="name:ml" v="ബെസത്ത്"/>
+  <tag k="network" v="متروی تهران"/>
+  <tag k="network:wikidata" v="Q714823"/>
+  <tag k="operator" v="Tehran Urban and Suburban Railway Company"/>
+  <tag k="public_transport" v="station"/>
+  <tag k="railway" v="station"/>
+  <tag k="station" v="subway"/>
+  <tag k="subway" v="yes"/>
+  <tag k="wikidata" v="Q61064622"/>
+  <tag k="wikipedia" v="fa:ایستگاه متروی بعثت"/>
+ </node>
+ <node id="13229714562" visible="true" version="1" changeset="173210584" timestamp="2025-10-13T06:56:13Z" user="Elhamn1992" uid="15022952" lat="35.6454376" lon="51.4453375">
+  <tag k="name" v="بعثت غرب"/>
+  <tag k="name:en" v="Be'sat West"/>
+  <tag k="railway" v="subway_entrance"/>
+ </node>
+ <relation id="9468293" visible="true" version="3" changeset="173210584" timestamp="2025-10-13T06:56:13Z" user="Elhamn1992" uid="15022952">
+  <member type="node" ref="13229714562" role=""/>
+  <member type="node" ref="6444462277" role=""/>
+  <member type="node" ref="5930756414" role="stop"/>
+  <member type="node" ref="6388937499" role=""/>
+  <tag k="name" v="ایستگاه مترو بعثت"/>
+  <tag k="name:en" v="Be'sat Metro Station"/>
+  <tag k="public_transport" v="stop_area"/>
+  <tag k="type" v="public_transport"/>
+ </relation>
+</osm>

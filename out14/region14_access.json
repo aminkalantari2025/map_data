@@ -1,0 +1,69 @@
+{
+ "walk_minutes": 15,
+ "walk_radius_m": 1200,
+ "population": 515795,
+ "population_year": 1395,
+ "population_note": "جمعیت فقط در سطح منطقه موجود است؛ در سطح محله داده رسمی در دسترس نبود.",
+ "mahalle": 25,
+ "places_used": 1545,
+ "district": {
+  "edu": {
+   "label": "آموزش",
+   "total": 136,
+   "per_1000": 0.26
+  },
+  "health": {
+   "label": "سلامت",
+   "total": 104,
+   "per_1000": 0.2
+  },
+  "green": {
+   "label": "فضای سبز",
+   "total": 182,
+   "per_1000": 0.35
+  },
+  "daily": {
+   "label": "خرید روزانه",
+   "total": 149,
+   "per_1000": 0.29
+  },
+  "safety": {
+   "label": "اداری و ایمنی",
+   "total": 143,
+   "per_1000": 0.28
+  },
+  "transit": {
+   "label": "حمل‌ونقل عمومی",
+   "total": 312,
+   "per_1000": 0.6
+  }
+ },
+ "weak": {
+  "edu": {
+   "mahalle_below_50pct": [],
+   "count": 0
+  },
+  "health": {
+   "mahalle_below_50pct": [],
+   "count": 0
+  },
+  "green": {
+   "mahalle_below_50pct": [],
+   "count": 0
+  },
+  "daily": {
+   "mahalle_below_50pct": [
+    "قصر فیروزه ۲"
+   ],
+   "count": 1
+  },
+  "safety": {
+   "mahalle_below_50pct": [],
+   "count": 0
+  },
+  "transit": {
+   "mahalle_below_50pct": [],
+   "count": 0
+  }
+ }
+}

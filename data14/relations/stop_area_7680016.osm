@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2035694 spike-07.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="660627035" visible="true" version="21" changeset="186575559" timestamp="2026-07-29T10:26:56Z" user="Gitasaleh Virast" uid="22419583" lat="35.6989544" lon="51.4372755">
+  <tag k="name" v="دروازه شمیران"/>
+  <tag k="name:ar" v="بوابة شميران"/>
+  <tag k="name:en" v="Darvazeh Shemiran"/>
+  <tag k="name:fa" v="دروازه شمیران"/>
+  <tag k="name:hi" v="दरवाज़ा शेमीरान"/>
+  <tag k="name:ml" v="ദർവാസെ ഷെമീറാൻ"/>
+  <tag k="public_transport" v="stop_position"/>
+  <tag k="railway" v="stop"/>
+  <tag k="subway" v="yes"/>
+ </node>
+ <node id="4174127589" visible="true" version="7" changeset="172914314" timestamp="2025-10-06T13:23:58Z" user="Nastaran_Sabouri" uid="10924444" lat="35.6991151" lon="51.4380832">
+  <tag k="name" v="شمال شرق ابن سینا"/>
+  <tag k="name:en" v="northeast Ebn-e Sina"/>
+  <tag k="railway" v="subway_entrance"/>
+ </node>
+ <node id="5188341403" visible="true" version="11" changeset="186610662" timestamp="2026-07-29T20:59:37Z" user="Gitasaleh Virast" uid="22419583" lat="35.6989969" lon="51.4372795">
+  <tag k="addr:city" v="تهران"/>
+  <tag k="addr:street" v="ابن سینا"/>
+  <tag k="internet_access" v="no"/>
+  <tag k="name" v="دروازه شمیران"/>
+  <tag k="name:ar" v="بوابة شميران"/>
+  <tag k="name:en" v="Darvazeh Shemiran"/>
+  <tag k="name:fa" v="دروازه شمیران"/>
+  <tag k="name:hi" v="दरवाज़ा शेमीरान"/>
+  <tag k="name:ml" v="ദർവാസെ ഷെമീറാൻ"/>
+  <tag k="network" v="متروی تهران"/>
+  <tag k="network:wikidata" v="Q714823"/>
+  <tag k="operator" v="Tehran Urban and Suburban Railway Company"/>
+  <tag k="public_transport" v="station"/>
+  <tag k="railway" v="station"/>
+  <tag k="station" v="subway"/>
+  <tag k="subway" v="yes"/>
+  <tag k="wikidata" v="Q2372800"/>
+  <tag k="wikipedia" v="fa:ایستگاه متروی دروازه شمیران"/>
+ </node>
+ <node id="5508708607" visible="true" version="3" changeset="172914314" timestamp="2025-10-06T13:23:58Z" user="Nastaran_Sabouri" uid="10924444" lat="35.6993503" lon="51.4375057">
+  <tag k="name" v="شمال غرب ابن سینا"/>
+  <tag k="name:en" v="northwest Ebn-e Sina"/>
+  <tag k="railway" v="subway_entrance"/>
+ </node>
+ <node id="13197843326" visible="true" version="2" changeset="185643927" timestamp="2026-07-13T10:20:56Z" user="Mostafa Ahangarha" uid="3800783" lat="35.6988366" lon="51.4372903">
+  <tag k="name" v="جنوب ابن سینا"/>
+  <tag k="name:en" v="south Ebn-e Sina"/>
+  <tag k="railway" v="subway_entrance"/>
+ </node>
+ <node id="14068031439" visible="true" version="2" changeset="187982675" timestamp="2026-08-25T11:03:13Z" user="Gitasaleh Virast" uid="22419583" lat="35.6989939" lon="51.4372257">
+  <tag k="name" v="دروازه شمیران"/>
+  <tag k="name:ar" v="بوابة شميران"/>
+  <tag k="name:en" v="Darvazeh Shemiran"/>
+  <tag k="name:fa" v="دروازه شمیران"/>
+  <tag k="name:hi" v="दरवाज़ा शेमीरान"/>
+  <tag k="name:ml" v="ദർവാസെ ഷെമീറാൻ"/>
+  <tag k="public_transport" v="stop_position"/>
+  <tag k="railway" v="stop"/>
+  <tag k="subway" v="yes"/>
+ </node>
+ <relation id="7680016" visible="true" version="5" changeset="186805481" timestamp="2026-08-02T11:41:08Z" user="Gitasaleh Virast" uid="22419583">
+  <member type="node" ref="5188341403" role="station"/>
+  <member type="node" ref="660627035" role="stop"/>
+  <member type="node" ref="4174127589" role=""/>
+  <member type="node" ref="5508708607" role=""/>
+  <member type="node" ref="13197843326" role=""/>
+  <member type="node" ref="14068031439" role="stop"/>
+  <tag k="name" v="ایستگاه مترو دروازه شمیران"/>
+  <tag k="name:en" v="Darvazeh Shemiran merto station"/>
+  <tag k="public_transport" v="stop_area"/>
+  <tag k="type" v="public_transport"/>
+ </relation>
+</osm>

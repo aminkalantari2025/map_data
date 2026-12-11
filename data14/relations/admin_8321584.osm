@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2066652 spike-07.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="5637867594" visible="true" version="3" changeset="76641821" timestamp="2019-11-05T11:24:19Z" user="shokrian" uid="3790533" lat="35.6966261" lon="51.4763861">
+  <tag k="name" v="دهقان - کوکاکولا"/>
+  <tag k="name:en" v="Dehghan - Kukakula"/>
+  <tag k="place" v="neighbourhood"/>
+ </node>
+ <node id="6172363754" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:42Z" user="Amin Saleh" uid="6270762" lat="35.6919109" lon="51.4786358"/>
+ <node id="6172363755" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:42Z" user="Amin Saleh" uid="6270762" lat="35.6917442" lon="51.4763519"/>
+ <node id="6172365246" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:52:08Z" user="Amin Saleh" uid="6270762" lat="35.6915003" lon="51.4731840"/>
+ <node id="6172365247" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:52:08Z" user="Amin Saleh" uid="6270762" lat="35.6938137" lon="51.4730072"/>
+ <node id="6172365248" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:52:08Z" user="Amin Saleh" uid="6270762" lat="35.6946197" lon="51.4731413"/>
+ <node id="6172365249" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:52:08Z" user="Amin Saleh" uid="6270762" lat="35.6957829" lon="51.4727980"/>
+ <node id="6172365250" visible="true" version="2" changeset="115980793" timestamp="2022-01-10T12:48:01Z" user="Lorsyvtc" uid="13854686" lat="35.6973527" lon="51.4723796"/>
+ <node id="6172365251" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:52:08Z" user="Amin Saleh" uid="6270762" lat="35.7023916" lon="51.4791521"/>
+ <node id="6172365252" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:52:08Z" user="Amin Saleh" uid="6270762" lat="35.7006635" lon="51.4793433"/>
+ <node id="6172365253" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:52:08Z" user="Amin Saleh" uid="6270762" lat="35.7006093" lon="51.4793637"/>
+ <node id="6172365254" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:52:08Z" user="Amin Saleh" uid="6270762" lat="35.6920381" lon="51.4802897"/>
+ <node id="6172365255" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:52:08Z" user="Amin Saleh" uid="6270762" lat="35.6973022" lon="51.4797184"/>
+ <node id="11862307769" visible="true" version="1" changeset="150619679" timestamp="2024-04-28T13:51:05Z" user="Khashayarmhm" uid="16351944" lat="35.6915437" lon="51.4737475"/>
+ <node id="13279263845" visible="true" version="1" changeset="174179206" timestamp="2025-11-04T07:49:24Z" user="elsy1" uid="2038741" lat="35.7017241" lon="51.4782299"/>
+ <way id="659256966" visible="true" version="4" changeset="80341735" timestamp="2020-01-31T00:59:46Z" user="OSMIran" uid="10314471">
+  <nd ref="6172365254"/>
+  <nd ref="6172363754"/>
+  <tag k="admin_level" v="9"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="name" v="مرز مناطق شهرداری"/>
+ </way>
+ <way id="659257228" visible="true" version="5" changeset="150619679" timestamp="2024-04-28T13:51:05Z" user="Khashayarmhm" uid="16351944">
+  <nd ref="6172363754"/>
+  <nd ref="6172363755"/>
+  <nd ref="11862307769"/>
+  <nd ref="6172365246"/>
+  <tag k="admin_level" v="9"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="name" v="مرز مناطق شهرداری"/>
+ </way>
+ <way id="659257230" visible="true" version="3" changeset="80341653" timestamp="2020-01-31T00:51:00Z" user="OSMIran" uid="10314471">
+  <nd ref="6172365255"/>
+  <nd ref="6172365254"/>
+  <tag k="admin_level" v="11"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="name" v="مرز محله"/>
+ </way>
+ <way id="659257300" visible="true" version="4" changeset="174179206" timestamp="2025-11-04T07:49:24Z" user="elsy1" uid="2038741">
+  <nd ref="6172365255"/>
+  <nd ref="6172365253"/>
+  <nd ref="6172365252"/>
+  <nd ref="6172365251"/>
+  <nd ref="13279263845"/>
+  <nd ref="6172365250"/>
+  <nd ref="6172365249"/>
+  <nd ref="6172365248"/>
+  <nd ref="6172365247"/>
+  <nd ref="6172365246"/>
+  <tag k="admin_level" v="11"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="name" v="مرز محله"/>
+ </way>
+ <relation id="8321584" visible="true" version="7" changeset="119114985" timestamp="2022-03-30T12:38:40Z" user="user_8101879" uid="8101879">
+  <member type="node" ref="5637867594" role="admin_centre"/>
+  <member type="way" ref="659257300" role="outer"/>
+  <member type="way" ref="659257228" role="outer"/>
+  <member type="way" ref="659256966" role="outer"/>
+  <member type="way" ref="659257230" role="outer"/>
+  <tag k="admin_level" v="11"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="is_in:city" v="تهران"/>
+  <tag k="name" v="دهقان - کوکاکولا"/>
+  <tag k="name:en" v="Dehghan - Kukakula"/>
+  <tag k="place" v="neighbourhood"/>
+  <tag k="type" v="boundary"/>
+ </relation>
+</osm>

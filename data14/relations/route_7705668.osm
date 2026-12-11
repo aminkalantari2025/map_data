@@ -1,0 +1,589 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (1952386 spike-07.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="600898533" visible="true" version="6" changeset="78756457" timestamp="2019-12-23T06:27:26Z" user="shokrian" uid="3790533" lat="35.6921177" lon="51.4821718"/>
+ <node id="654081655" visible="true" version="17" changeset="186571438" timestamp="2026-07-29T09:11:52Z" user="Gitasaleh Virast" uid="22419583" lat="35.7004036" lon="51.3647339">
+  <tag k="name" v="شادمان"/>
+  <tag k="name:en" v="Shademan"/>
+  <tag k="name:fa" v="شادمان"/>
+  <tag k="old_name" v="آزادی"/>
+  <tag k="old_name:en" v="Azadi"/>
+  <tag k="old_name:fa" v="آزادی"/>
+  <tag k="public_transport" v="stop_position"/>
+  <tag k="railway" v="stop"/>
+  <tag k="subway" v="yes"/>
+ </node>
+ <node id="660624968" visible="true" version="23" changeset="186886756" timestamp="2026-08-03T19:00:11Z" user="Gitasaleh Virast" uid="22419583" lat="35.7015450" lon="51.4191220">
+  <tag k="alt_name:ml" v="ഫിർദൗസി"/>
+  <tag k="name" v="فردوسی"/>
+  <tag k="name:en" v="Ferdowsi"/>
+  <tag k="name:ml" v="ഫെർദോസി"/>
+  <tag k="name:ru" v="Фирдоуси"/>
+  <tag k="public_transport" v="stop_position"/>
+  <tag k="railway" v="stop"/>
+  <tag k="subway" v="yes"/>
+ </node>
+ <node id="660627036" visible="true" version="6" changeset="46643714" timestamp="2017-03-07T07:49:45Z" user="Mehdikhodadadi" uid="3575013" lat="35.6995928" lon="51.4361344"/>
+ <node id="660627037" visible="true" version="5" changeset="46643714" timestamp="2017-03-07T07:49:45Z" user="Mehdikhodadadi" uid="3575013" lat="35.7003111" lon="51.4336132"/>
+ <node id="660627038" visible="true" version="6" changeset="46643714" timestamp="2017-03-07T07:49:45Z" user="Mehdikhodadadi" uid="3575013" lat="35.7008229" lon="51.4310412"/>
+ <node id="660627262" visible="true" version="4" changeset="42879891" timestamp="2016-10-13T19:54:16Z" user="Khalil Laleh" uid="4449060" lat="35.6985927" lon="51.4381214"/>
+ <node id="660627593" visible="true" version="5" changeset="42879891" timestamp="2016-10-13T19:54:16Z" user="Khalil Laleh" uid="4449060" lat="35.6896368" lon="51.4479417"/>
+ <node id="660627937" visible="true" version="12" changeset="69002197" timestamp="2019-04-08T10:59:50Z" user="Claudius Henrichs" uid="18069" lat="35.6896611" lon="51.4478433"/>
+ <node id="1869939249" visible="true" version="8" changeset="143773392" timestamp="2023-11-08T10:34:13Z" user="Mostafa Ahangarha" uid="3800783" lat="35.6993552" lon="51.3157184"/>
+ <node id="2051420653" visible="true" version="4" changeset="42880693" timestamp="2016-10-13T20:26:47Z" user="Khalil Laleh" uid="4449060" lat="35.6968039" lon="51.4398709"/>
+ <node id="2120235181" visible="true" version="5" changeset="170778715" timestamp="2025-08-21T13:01:12Z" user="elsy1" uid="2038741" lat="35.7002546" lon="51.3529534"/>
+ <node id="2169732932" visible="true" version="4" changeset="42881084" timestamp="2016-10-13T20:36:16Z" user="Khalil Laleh" uid="4449060" lat="35.7005856" lon="51.3091532"/>
+ <node id="2169732935" visible="true" version="6" changeset="134839056" timestamp="2023-04-12T22:49:46Z" user="habibirad" uid="18885196" lat="35.6993302" lon="51.3124708"/>
+ <node id="2169732941" visible="true" version="4" changeset="44096588" timestamp="2016-12-01T20:38:50Z" user="moreno96" uid="1878377" lat="35.6915943" lon="51.4776213"/>
+ <node id="2169732943" visible="true" version="10" changeset="44096588" timestamp="2016-12-01T20:38:50Z" user="moreno96" uid="1878377" lat="35.6916858" lon="51.4785118"/>
+ <node id="2169732947" visible="true" version="12" changeset="44318281" timestamp="2016-12-11T09:23:21Z" user="Mehdikhodadadi" uid="3575013" lat="35.6951120" lon="51.4956933"/>
+ <node id="2169732948" visible="true" version="9" changeset="44318281" timestamp="2016-12-11T09:23:21Z" user="Mehdikhodadadi" uid="3575013" lat="35.6957258" lon="51.4966224"/>
+ <node id="2169732950" visible="true" version="19" changeset="186757676" timestamp="2026-08-01T11:18:24Z" user="Gitasaleh Virast" uid="22419583" lat="35.6997500" lon="51.3325863">
+  <tag k="name" v="میدان آزادی"/>
+  <tag k="name:ar" v="ساحة آزادي"/>
+  <tag k="name:en" v="Meydan-e Azadi"/>
+  <tag k="name:fa" v="میدان آزادی"/>
+  <tag k="name:hi" v="आज़ादी मैदान"/>
+  <tag k="name:ml" v="മെയ്ദാനെ ആസാദി"/>
+  <tag k="public_transport" v="stop_position"/>
+  <tag k="railway" v="stop"/>
+  <tag k="subway" v="yes"/>
+ </node>
+ <node id="2169732952" visible="true" version="11" changeset="186885416" timestamp="2026-08-03T18:29:56Z" user="Gitasaleh Virast" uid="22419583" lat="35.7009387" lon="51.3919400">
+  <tag k="name" v="میدان انقلاب اسلامی"/>
+  <tag k="name:ar" v="ساحة الثورة الإسلامية"/>
+  <tag k="name:en" v="Meydan-e Enghelab-e Eslami"/>
+  <tag k="name:fa" v="میدان انقلاب اسلامی"/>
+  <tag k="name:hi" v="इस्लामी इंकलाब मैदान"/>
+  <tag k="name:ml" v="മെയ്ദാനെ ഇംഗിലാബെ ഇസ്ലാമി"/>
+  <tag k="public_transport" v="stop_position"/>
+  <tag k="railway" v="stop"/>
+  <tag k="subway" v="yes"/>
+ </node>
+ <node id="2169732955" visible="true" version="10" changeset="45845286" timestamp="2017-02-06T04:29:28Z" user="Mehdikhodadadi" uid="3575013" lat="35.6933670" lon="51.4927590"/>
+ <node id="2169732956" visible="true" version="21" changeset="187985353" timestamp="2026-08-25T12:05:35Z" user="Nastaran_Sabouri" uid="10924444" lat="35.7055139" lon="51.3076362">
+  <tag k="name" v="ایستگاه مترو شهرک اکباتان"/>
+  <tag k="name:ar" v="مدينة إيكباتانا"/>
+  <tag k="name:en" v="Sharak-e Ekbatan Metro Station"/>
+  <tag k="name:fa" v="شهرک اکباتان"/>
+  <tag k="name:hi" v="शहरक-ए-इक्बातान"/>
+  <tag k="name:ml" v="ഷഹ്റക്ക് ഇക്ബാത്താൻ"/>
+  <tag k="public_transport" v="stop_position"/>
+  <tag k="railway" v="stop"/>
+  <tag k="subway" v="yes"/>
+ </node>
+ <node id="2169732958" visible="true" version="3" changeset="42881084" timestamp="2016-10-13T20:36:17Z" user="Khalil Laleh" uid="4449060" lat="35.6896645" lon="51.4485599"/>
+ <node id="2169732969" visible="true" version="14" changeset="187980894" timestamp="2026-08-25T10:20:17Z" user="Nastaran_Sabouri" uid="10924444" lat="35.6915682" lon="51.4773477">
+  <tag k="name" v="ایستگاه مترو نبرد"/>
+  <tag k="name:en" v="Nabard metro station"/>
+  <tag k="name:ml" v="നബർദ്"/>
+  <tag k="public_transport" v="stop_position"/>
+  <tag k="railway" v="stop"/>
+  <tag k="subway" v="yes"/>
+ </node>
+ <node id="2169732977" visible="true" version="10" changeset="44318281" timestamp="2016-12-11T09:23:21Z" user="Mehdikhodadadi" uid="3575013" lat="35.6945849" lon="51.4948456"/>
+ <node id="2169732978" visible="true" version="2" changeset="42881084" timestamp="2016-10-13T20:36:17Z" user="Khalil Laleh" uid="4449060" lat="35.6900970" lon="51.4546297"/>
+ <node id="2169732980" visible="true" version="16" changeset="187980829" timestamp="2026-08-25T10:18:45Z" user="Nastaran_Sabouri" uid="10924444" lat="35.6927945" lon="51.4880742">
+  <tag k="name" v="ایستگاه مترو نیرو هوایی"/>
+  <tag k="name:en" v="Nirou Havayi metro station"/>
+  <tag k="public_transport" v="stop_position"/>
+  <tag k="railway" v="stop"/>
+  <tag k="subway" v="yes"/>
+ </node>
+ <node id="2169732982" visible="true" version="5" changeset="44255173" timestamp="2016-12-08T10:35:52Z" user="Osm1980" uid="3743902" lat="35.6911412" lon="51.4703364"/>
+ <node id="2169732983" visible="true" version="2" changeset="42881084" timestamp="2016-10-13T20:36:17Z" user="Khalil Laleh" uid="4449060" lat="35.7077496" lon="51.3073163"/>
+ <node id="2169732984" visible="true" version="15" changeset="186757676" timestamp="2026-08-01T11:18:24Z" user="Gitasaleh Virast" uid="22419583" lat="35.7001565" lon="51.3447089">
+  <tag k="name" v="استاد معین"/>
+  <tag k="name:ar" v="استاد معین"/>
+  <tag k="name:en" v="Ostad Moein"/>
+  <tag k="name:fa" v="استاد معین"/>
+  <tag k="name:hi" v="उस्ताद मोईन"/>
+  <tag k="name:ml" v="ഉസ്താദ് മൊയീൻ"/>
+  <tag k="public_transport" v="stop_position"/>
+  <tag k="railway" v="stop"/>
+  <tag k="subway" v="yes"/>
+ </node>
+ <node id="2203911344" visible="true" version="6" changeset="137861989" timestamp="2023-06-28T05:58:45Z" user="shokrian" uid="3790533" lat="35.7003454" lon="51.3601283"/>
+ <node id="2203911429" visible="true" version="3" changeset="42881084" timestamp="2016-10-13T20:37:52Z" user="Khalil Laleh" uid="4449060" lat="35.6996427" lon="51.3105301"/>
+ <node id="2203911701" visible="true" version="2" changeset="42881084" timestamp="2016-10-13T20:37:55Z" user="Khalil Laleh" uid="4449060" lat="35.7031692" lon="51.3079130"/>
+ <node id="3010835322" visible="true" version="2" changeset="64667297" timestamp="2018-11-19T17:53:49Z" user="Mehrandhn" uid="530355" lat="35.7042552" lon="51.3077848"/>
+ <node id="3010835323" visible="true" version="2" changeset="64667297" timestamp="2018-11-19T17:53:49Z" user="Mehrandhn" uid="530355" lat="35.7044725" lon="51.3077591"/>
+ <node id="3829814909" visible="true" version="7" changeset="44318281" timestamp="2016-12-11T09:23:21Z" user="Mehdikhodadadi" uid="3575013" lat="35.6967892" lon="51.4979344"/>
+ <node id="3829814910" visible="true" version="6" changeset="44318281" timestamp="2016-12-11T09:23:21Z" user="Mehdikhodadadi" uid="3575013" lat="35.6975004" lon="51.4986893"/>
+ <node id="3853324428" visible="true" version="1" changeset="35520068" timestamp="2015-11-22T23:46:45Z" user="behdad222" uid="321895" lat="35.6980608" lon="51.4385700"/>
+ <node id="3853324430" visible="true" version="1" changeset="35520068" timestamp="2015-11-22T23:46:45Z" user="behdad222" uid="321895" lat="35.6954997" lon="51.4415577"/>
+ <node id="3853324433" visible="true" version="1" changeset="35520068" timestamp="2015-11-22T23:46:45Z" user="behdad222" uid="321895" lat="35.6939659" lon="51.4433565"/>
+ <node id="3853324434" visible="true" version="1" changeset="35520068" timestamp="2015-11-22T23:46:45Z" user="behdad222" uid="321895" lat="35.6922790" lon="51.4454246"/>
+ <node id="3853324435" visible="true" version="2" changeset="43631425" timestamp="2016-11-14T06:10:41Z" user="Mehdikhodadadi" uid="3575013" lat="35.6910786" lon="51.4467808"/>
+ <node id="3853324436" visible="true" version="1" changeset="35520068" timestamp="2015-11-22T23:46:45Z" user="behdad222" uid="321895" lat="35.6905266" lon="51.4472907"/>
+ <node id="3906463682" visible="true" version="4" changeset="46642424" timestamp="2017-03-07T06:28:59Z" user="Mehdikhodadadi" uid="3575013" lat="35.7016555" lon="51.4239459"/>
+ <node id="3906463683" visible="true" version="4" changeset="146400601" timestamp="2024-01-18T11:17:29Z" user="elsy1" uid="2038741" lat="35.7016333" lon="51.4230945"/>
+ <node id="3930789262" visible="true" version="13" changeset="186757676" timestamp="2026-08-01T11:18:24Z" user="Gitasaleh Virast" uid="22419583" lat="35.6995402" lon="51.3221163">
+  <tag k="name" v="بیمه"/>
+  <tag k="name:ar" v="بيمه"/>
+  <tag k="name:en" v="Bimeh"/>
+  <tag k="name:fa" v="بیمه"/>
+  <tag k="name:hi" v="बीमा"/>
+  <tag k="name:ml" v="ബീമെ"/>
+  <tag k="public_transport" v="stop_position"/>
+  <tag k="railway" v="stop"/>
+  <tag k="subway" v="yes"/>
+ </node>
+ <node id="4452444057" visible="true" version="9" changeset="186885416" timestamp="2026-08-03T18:29:56Z" user="Gitasaleh Virast" uid="22419583" lat="35.7006696" lon="51.3782580">
+  <tag k="name" v="توحید"/>
+  <tag k="name:en" v="Towhid"/>
+  <tag k="public_transport" v="stop_position"/>
+  <tag k="railway" v="stop"/>
+  <tag k="subway" v="yes"/>
+ </node>
+ <node id="4544628125" visible="true" version="16" changeset="187980937" timestamp="2026-08-25T10:21:35Z" user="Nastaran_Sabouri" uid="10924444" lat="35.6909860" lon="51.4678610">
+  <tag k="name" v="ایستگاه مترو پیروزی"/>
+  <tag k="name:ar" v="بيروزي"/>
+  <tag k="name:en" v="Pirouzi metro station"/>
+  <tag k="name:fa" v="پیروزی"/>
+  <tag k="name:hi" v="पीरूज़ी"/>
+  <tag k="name:ml" v="പിറൂസി"/>
+  <tag k="public_transport" v="stop_position"/>
+  <tag k="railway" v="stop"/>
+  <tag k="subway" v="yes"/>
+ </node>
+ <node id="4553519985" visible="true" version="14" changeset="187983200" timestamp="2026-08-25T11:16:17Z" user="Nastaran_Sabouri" uid="10924444" lat="35.6985354" lon="51.4997731">
+  <tag k="name" v="ایستگاه مترو شهید کلاهدوز"/>
+  <tag k="name:ar" v="الشهيد كلاهدوز"/>
+  <tag k="name:en" v="Shahid Kolahdouz metro station"/>
+  <tag k="public_transport" v="stop_position"/>
+  <tag k="railway" v="stop"/>
+  <tag k="subway" v="yes"/>
+ </node>
+ <node id="4556779907" visible="true" version="3" changeset="69002197" timestamp="2019-04-08T10:59:50Z" user="Claudius Henrichs" uid="18069" lat="35.6898761" lon="51.4474782"/>
+ <node id="4558309639" visible="true" version="18" changeset="186757676" timestamp="2026-08-01T11:18:24Z" user="Gitasaleh Virast" uid="22419583" lat="35.7002963" lon="51.3560391">
+  <tag k="name" v="دکتر حبیب اله"/>
+  <tag k="name:ar" v="الدكتور حبيب الله"/>
+  <tag k="name:en" v="Doctor Habib-o-llah"/>
+  <tag k="name:fa" v="دکتر حبیب اله"/>
+  <tag k="name:hi" v="डॉक्टर हबीबुल्ला"/>
+  <tag k="name:ml" v="ഡോക്ടർ ഹബീബൊള്ള"/>
+  <tag k="public_transport" v="stop_position"/>
+  <tag k="railway" v="stop"/>
+  <tag k="subway" v="yes"/>
+ </node>
+ <node id="4634230601" visible="true" version="2" changeset="46643714" timestamp="2017-03-07T07:49:45Z" user="Mehdikhodadadi" uid="3575013" lat="35.7012100" lon="51.4290014"/>
+ <node id="4634232734" visible="true" version="2" changeset="46643714" timestamp="2017-03-07T07:49:45Z" user="Mehdikhodadadi" uid="3575013" lat="35.7012827" lon="51.4285765"/>
+ <node id="4676521912" visible="true" version="2" changeset="95896953" timestamp="2020-12-15T19:33:45Z" user="Reza_Kazemi75" uid="8983560" lat="35.6917456" lon="51.4790184"/>
+ <node id="4721513208" visible="true" version="3" changeset="146400601" timestamp="2024-01-18T11:17:29Z" user="elsy1" uid="2038741" lat="35.7015596" lon="51.4198558"/>
+ <node id="4721555057" visible="true" version="3" changeset="46643714" timestamp="2017-03-07T07:49:45Z" user="Mehdikhodadadi" uid="3575013" lat="35.6997811" lon="51.4356696"/>
+ <node id="4721580443" visible="true" version="1" changeset="46643597" timestamp="2017-03-07T07:41:30Z" user="Mehdikhodadadi" uid="3575013" lat="35.6992067" lon="51.4370164"/>
+ <node id="5033020760" visible="true" version="1" changeset="51091438" timestamp="2017-08-13T19:52:54Z" user="Hadi Omid" uid="3817321" lat="35.6986675" lon="51.4379899"/>
+ <node id="5161529740" visible="true" version="10" changeset="186603595" timestamp="2026-07-29T18:48:44Z" user="Gitasaleh Virast" uid="22419583" lat="35.7188979" lon="51.3055167">
+  <tag k="alt_name" v="اکباتان"/>
+  <tag k="name" v="ارم سبز"/>
+  <tag k="name:ar" v="إرم سبز"/>
+  <tag k="name:en" v="Eram-e Sabz"/>
+  <tag k="name:fa" v="ارم سبز"/>
+  <tag k="name:hi" v="इरम-ए सब्ज़"/>
+  <tag k="name:ml" v="ഇറം സബ്സ്"/>
+  <tag k="public_transport" v="stop_position"/>
+  <tag k="railway" v="stop"/>
+  <tag k="subway" v="yes"/>
+ </node>
+ <node id="5162910434" visible="true" version="7" changeset="186885416" timestamp="2026-08-03T18:29:56Z" user="Gitasaleh Virast" uid="22419583" lat="35.7012294" lon="51.4053709">
+  <tag k="alt_name" v="چهارراه ولیعصر"/>
+  <tag k="name" v="تئاتر شهر"/>
+  <tag k="name:en" v="Teatr-e Shahr"/>
+  <tag k="name:it" v="Teatr-e Shahr - Vali Asr"/>
+  <tag k="public_transport" v="stop_position"/>
+  <tag k="railway" v="stop"/>
+  <tag k="subway" v="yes"/>
+ </node>
+ <node id="5188247276" visible="true" version="4" changeset="186640009" timestamp="2026-07-30T11:56:10Z" user="Gitasaleh Virast" uid="22419583" lat="35.7015620" lon="51.4260048">
+  <tag k="name" v="دروازه دولت"/>
+  <tag k="name:ar" v="بوابة الحكومة"/>
+  <tag k="name:en" v="Darvazeh Dowlat"/>
+  <tag k="name:fa" v="دروازه دولت"/>
+  <tag k="name:hi" v="दरवाज़ा दौलत"/>
+  <tag k="name:ml" v="ദർവാസെ ദൗലത്ത്"/>
+  <tag k="public_transport" v="stop_position"/>
+  <tag k="railway" v="stop"/>
+  <tag k="subway" v="yes"/>
+ </node>
+ <node id="5188341404" visible="true" version="5" changeset="186575559" timestamp="2026-07-29T10:26:56Z" user="Gitasaleh Virast" uid="22419583" lat="35.6990524" lon="51.4373130">
+  <tag k="name" v="دروازه شمیران"/>
+  <tag k="name:ar" v="بوابة شميران"/>
+  <tag k="name:en" v="Darvazeh Shemiran"/>
+  <tag k="name:fa" v="دروازه شمیران"/>
+  <tag k="name:hi" v="दरवाज़ा शेमीरान"/>
+  <tag k="name:ml" v="ദർവാസെ ഷെമീറാൻ"/>
+  <tag k="public_transport" v="stop_position"/>
+  <tag k="railway" v="stop"/>
+  <tag k="subway" v="yes"/>
+ </node>
+ <node id="6390530111" visible="true" version="1" changeset="69002197" timestamp="2019-04-08T10:59:49Z" user="Claudius Henrichs" uid="18069" lat="35.6897872" lon="51.4476081"/>
+ <node id="6438071583" visible="true" version="5" changeset="187985403" timestamp="2026-08-25T12:06:31Z" user="Nastaran_Sabouri" uid="10924444" lat="35.6900693" lon="51.4473913">
+  <tag k="name" v="ایستگاه مترو میدان شهدا"/>
+  <tag k="name:ar" v="ساحة الشهداء"/>
+  <tag k="name:en" v="Meydan-e Shohada metro station"/>
+  <tag k="name:fa" v="میدان شهدا"/>
+  <tag k="name:hi" v="शहीद मैदान"/>
+  <tag k="name:ml" v="മെയ്ദാനെ ഷൊഹദാ"/>
+  <tag k="public_transport" v="stop_position"/>
+  <tag k="railway" v="stop"/>
+  <tag k="subway" v="yes"/>
+ </node>
+ <node id="7043423958" visible="true" version="4" changeset="170169317" timestamp="2025-08-08T18:02:10Z" user="elsy1" uid="2038741" lat="35.7008636" lon="51.3880121">
+  <tag k="crossing" v="marked"/>
+  <tag k="crossing:markings" v="yes"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="8483110667" visible="true" version="2" changeset="145104226" timestamp="2023-12-14T09:42:54Z" user="elsy1" uid="2038741" lat="35.7007195" lon="51.3804242"/>
+ <node id="8998049336" visible="true" version="3" changeset="170071667" timestamp="2025-08-06T17:54:05Z" user="elsy1" uid="2038741" lat="35.7008940" lon="51.3906981"/>
+ <node id="9000004571" visible="true" version="1" changeset="109542177" timestamp="2021-08-12T01:43:55Z" user="ali dini" uid="5864298" lat="35.6906496" lon="51.4611920"/>
+ <node id="9000004572" visible="true" version="1" changeset="109542177" timestamp="2021-08-12T01:43:55Z" user="ali dini" uid="5864298" lat="35.6904916" lon="51.4583646"/>
+ <node id="9465977116" visible="true" version="1" changeset="116866296" timestamp="2022-02-01T12:22:29Z" user="elsy1" uid="2038741" lat="35.7006669" lon="51.3781230"/>
+ <node id="9942381017" visible="true" version="1" changeset="124681152" timestamp="2022-08-09T11:28:31Z" user="m_bakhshipour" uid="10181937" lat="35.6919660" lon="51.4808877"/>
+ <node id="10860300370" visible="true" version="7" changeset="186639409" timestamp="2026-07-30T11:42:49Z" user="Gitasaleh Virast" uid="22419583" lat="35.7316241" lon="51.3074720">
+  <tag k="name" v="علامه جعفری"/>
+  <tag k="name:ar" v="العلامة جعفري"/>
+  <tag k="name:en" v="Allameh Ja'fari"/>
+  <tag k="name:etymology:wikidata" v="Q545407"/>
+  <tag k="name:fa" v="علامه جعفری"/>
+  <tag k="name:hi" v="अल्लामा जाफ़री"/>
+  <tag k="name:ml" v="അല്ലാമെ ജാഫറി"/>
+  <tag k="public_transport" v="stop_position"/>
+  <tag k="railway" v="stop"/>
+  <tag k="subway" v="yes"/>
+ </node>
+ <node id="10860300371" visible="true" version="4" changeset="186724159" timestamp="2026-07-31T18:55:10Z" user="Gitasaleh Virast" uid="22419583" lat="35.7527229" lon="51.3035271">
+  <tag k="name" v="چهارباغ"/>
+  <tag k="name:en" v="Chaharbagh"/>
+  <tag k="name:fa" v="چهارباغ"/>
+  <tag k="proposed" v="station"/>
+  <tag k="railway" v="proposed"/>
+  <tag k="station" v="subway"/>
+  <tag k="subway" v="yes"/>
+ </node>
+ <node id="10860300372" visible="true" version="2" changeset="170596340" timestamp="2025-08-18T06:01:33Z" user="aliakrami" uid="869639" lat="35.7365718" lon="51.3071954"/>
+ <node id="11491041159" visible="true" version="2" changeset="170596340" timestamp="2025-08-18T06:01:33Z" user="aliakrami" uid="869639" lat="35.7335523" lon="51.3089230"/>
+ <node id="11491041160" visible="true" version="2" changeset="170596340" timestamp="2025-08-18T06:01:33Z" user="aliakrami" uid="869639" lat="35.7347239" lon="51.3086840"/>
+ <node id="11491041161" visible="true" version="2" changeset="170596340" timestamp="2025-08-18T06:01:33Z" user="aliakrami" uid="869639" lat="35.7341485" lon="51.3090394"/>
+ <node id="11527724759" visible="true" version="1" changeset="146400601" timestamp="2024-01-18T11:17:29Z" user="elsy1" uid="2038741" lat="35.7015524" lon="51.4260977"/>
+ <node id="11652461141" visible="true" version="1" changeset="147766444" timestamp="2024-02-22T10:24:05Z" user="elsy1" uid="2038741" lat="35.7012489" lon="51.4062470"/>
+ <node id="11859810274" visible="true" version="1" changeset="150585865" timestamp="2024-04-27T15:40:18Z" user="Khashayarmhm" uid="16351944" lat="35.6995893" lon="51.3245680"/>
+ <node id="11866490956" visible="true" version="1" changeset="150666064" timestamp="2024-04-29T14:19:40Z" user="Khashayarmhm" uid="16351944" lat="35.6909370" lon="51.4668899"/>
+ <node id="11866490958" visible="true" version="1" changeset="150666064" timestamp="2024-04-29T14:19:40Z" user="Khashayarmhm" uid="16351944" lat="35.6909057" lon="51.4662681"/>
+ <node id="11883236748" visible="true" version="2" changeset="170596340" timestamp="2025-08-18T06:01:33Z" user="aliakrami" uid="869639" lat="35.7395349" lon="51.3045357"/>
+ <node id="11903749759" visible="true" version="1" changeset="151306865" timestamp="2024-05-14T10:51:45Z" user="Khashayarmhm" uid="16351944" lat="35.6995909" lon="51.3246460"/>
+ <node id="11934929948" visible="true" version="1" changeset="151851257" timestamp="2024-05-26T13:16:46Z" user="Khashayarmhm" uid="16351944" lat="35.6997335" lon="51.3317612"/>
+ <node id="12400327686" visible="true" version="1" changeset="159996833" timestamp="2024-12-06T14:29:04Z" user="aliakrami" uid="869639" lat="35.7204761" lon="51.3048330"/>
+ <node id="12400327687" visible="true" version="1" changeset="159996833" timestamp="2024-12-06T14:29:04Z" user="aliakrami" uid="869639" lat="35.7211924" lon="51.3048034"/>
+ <node id="12400327688" visible="true" version="1" changeset="159996833" timestamp="2024-12-06T14:29:04Z" user="aliakrami" uid="869639" lat="35.7163815" lon="51.3068563"/>
+ <node id="12400327689" visible="true" version="1" changeset="159996833" timestamp="2024-12-06T14:29:04Z" user="aliakrami" uid="869639" lat="35.7159418" lon="51.3069876"/>
+ <node id="12400327690" visible="true" version="1" changeset="159996833" timestamp="2024-12-06T14:29:04Z" user="aliakrami" uid="869639" lat="35.7000267" lon="51.3097647"/>
+ <node id="12400327691" visible="true" version="1" changeset="159996833" timestamp="2024-12-06T14:29:04Z" user="aliakrami" uid="869639" lat="35.7013240" lon="51.3087158"/>
+ <node id="12400327692" visible="true" version="1" changeset="159996833" timestamp="2024-12-06T14:29:04Z" user="aliakrami" uid="869639" lat="35.6994527" lon="51.3113666"/>
+ <node id="12400327693" visible="true" version="1" changeset="159996833" timestamp="2024-12-06T14:29:04Z" user="aliakrami" uid="869639" lat="35.7199841" lon="51.3049822"/>
+ <node id="13077439187" visible="true" version="1" changeset="170596340" timestamp="2025-08-18T06:01:33Z" user="aliakrami" uid="869639" lat="35.7324701" lon="51.3077718"/>
+ <node id="13077439188" visible="true" version="1" changeset="170596340" timestamp="2025-08-18T06:01:33Z" user="aliakrami" uid="869639" lat="35.7330592" lon="51.3082412"/>
+ <node id="13077439189" visible="true" version="1" changeset="170596340" timestamp="2025-08-18T06:01:33Z" user="aliakrami" uid="869639" lat="35.7332885" lon="51.3085918"/>
+ <node id="13077439190" visible="true" version="1" changeset="170596340" timestamp="2025-08-18T06:01:33Z" user="aliakrami" uid="869639" lat="35.7338002" lon="51.3090721"/>
+ <node id="13077439191" visible="true" version="1" changeset="170596340" timestamp="2025-08-18T06:01:33Z" user="aliakrami" uid="869639" lat="35.7402986" lon="51.3037987"/>
+ <node id="13077439192" visible="true" version="1" changeset="170596340" timestamp="2025-08-18T06:01:33Z" user="aliakrami" uid="869639" lat="35.7400682" lon="51.3039237"/>
+ <node id="13077439193" visible="true" version="1" changeset="170596340" timestamp="2025-08-18T06:01:33Z" user="aliakrami" uid="869639" lat="35.7401814" lon="51.3038438"/>
+ <node id="13077439194" visible="true" version="1" changeset="170596340" timestamp="2025-08-18T06:01:33Z" user="aliakrami" uid="869639" lat="35.7398254" lon="51.3042530"/>
+ <node id="13077439195" visible="true" version="1" changeset="170596340" timestamp="2025-08-18T06:01:33Z" user="aliakrami" uid="869639" lat="35.7504142" lon="51.3039544"/>
+ <node id="13077439196" visible="true" version="1" changeset="170596340" timestamp="2025-08-18T06:01:33Z" user="aliakrami" uid="869639" lat="35.7516440" lon="51.3039655"/>
+ <node id="13077439197" visible="true" version="1" changeset="170596340" timestamp="2025-08-18T06:01:33Z" user="aliakrami" uid="869639" lat="35.7521181" lon="51.3039585"/>
+ <node id="13077439198" visible="true" version="1" changeset="170596340" timestamp="2025-08-18T06:01:33Z" user="aliakrami" uid="869639" lat="35.7523065" lon="51.3039094"/>
+ <node id="13077439199" visible="true" version="1" changeset="170596340" timestamp="2025-08-18T06:01:33Z" user="aliakrami" uid="869639" lat="35.7525618" lon="51.3037554"/>
+ <node id="13077439200" visible="true" version="1" changeset="170596340" timestamp="2025-08-18T06:01:33Z" user="aliakrami" uid="869639" lat="35.7524339" lon="51.3038478"/>
+ <node id="14064708969" visible="true" version="1" changeset="186724159" timestamp="2026-07-31T18:55:10Z" user="Gitasaleh Virast" uid="22419583" lat="35.7410089" lon="51.3038096">
+  <tag k="name" v="آیت الله کاشانی"/>
+  <tag k="name:ar" v="آية الله الكاشاني"/>
+  <tag k="name:en" v="Ayatollah Kashani"/>
+  <tag k="name:fa" v="آیت الله کاشانی"/>
+  <tag k="name:hi" v="अयतुल्ला काशानी"/>
+  <tag k="name:ml" v="ആയത്തുള്ള കാഷാനി"/>
+  <tag k="proposed" v="station"/>
+  <tag k="railway" v="proposed"/>
+  <tag k="station" v="subway"/>
+  <tag k="subway" v="yes"/>
+ </node>
+ <node id="14075125226" visible="true" version="2" changeset="187981952" timestamp="2026-08-25T10:46:51Z" user="Nastaran_Sabouri" uid="10924444" lat="35.6904567" lon="51.4568004">
+  <tag k="alt_name" v="شیخ الرئیس"/>
+  <tag k="name" v="ایستگاه مترو ابن سینا"/>
+  <tag k="name:ar" v="ابن سينا"/>
+  <tag k="name:en" v="Ebn-e Sina metro station"/>
+  <tag k="name:fa" v="ابن سینا"/>
+  <tag k="name:hi" v="इब्न सीना"/>
+  <tag k="name:ml" v="ഇബ്നു സീന"/>
+  <tag k="public_transport" v="stop_position"/>
+  <tag k="railway" v="stop"/>
+  <tag k="subway" v="yes"/>
+ </node>
+ <node id="14145031788" visible="true" version="1" changeset="188486917" timestamp="2026-09-03T17:46:17Z" user="Gitasaleh Virast" uid="22419583" lat="35.7015672" lon="51.4201878">
+  <tag k="bus" v="yes"/>
+  <tag k="name" v="فردوسی شرقی"/>
+  <tag k="public_transport" v="stop_position"/>
+  <tag k="subway" v="yes"/>
+ </node>
+ <way id="51766788" visible="true" version="63" changeset="54439933" timestamp="2017-12-07T18:58:37Z" user="ethelmermaid" uid="2219985">
+  <nd ref="3829814910"/>
+  <nd ref="3829814909"/>
+  <nd ref="2169732948"/>
+  <nd ref="2169732947"/>
+  <nd ref="2169732977"/>
+  <nd ref="2169732955"/>
+  <nd ref="2169732980"/>
+  <tag k="layer" v="-2"/>
+  <tag k="loc_ref:fa" v="خط ۴"/>
+  <tag k="name" v="خط ۴"/>
+  <tag k="name:en" v="Line 4"/>
+  <tag k="railway" v="subway"/>
+  <tag k="tunnel" v="yes"/>
+ </way>
+ <way id="360562330" visible="true" version="5" changeset="64667297" timestamp="2018-11-19T17:53:49Z" user="Mehrandhn" uid="530355">
+  <nd ref="2203911701"/>
+  <nd ref="3010835322"/>
+  <nd ref="3010835323"/>
+  <nd ref="2169732956"/>
+  <tag k="layer" v="-2"/>
+  <tag k="loc_ref:fa" v="خط ۴"/>
+  <tag k="name" v="خط ۴"/>
+  <tag k="name:en" v="Line 4"/>
+  <tag k="railway" v="subway"/>
+  <tag k="tunnel" v="yes"/>
+ </way>
+ <way id="360562331" visible="true" version="5" changeset="159996833" timestamp="2024-12-06T14:29:04Z" user="aliakrami" uid="869639">
+  <nd ref="2203911429"/>
+  <nd ref="12400327690"/>
+  <nd ref="2169732932"/>
+  <tag k="layer" v="-2"/>
+  <tag k="loc_ref:fa" v="خط ۴"/>
+  <tag k="name" v="خط ۴"/>
+  <tag k="name:en" v="Line 4"/>
+  <tag k="railway" v="subway"/>
+  <tag k="tunnel" v="yes"/>
+ </way>
+ <way id="360562332" visible="true" version="5" changeset="159996833" timestamp="2024-12-06T14:29:04Z" user="aliakrami" uid="869639">
+  <nd ref="2169732932"/>
+  <nd ref="12400327691"/>
+  <nd ref="2203911701"/>
+  <tag k="layer" v="-2"/>
+  <tag k="loc_ref:fa" v="خط ۴"/>
+  <tag k="name" v="خط ۴"/>
+  <tag k="name:en" v="Line 4"/>
+  <tag k="railway" v="subway"/>
+  <tag k="tunnel" v="yes"/>
+ </way>
+ <way id="360562333" visible="true" version="5" changeset="159996833" timestamp="2024-12-06T14:29:04Z" user="aliakrami" uid="869639">
+  <nd ref="2169732935"/>
+  <nd ref="12400327692"/>
+  <nd ref="2203911429"/>
+  <tag k="layer" v="-2"/>
+  <tag k="loc_ref:fa" v="خط ۴"/>
+  <tag k="name" v="خط ۴"/>
+  <tag k="name:en" v="Line 4"/>
+  <tag k="railway" v="subway"/>
+  <tag k="tunnel" v="yes"/>
+ </way>
+ <way id="360562335" visible="true" version="12" changeset="159996833" timestamp="2024-12-06T14:29:04Z" user="aliakrami" uid="869639">
+  <nd ref="2169732956"/>
+  <nd ref="2169732983"/>
+  <nd ref="12400327689"/>
+  <nd ref="12400327688"/>
+  <nd ref="5161529740"/>
+  <tag k="layer" v="-2"/>
+  <tag k="loc_ref:fa" v="خط ۴"/>
+  <tag k="name" v="خط ۴"/>
+  <tag k="name:en" v="Line 4"/>
+  <tag k="railway" v="subway"/>
+  <tag k="ref" v="4"/>
+  <tag k="tunnel" v="yes"/>
+ </way>
+ <way id="461961970" visible="true" version="43" changeset="188486917" timestamp="2026-09-03T17:46:17Z" user="Gitasaleh Virast" uid="22419583">
+  <nd ref="660627937"/>
+  <nd ref="6390530111"/>
+  <nd ref="4556779907"/>
+  <nd ref="6438071583"/>
+  <nd ref="3853324436"/>
+  <nd ref="3853324435"/>
+  <nd ref="3853324434"/>
+  <nd ref="3853324433"/>
+  <nd ref="3853324430"/>
+  <nd ref="2051420653"/>
+  <nd ref="3853324428"/>
+  <nd ref="660627262"/>
+  <nd ref="5033020760"/>
+  <nd ref="5188341404"/>
+  <nd ref="4721580443"/>
+  <nd ref="660627036"/>
+  <nd ref="4721555057"/>
+  <nd ref="660627037"/>
+  <nd ref="660627038"/>
+  <nd ref="4634230601"/>
+  <nd ref="4634232734"/>
+  <nd ref="11527724759"/>
+  <nd ref="5188247276"/>
+  <nd ref="3906463682"/>
+  <nd ref="3906463683"/>
+  <nd ref="14145031788"/>
+  <nd ref="4721513208"/>
+  <nd ref="660624968"/>
+  <nd ref="11652461141"/>
+  <nd ref="5162910434"/>
+  <nd ref="2169732952"/>
+  <nd ref="8998049336"/>
+  <nd ref="7043423958"/>
+  <nd ref="8483110667"/>
+  <nd ref="4452444057"/>
+  <nd ref="9465977116"/>
+  <nd ref="654081655"/>
+  <nd ref="2203911344"/>
+  <nd ref="4558309639"/>
+  <nd ref="2120235181"/>
+  <nd ref="2169732984"/>
+  <nd ref="2169732950"/>
+  <nd ref="11934929948"/>
+  <nd ref="11903749759"/>
+  <nd ref="11859810274"/>
+  <nd ref="3930789262"/>
+  <nd ref="1869939249"/>
+  <nd ref="2169732935"/>
+  <tag k="layer" v="‎-3"/>
+  <tag k="loc_ref:fa" v="خط ۴"/>
+  <tag k="name" v="خط ۴"/>
+  <tag k="name:en" v="Line 4"/>
+  <tag k="railway" v="subway"/>
+  <tag k="tunnel" v="yes"/>
+ </way>
+ <way id="531786471" visible="true" version="15" changeset="188388963" timestamp="2026-09-01T20:47:32Z" user="sajjad_samaei" uid="21834975">
+  <nd ref="2169732980"/>
+  <nd ref="600898533"/>
+  <nd ref="9942381017"/>
+  <nd ref="4676521912"/>
+  <nd ref="2169732943"/>
+  <nd ref="2169732941"/>
+  <nd ref="2169732969"/>
+  <nd ref="2169732982"/>
+  <nd ref="4544628125"/>
+  <nd ref="11866490956"/>
+  <nd ref="11866490958"/>
+  <nd ref="9000004571"/>
+  <nd ref="9000004572"/>
+  <nd ref="14075125226"/>
+  <nd ref="2169732978"/>
+  <nd ref="2169732958"/>
+  <nd ref="660627593"/>
+  <nd ref="660627937"/>
+  <tag k="layer" v="-2"/>
+  <tag k="loc_ref:fa" v="خط ۴"/>
+  <tag k="name" v="خط ۴"/>
+  <tag k="name:en" v="Line 4"/>
+  <tag k="railway" v="subway"/>
+  <tag k="tunnel" v="yes"/>
+ </way>
+ <way id="911325099" visible="true" version="1" changeset="100069785" timestamp="2021-02-26T18:42:44Z" user="vojtechzaboril" uid="8971394">
+  <nd ref="4553519985"/>
+  <nd ref="3829814910"/>
+  <tag k="layer" v="-2"/>
+  <tag k="name" v="خط ۴"/>
+  <tag k="name:en" v="Line 4"/>
+  <tag k="railway" v="subway"/>
+  <tag k="ref" v="4"/>
+  <tag k="tunnel" v="yes"/>
+ </way>
+ <way id="1167734826" visible="true" version="2" changeset="159996833" timestamp="2024-12-06T14:29:04Z" user="aliakrami" uid="869639">
+  <nd ref="5161529740"/>
+  <nd ref="12400327693"/>
+  <nd ref="12400327686"/>
+  <nd ref="12400327687"/>
+  <nd ref="10860300370"/>
+  <tag k="layer" v="-2"/>
+  <tag k="loc_ref:fa" v="خط ۴"/>
+  <tag k="name" v="خط ۴"/>
+  <tag k="name:en" v="Line 4"/>
+  <tag k="railway" v="subway"/>
+  <tag k="ref" v="4"/>
+  <tag k="tunnel" v="yes"/>
+ </way>
+ <way id="1167734827" visible="true" version="5" changeset="186724159" timestamp="2026-07-31T18:55:10Z" user="Gitasaleh Virast" uid="22419583">
+  <nd ref="10860300370"/>
+  <nd ref="13077439187"/>
+  <nd ref="13077439188"/>
+  <nd ref="13077439189"/>
+  <nd ref="11491041159"/>
+  <nd ref="13077439190"/>
+  <nd ref="11491041161"/>
+  <nd ref="11491041160"/>
+  <nd ref="10860300372"/>
+  <nd ref="11883236748"/>
+  <nd ref="13077439194"/>
+  <nd ref="13077439192"/>
+  <nd ref="13077439193"/>
+  <nd ref="13077439191"/>
+  <nd ref="14064708969"/>
+  <nd ref="13077439195"/>
+  <nd ref="13077439196"/>
+  <nd ref="13077439197"/>
+  <nd ref="13077439198"/>
+  <nd ref="13077439200"/>
+  <nd ref="13077439199"/>
+  <nd ref="10860300371"/>
+  <tag k="construction" v="subway"/>
+  <tag k="construction:railway" v="subway"/>
+  <tag k="layer" v="-2"/>
+  <tag k="loc_ref:fa" v="خط ۴"/>
+  <tag k="name" v="خط ۴"/>
+  <tag k="name:en" v="Line 4"/>
+  <tag k="railway" v="construction"/>
+  <tag k="ref" v="4"/>
+  <tag k="tunnel" v="yes"/>
+ </way>
+ <relation id="7705668" visible="true" version="28" changeset="187129567" timestamp="2026-08-08T11:36:11Z" user="Claudius Henrichs" uid="18069">
+  <member type="node" ref="4553519985" role="stop"/>
+  <member type="node" ref="2169732980" role="stop"/>
+  <member type="node" ref="2169732969" role="stop"/>
+  <member type="node" ref="4544628125" role="stop"/>
+  <member type="node" ref="14075125226" role="stop"/>
+  <member type="node" ref="6438071583" role="stop"/>
+  <member type="node" ref="5188341404" role="stop"/>
+  <member type="node" ref="5188247276" role="stop"/>
+  <member type="node" ref="660624968" role="stop"/>
+  <member type="node" ref="5162910434" role="stop"/>
+  <member type="node" ref="2169732952" role="stop"/>
+  <member type="node" ref="4452444057" role="stop"/>
+  <member type="node" ref="654081655" role="stop"/>
+  <member type="node" ref="4558309639" role="stop"/>
+  <member type="node" ref="2169732984" role="stop"/>
+  <member type="node" ref="2169732950" role="stop"/>
+  <member type="node" ref="3930789262" role="stop"/>
+  <member type="node" ref="2169732956" role="stop"/>
+  <member type="node" ref="5161529740" role="stop"/>
+  <member type="node" ref="10860300370" role="stop"/>
+  <member type="way" ref="911325099" role=""/>
+  <member type="way" ref="51766788" role=""/>
+  <member type="way" ref="531786471" role=""/>
+  <member type="way" ref="461961970" role=""/>
+  <member type="way" ref="360562333" role=""/>
+  <member type="way" ref="360562331" role=""/>
+  <member type="way" ref="360562332" role=""/>
+  <member type="way" ref="360562330" role=""/>
+  <member type="way" ref="360562335" role=""/>
+  <member type="way" ref="1167734826" role=""/>
+  <member type="way" ref="1167734827" role="inactive"/>
+  <tag k="colour" v="yellow"/>
+  <tag k="from" v="شهید کلاهدوز"/>
+  <tag k="name" v="خط ۴"/>
+  <tag k="name:de" v="Linie 4"/>
+  <tag k="name:en" v="Line 4"/>
+  <tag k="network" v="متروی تهران"/>
+  <tag k="network:wikidata" v="Q714823"/>
+  <tag k="network:wikipedia" v="ar:مترو طهران"/>
+  <tag k="operator" v="Tehran Urban and Suburban Railway Company"/>
+  <tag k="public_transport:version" v="2"/>
+  <tag k="ref" v="4"/>
+  <tag k="route" v="subway"/>
+  <tag k="to" v="علامه جعفری"/>
+  <tag k="type" v="route"/>
+  <tag k="wikidata" v="Q20110121"/>
+  <tag k="wikipedia" v="en:Tehran Metro Line 4"/>
+ </relation>
+</osm>

@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2002819 spike-07.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="3439539465" visible="true" version="14" changeset="173185881" timestamp="2025-10-12T15:04:11Z" user="f_kia" uid="15483956" lat="35.7010749" lon="51.3782116">
+  <tag k="name" v="توحید"/>
+  <tag k="name:en" v="Tohid"/>
+  <tag k="railway" v="subway_entrance"/>
+ </node>
+ <node id="4219260482" visible="true" version="14" changeset="174806479" timestamp="2025-11-18T08:20:46Z" user="elsy1" uid="2038741" lat="35.7008798" lon="51.3787110">
+  <tag k="name" v="آزادی"/>
+  <tag k="name:en" v="Azadi"/>
+  <tag k="railway" v="subway_entrance"/>
+ </node>
+ <node id="4452444057" visible="true" version="9" changeset="186885416" timestamp="2026-08-03T18:29:56Z" user="Gitasaleh Virast" uid="22419583" lat="35.7006696" lon="51.3782580">
+  <tag k="name" v="توحید"/>
+  <tag k="name:en" v="Towhid"/>
+  <tag k="public_transport" v="stop_position"/>
+  <tag k="railway" v="stop"/>
+  <tag k="subway" v="yes"/>
+ </node>
+ <node id="5165422501" visible="true" version="7" changeset="174806479" timestamp="2025-11-18T08:20:46Z" user="elsy1" uid="2038741" lat="35.7013363" lon="51.3784427"/>
+ <node id="6290875849" visible="true" version="6" changeset="174806479" timestamp="2025-11-18T08:20:46Z" user="elsy1" uid="2038741" lat="35.7011306" lon="51.3784619"/>
+ <node id="6290875852" visible="true" version="6" changeset="174806479" timestamp="2025-11-18T08:20:46Z" user="elsy1" uid="2038741" lat="35.7011256" lon="51.3782049"/>
+ <node id="6290875853" visible="true" version="6" changeset="174806479" timestamp="2025-11-18T08:20:46Z" user="elsy1" uid="2038741" lat="35.7010555" lon="51.3782140"/>
+ <node id="6290875854" visible="true" version="5" changeset="174806479" timestamp="2025-11-18T08:20:46Z" user="elsy1" uid="2038741" lat="35.7010616" lon="51.3783451"/>
+ <node id="6290875855" visible="true" version="6" changeset="174806479" timestamp="2025-11-18T08:20:46Z" user="elsy1" uid="2038741" lat="35.7010702" lon="51.3784723"/>
+ <node id="6290875860" visible="true" version="6" changeset="174806479" timestamp="2025-11-18T08:20:46Z" user="elsy1" uid="2038741" lat="35.7008713" lon="51.3784932"/>
+ <node id="6290875866" visible="true" version="5" changeset="174806479" timestamp="2025-11-18T08:20:46Z" user="elsy1" uid="2038741" lat="35.7008813" lon="51.3787295"/>
+ <node id="6290875868" visible="true" version="5" changeset="174806479" timestamp="2025-11-18T08:20:46Z" user="elsy1" uid="2038741" lat="35.7013482" lon="51.3786802"/>
+ <node id="11162849695" visible="true" version="2" changeset="174806479" timestamp="2025-11-18T08:20:46Z" user="elsy1" uid="2038741" lat="35.7011334" lon="51.3783305"/>
+ <node id="13313025225" visible="true" version="1" changeset="174806479" timestamp="2025-11-18T08:20:46Z" user="elsy1" uid="2038741" lat="35.7011239" lon="51.3783299"/>
+ <way id="671794339" visible="true" version="17" changeset="187983085" timestamp="2026-08-25T11:12:46Z" user="Nastaran_Sabouri" uid="10924444">
+  <nd ref="5165422501"/>
+  <nd ref="6290875868"/>
+  <nd ref="6290875866"/>
+  <nd ref="4219260482"/>
+  <nd ref="6290875860"/>
+  <nd ref="6290875855"/>
+  <nd ref="6290875854"/>
+  <nd ref="6290875853"/>
+  <nd ref="3439539465"/>
+  <nd ref="6290875852"/>
+  <nd ref="11162849695"/>
+  <nd ref="13313025225"/>
+  <nd ref="6290875849"/>
+  <nd ref="5165422501"/>
+  <tag k="addr:city" v="تهران"/>
+  <tag k="addr:street" v="توحید"/>
+  <tag k="building" v="transportation"/>
+  <tag k="internet_access" v="no"/>
+  <tag k="name" v="ایستگاه مترو توحید"/>
+  <tag k="name:ar" v="توحید"/>
+  <tag k="name:en" v="Towhid metro station"/>
+  <tag k="name:fa" v="توحید"/>
+  <tag k="name:hi" v="तौहीद"/>
+  <tag k="name:ml" v="തൗഹീദ്"/>
+  <tag k="network" v="متروی تهران"/>
+  <tag k="network:wikidata" v="Q714823"/>
+  <tag k="operator" v="Tehran Urban and Suburban Railway Company"/>
+  <tag k="public_transport" v="station"/>
+  <tag k="railway" v="station"/>
+  <tag k="region" v="6"/>
+  <tag k="station" v="subway"/>
+  <tag k="subway" v="yes"/>
+  <tag k="wikidata" v="Q2371944"/>
+  <tag k="wikipedia" v="fa:ایستگاه متروی توحید"/>
+  <tag k="zone" v="15"/>
+ </way>
+ <relation id="7649028" visible="true" version="7" changeset="173185894" timestamp="2025-10-12T15:04:20Z" user="f_kia" uid="15483956">
+  <member type="way" ref="671794339" role="station"/>
+  <member type="node" ref="4452444057" role="stop"/>
+  <member type="node" ref="3439539465" role="entrance"/>
+  <member type="node" ref="4219260482" role="entrance"/>
+  <tag k="name" v="ایستگاه مترو توحید"/>
+  <tag k="name:en" v="Towhid metro station"/>
+  <tag k="public_transport" v="stop_area"/>
+  <tag k="type" v="public_transport"/>
+ </relation>
+</osm>

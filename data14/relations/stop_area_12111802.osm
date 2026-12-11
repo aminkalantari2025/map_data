@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (1842143 spike-07.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="3853324444" visible="true" version="11" changeset="186919854" timestamp="2026-08-04T11:48:01Z" user="Gitasaleh Virast" uid="22419583" lat="35.6330612" lon="51.4486775">
+  <tag k="name" v="کیان‌شهر"/>
+  <tag k="name:en" v="Kiyan Shahr"/>
+  <tag k="name:fa" v="کیان‌شهر"/>
+  <tag k="public_transport" v="stop_position"/>
+  <tag k="railway" v="stop"/>
+  <tag k="subway" v="yes"/>
+ </node>
+ <node id="8273593825" visible="true" version="2" changeset="173210819" timestamp="2025-10-13T07:02:25Z" user="Elhamn1992" uid="15022952" lat="35.6326811" lon="51.4483483">
+  <tag k="name" v="کیان شهر"/>
+  <tag k="name:en" v="Kiyan Shahr"/>
+  <tag k="railway" v="subway_entrance"/>
+ </node>
+ <node id="8273593826" visible="true" version="6" changeset="186919854" timestamp="2026-08-04T11:48:01Z" user="Gitasaleh Virast" uid="22419583" lat="35.6330387" lon="51.4486420">
+  <tag k="addr:city" v="تهران"/>
+  <tag k="addr:street" v="عزیزخانی"/>
+  <tag k="internet_access" v="no"/>
+  <tag k="name" v="کیان‌شهر"/>
+  <tag k="name:ar" v="کیان شهر"/>
+  <tag k="name:en" v="Kiyan Shahr"/>
+  <tag k="name:fa" v="کیان‌شهر"/>
+  <tag k="name:hi" v="कियानशहर"/>
+  <tag k="name:ml" v="കിയാൻഷഹർ"/>
+  <tag k="network" v="متروی تهران"/>
+  <tag k="network:wikidata" v="Q714823"/>
+  <tag k="operator" v="Tehran Urban and Suburban Railway Company"/>
+  <tag k="public_transport" v="station"/>
+  <tag k="railway" v="station"/>
+  <tag k="station" v="subway"/>
+  <tag k="subway" v="yes"/>
+  <tag k="wikidata" v="Q85774664"/>
+  <tag k="wikipedia" v="fa:ایستگاه متروی کیان‌شهر"/>
+ </node>
+ <relation id="12111802" visible="true" version="2" changeset="173210819" timestamp="2025-10-13T07:02:25Z" user="Elhamn1992" uid="15022952">
+  <member type="node" ref="8273593826" role=""/>
+  <member type="node" ref="3853324444" role="stop"/>
+  <member type="node" ref="8273593825" role=""/>
+  <tag k="name" v="ایستگاه مترو کیان شهر"/>
+  <tag k="name:en" v="Kiyan Shahr Metro Station"/>
+  <tag k="public_transport" v="stop_area"/>
+  <tag k="type" v="public_transport"/>
+ </relation>
+</osm>

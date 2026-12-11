@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2050040 spike-07.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="2169732969" visible="true" version="14" changeset="187980894" timestamp="2026-08-25T10:20:17Z" user="Nastaran_Sabouri" uid="10924444" lat="35.6915682" lon="51.4773477">
+  <tag k="name" v="ایستگاه مترو نبرد"/>
+  <tag k="name:en" v="Nabard metro station"/>
+  <tag k="name:ml" v="നബർദ്"/>
+  <tag k="public_transport" v="stop_position"/>
+  <tag k="railway" v="stop"/>
+  <tag k="subway" v="yes"/>
+ </node>
+ <node id="5162910430" visible="true" version="12" changeset="187980894" timestamp="2026-08-25T10:20:17Z" user="Nastaran_Sabouri" uid="10924444" lat="35.6916179" lon="51.4773416">
+  <tag k="addr:city" v="تهران"/>
+  <tag k="addr:street" v="پیروزی"/>
+  <tag k="internet_access" v="no"/>
+  <tag k="name" v="ایستگاه مترو نبرد"/>
+  <tag k="name:ar" v="نبرد"/>
+  <tag k="name:en" v="Nabard metro station"/>
+  <tag k="name:fa" v="نبرد"/>
+  <tag k="name:hi" v="नबर्द"/>
+  <tag k="name:ml" v="നബർദ്"/>
+  <tag k="network" v="متروی تهران"/>
+  <tag k="network:wikidata" v="Q714823"/>
+  <tag k="operator" v="Tehran Urban and Suburban Railway Company"/>
+  <tag k="public_transport" v="station"/>
+  <tag k="railway" v="station"/>
+  <tag k="station" v="subway"/>
+  <tag k="subway" v="yes"/>
+  <tag k="wikidata" v="Q2372016"/>
+  <tag k="wikipedia" v="fa:ایستگاه متروی نبرد"/>
+ </node>
+ <node id="13227820945" visible="true" version="1" changeset="173185027" timestamp="2025-10-12T14:46:55Z" user="Nastaran_Sabouri" uid="10924444" lat="35.6916288" lon="51.4776501">
+  <tag k="name" v="نبرد"/>
+  <tag k="name:en" v="Nabard"/>
+  <tag k="railway" v="subway_entrance"/>
+ </node>
+ <relation id="7645438" visible="true" version="4" changeset="173185055" timestamp="2025-10-12T14:47:30Z" user="Nastaran_Sabouri" uid="10924444">
+  <member type="node" ref="13227820945" role=""/>
+  <member type="node" ref="5162910430" role=""/>
+  <member type="node" ref="2169732969" role="stop"/>
+  <tag k="name" v="ایستگاه مترو نبرد"/>
+  <tag k="name:en" v="Nabard metro station"/>
+  <tag k="public_transport" v="stop_area"/>
+  <tag k="type" v="public_transport"/>
+ </relation>
+</osm>

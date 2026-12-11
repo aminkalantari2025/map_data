@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2060165 spike-07.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="2169732952" visible="true" version="11" changeset="186885416" timestamp="2026-08-03T18:29:56Z" user="Gitasaleh Virast" uid="22419583" lat="35.7009387" lon="51.3919400">
+  <tag k="name" v="میدان انقلاب اسلامی"/>
+  <tag k="name:ar" v="ساحة الثورة الإسلامية"/>
+  <tag k="name:en" v="Meydan-e Enghelab-e Eslami"/>
+  <tag k="name:fa" v="میدان انقلاب اسلامی"/>
+  <tag k="name:hi" v="इस्लामी इंकलाब मैदान"/>
+  <tag k="name:ml" v="മെയ്ദാനെ ഇംഗിലാബെ ഇസ്ലാമി"/>
+  <tag k="public_transport" v="stop_position"/>
+  <tag k="railway" v="stop"/>
+  <tag k="subway" v="yes"/>
+ </node>
+ <node id="3075362396" visible="true" version="11" changeset="173189520" timestamp="2025-10-12T16:14:45Z" user="f_kia" uid="15483956" lat="35.7012330" lon="51.3898414">
+  <tag k="name" v="شمال غربی"/>
+  <tag k="name:en" v="North West"/>
+  <tag k="railway" v="subway_entrance"/>
+ </node>
+ <node id="3075362397" visible="true" version="11" changeset="186336269" timestamp="2026-07-25T09:29:30Z" user="Muhammad Ebz" uid="22486926" lat="35.7011532" lon="51.3924621">
+  <tag k="automatic_door" v="no"/>
+  <tag k="door" v="sliding"/>
+  <tag k="name" v="شمال شرقی"/>
+  <tag k="name:en" v="North East"/>
+  <tag k="open" v="no"/>
+  <tag k="railway" v="subway_entrance"/>
+  <tag k="wheelchair" v="no"/>
+  <tag k="width" v="2.6"/>
+ </node>
+ <node id="5162910431" visible="true" version="17" changeset="186885416" timestamp="2026-08-03T18:29:56Z" user="Gitasaleh Virast" uid="22419583" lat="35.7011762" lon="51.3924370">
+  <tag k="addr:city" v="تهران"/>
+  <tag k="addr:street" v="میدان انقلاب اسلامی"/>
+  <tag k="departures_board" v="timetable"/>
+  <tag k="internet_access" v="no"/>
+  <tag k="name" v="میدان انقلاب اسلامی"/>
+  <tag k="name:ar" v="ساحة الثورة الإسلامية"/>
+  <tag k="name:en" v="Meydan-e Enghelab-e Eslami"/>
+  <tag k="name:fa" v="میدان انقلاب اسلامی"/>
+  <tag k="name:hi" v="इस्लामी इंकलाब मैदान"/>
+  <tag k="name:ml" v="മെയ്ദാനെ ഇംഗിലാബെ ഇസ്ലാമി"/>
+  <tag k="network" v="متروی تهران"/>
+  <tag k="network:wikidata" v="Q714823"/>
+  <tag k="operator" v="Tehran Urban and Suburban Railway Company"/>
+  <tag k="public_transport" v="station"/>
+  <tag k="railway" v="station"/>
+  <tag k="station" v="subway"/>
+  <tag k="subway" v="yes"/>
+  <tag k="wikidata" v="Q5909873"/>
+  <tag k="wikipedia" v="fa:ایستگاه متروی میدان انقلاب اسلامی"/>
+ </node>
+ <relation id="7645439" visible="true" version="4" changeset="173186055" timestamp="2025-10-12T15:07:51Z" user="f_kia" uid="15483956">
+  <member type="node" ref="3075362396" role="entrance"/>
+  <member type="node" ref="5162910431" role="station"/>
+  <member type="node" ref="2169732952" role="stop"/>
+  <member type="node" ref="3075362397" role="entrance"/>
+  <tag k="name" v="ایستگاه مترو میدان انقلاب اسلامی"/>
+  <tag k="name:en" v="Meydan-e Enghelab-e Eslami Metro Station"/>
+  <tag k="public_transport" v="stop_area"/>
+  <tag k="type" v="public_transport"/>
+ </relation>
+</osm>

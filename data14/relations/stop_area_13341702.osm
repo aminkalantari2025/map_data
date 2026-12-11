@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2002829 spike-07.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="9149513247" visible="true" version="9" changeset="187982317" timestamp="2026-08-25T10:54:52Z" user="Nastaran_Sabouri" uid="10924444" lat="35.6518521" lon="51.4446523">
+  <tag k="name" v="ایستگاه مترو شهید رضایی"/>
+  <tag k="name:ar" v="الشهيد رضائي"/>
+  <tag k="name:en" v="Shahid Rezaei Metro Station"/>
+  <tag k="public_transport" v="stop_position"/>
+  <tag k="railway" v="stop"/>
+  <tag k="subway" v="yes"/>
+ </node>
+ <node id="9149513248" visible="true" version="8" changeset="187982317" timestamp="2026-08-25T10:54:52Z" user="Nastaran_Sabouri" uid="10924444" lat="35.6517959" lon="51.4446046">
+  <tag k="addr:city" v="تهران"/>
+  <tag k="addr:street" v="هفده شهریور"/>
+  <tag k="internet_access" v="no"/>
+  <tag k="name" v="ایستگاه مترو شهید رضایی"/>
+  <tag k="name:ar" v="الشهيد رضائي"/>
+  <tag k="name:en" v="Shahid Rezaei Metro Station"/>
+  <tag k="name:fa" v="شهید رضایی"/>
+  <tag k="name:hi" v="शहीद रिज़ाई"/>
+  <tag k="name:ml" v="ഷഹീദ് റെസായി"/>
+  <tag k="network" v="متروی تهران"/>
+  <tag k="network:wikidata" v="Q714823"/>
+  <tag k="operator" v="Tehran Urban and Suburban Railway Company"/>
+  <tag k="public_transport" v="station"/>
+  <tag k="railway" v="station"/>
+  <tag k="station" v="subway"/>
+  <tag k="subway" v="yes"/>
+  <tag k="wikidata" v="Q109550671"/>
+  <tag k="wikipedia" v="fa:ایستگاه متروی شهید رضایی"/>
+ </node>
+ <node id="13229722069" visible="true" version="1" changeset="173210359" timestamp="2025-10-13T06:49:03Z" user="Elhamn1992" uid="15022952" lat="35.6523991" lon="51.4447957">
+  <tag k="name" v="شهید رضایی"/>
+  <tag k="name:en" v="Shahid Rezaei"/>
+  <tag k="railway" v="subway_entrance"/>
+ </node>
+ <relation id="13341702" visible="true" version="2" changeset="173210359" timestamp="2025-10-13T06:49:03Z" user="Elhamn1992" uid="15022952">
+  <member type="node" ref="13229722069" role=""/>
+  <member type="node" ref="9149513248" role=""/>
+  <member type="node" ref="9149513247" role="stop"/>
+  <tag k="name" v="ایستگاه مترو شهید رضایی"/>
+  <tag k="name:en" v="Shahid Rezaei Metro Station"/>
+  <tag k="public_transport" v="stop_area"/>
+  <tag k="type" v="public_transport"/>
+ </relation>
+</osm>

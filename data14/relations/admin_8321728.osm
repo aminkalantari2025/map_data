@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2085793 spike-07.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="4600539517" visible="true" version="3" changeset="92058253" timestamp="2020-10-06T15:28:04Z" user="Mehdi Azimi" uid="4356388" lat="35.6372589" lon="51.4775734"/>
+ <node id="5637866405" visible="true" version="2" changeset="65880552" timestamp="2018-12-30T05:54:14Z" user="Amin Saleh" uid="6270762" lat="35.6439769" lon="51.4729129">
+  <tag k="name" v="هاشم آباد"/>
+  <tag k="name:en" v="Hashem Abad"/>
+  <tag k="place" v="neighbourhood"/>
+ </node>
+ <node id="6172363422" visible="true" version="2" changeset="68922832" timestamp="2019-04-05T13:53:55Z" user="Iran Map  28" uid="9594251" lat="35.6391926" lon="51.4794338"/>
+ <node id="6172363423" visible="true" version="2" changeset="68922832" timestamp="2019-04-05T13:53:55Z" user="Iran Map  28" uid="9594251" lat="35.6408209" lon="51.4779425"/>
+ <node id="6172363424" visible="true" version="2" changeset="68922832" timestamp="2019-04-05T13:53:55Z" user="Iran Map  28" uid="9594251" lat="35.6451673" lon="51.4739701"/>
+ <node id="6172363425" visible="true" version="2" changeset="68922832" timestamp="2019-04-05T13:53:55Z" user="Iran Map  28" uid="9594251" lat="35.6499602" lon="51.4695337"/>
+ <node id="6172363426" visible="true" version="2" changeset="68922832" timestamp="2019-04-05T13:53:55Z" user="Iran Map  28" uid="9594251" lat="35.6526770" lon="51.4670473"/>
+ <node id="6172363427" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:36Z" user="Amin Saleh" uid="6270762" lat="35.6466015" lon="51.4662386"/>
+ <node id="6172363428" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:36Z" user="Amin Saleh" uid="6270762" lat="35.6461416" lon="51.4661340"/>
+ <node id="6172363429" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:36Z" user="Amin Saleh" uid="6270762" lat="35.6439450" lon="51.4659329"/>
+ <node id="6172363464" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:36Z" user="Amin Saleh" uid="6270762" lat="35.6421920" lon="51.4649928"/>
+ <node id="6172363465" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:36Z" user="Amin Saleh" uid="6270762" lat="35.6404699" lon="51.4702713"/>
+ <node id="6172363466" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:36Z" user="Amin Saleh" uid="6270762" lat="35.6395675" lon="51.4726961"/>
+ <node id="6172363477" visible="true" version="2" changeset="82169590" timestamp="2020-03-13T15:11:15Z" user="ali dini" uid="5864298" lat="35.6378498" lon="51.4756626"/>
+ <node id="6172363478" visible="true" version="2" changeset="82169590" timestamp="2020-03-13T15:11:15Z" user="ali dini" uid="5864298" lat="35.6368122" lon="51.4790181"/>
+ <node id="6172363479" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:37Z" user="Amin Saleh" uid="6270762" lat="35.6364241" lon="51.4804047"/>
+ <node id="6172363480" visible="true" version="2" changeset="82169590" timestamp="2020-03-13T15:11:15Z" user="ali dini" uid="5864298" lat="35.6363980" lon="51.4810270"/>
+ <node id="6172363510" visible="true" version="3" changeset="141174655" timestamp="2023-09-12T17:38:28Z" user="ratrun" uid="474183" lat="35.6365032" lon="51.4818356"/>
+ <node id="6429568700" visible="true" version="1" changeset="69584810" timestamp="2019-04-26T02:21:43Z" user="DharmaBum" uid="2886100" lat="35.6408511" lon="51.4691548"/>
+ <node id="7292144908" visible="true" version="1" changeset="82169590" timestamp="2020-03-13T15:11:15Z" user="ali dini" uid="5864298" lat="35.6365903" lon="51.4797087"/>
+ <way id="659256892" visible="true" version="4" changeset="80341653" timestamp="2020-01-31T00:51:00Z" user="OSMIran" uid="10314471">
+  <nd ref="6172363477"/>
+  <nd ref="6172363466"/>
+  <nd ref="6172363465"/>
+  <nd ref="6429568700"/>
+  <nd ref="6172363464"/>
+  <tag k="admin_level" v="11"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="name" v="مرز محله"/>
+ </way>
+ <way id="659256895" visible="true" version="5" changeset="92058253" timestamp="2020-10-06T15:28:04Z" user="Mehdi Azimi" uid="4356388">
+  <nd ref="6172363477"/>
+  <nd ref="4600539517"/>
+  <nd ref="6172363478"/>
+  <nd ref="7292144908"/>
+  <nd ref="6172363479"/>
+  <nd ref="6172363480"/>
+  <nd ref="6172363510"/>
+  <tag k="admin_level" v="11"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="name" v="مرز محله"/>
+ </way>
+ <way id="659256898" visible="true" version="3" changeset="80341653" timestamp="2020-01-31T00:51:00Z" user="OSMIran" uid="10314471">
+  <nd ref="6172363464"/>
+  <nd ref="6172363429"/>
+  <nd ref="6172363428"/>
+  <nd ref="6172363427"/>
+  <nd ref="6172363426"/>
+  <tag k="admin_level" v="11"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="name" v="مرز محله"/>
+ </way>
+ <way id="659256920" visible="true" version="4" changeset="80341653" timestamp="2020-01-31T00:51:00Z" user="OSMIran" uid="10314471">
+  <nd ref="6172363426"/>
+  <nd ref="6172363425"/>
+  <nd ref="6172363424"/>
+  <nd ref="6172363423"/>
+  <nd ref="6172363422"/>
+  <nd ref="6172363510"/>
+  <tag k="admin_level" v="11"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="name" v="مرز محله"/>
+ </way>
+ <relation id="8321728" visible="true" version="5" changeset="80341653" timestamp="2020-01-31T00:51:14Z" user="OSMIran" uid="10314471">
+  <member type="node" ref="5637866405" role="admin_centre"/>
+  <member type="way" ref="659256920" role="outer"/>
+  <member type="way" ref="659256898" role="outer"/>
+  <member type="way" ref="659256892" role="outer"/>
+  <member type="way" ref="659256895" role="outer"/>
+  <tag k="admin_level" v="11"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="is_in:city" v="تهران"/>
+  <tag k="name" v="هاشم آباد"/>
+  <tag k="name:en" v="Hashem Abad"/>
+  <tag k="place" v="neighbourhood"/>
+  <tag k="type" v="boundary"/>
+ </relation>
+</osm>

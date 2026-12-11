@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2066652 spike-07.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="2192231217" visible="true" version="15" changeset="172959226" timestamp="2025-10-07T13:14:51Z" user="f_kia" uid="15483956" lat="35.7010475" lon="51.4054667">
+  <tag k="name" v="پارک دانشجو"/>
+  <tag k="name:en" v="Daneshjoo Park"/>
+  <tag k="railway" v="subway_entrance"/>
+  <tag k="wheelchair" v="no"/>
+ </node>
+ <node id="4443793545" visible="true" version="10" changeset="172959226" timestamp="2025-10-07T13:14:51Z" user="f_kia" uid="15483956" lat="35.7012407" lon="51.4055785">
+  <tag k="check_date:wheelchair" v="2025-01-30"/>
+  <tag k="name" v="شرقی"/>
+  <tag k="name:en" v="East"/>
+  <tag k="railway" v="subway_entrance"/>
+  <tag k="wheelchair" v="no"/>
+ </node>
+ <node id="4443793547" visible="true" version="10" changeset="173189924" timestamp="2025-10-12T16:22:20Z" user="f_kia" uid="15483956" lat="35.7013783" lon="51.4054561">
+  <tag k="name" v="شمال شرقی"/>
+  <tag k="name:en" v="North East"/>
+  <tag k="railway" v="subway_entrance"/>
+  <tag k="wheelchair" v="no"/>
+ </node>
+ <node id="4443793548" visible="true" version="8" changeset="172959226" timestamp="2025-10-07T13:14:51Z" user="f_kia" uid="15483956" lat="35.7016214" lon="51.4051176">
+  <tag k="name" v="شمالی"/>
+  <tag k="name:en" v="North"/>
+  <tag k="railway" v="subway_entrance"/>
+  <tag k="wheelchair" v="no"/>
+ </node>
+ <node id="4443793550" visible="true" version="12" changeset="173189910" timestamp="2025-10-12T16:22:10Z" user="f_kia" uid="15483956" lat="35.7013578" lon="51.4047494">
+  <tag k="name" v="شمال غربی"/>
+  <tag k="name:en" v="North West"/>
+  <tag k="railway" v="subway_entrance"/>
+  <tag k="wheelchair" v="no"/>
+ </node>
+ <node id="4443793556" visible="true" version="9" changeset="172959226" timestamp="2025-10-07T13:14:51Z" user="f_kia" uid="15483956" lat="35.7008486" lon="51.4051143">
+  <tag k="name" v="جنوبی"/>
+  <tag k="name:en" v="South"/>
+  <tag k="railway" v="subway_entrance"/>
+  <tag k="wheelchair" v="no"/>
+ </node>
+ <node id="4443841290" visible="true" version="9" changeset="172959226" timestamp="2025-10-07T13:14:51Z" user="f_kia" uid="15483956" lat="35.7012267" lon="51.4047630">
+  <tag k="check_date:wheelchair" v="2025-01-30"/>
+  <tag k="name" v="غربی"/>
+  <tag k="name:en" v="West"/>
+  <tag k="railway" v="subway_entrance"/>
+  <tag k="wheelchair" v="no"/>
+ </node>
+ <node id="5162910432" visible="true" version="15" changeset="186885416" timestamp="2026-08-03T18:29:56Z" user="Gitasaleh Virast" uid="22419583" lat="35.7012551" lon="51.4052694">
+  <tag k="addr:city" v="تهران"/>
+  <tag k="addr:street" v="ولی عصر"/>
+  <tag k="alt_name" v="چهارراه ولیعصر"/>
+  <tag k="internet_access" v="no"/>
+  <tag k="name" v="تئاتر شهر"/>
+  <tag k="name:ar" v="مسرح المدينة"/>
+  <tag k="name:en" v="Teatr-e Shahr"/>
+  <tag k="name:fa" v="تئاتر شهر"/>
+  <tag k="name:hi" v="थिएटर शहर"/>
+  <tag k="name:it" v="Teatr-e Shahr - Vali Asr"/>
+  <tag k="name:ml" v="തിയാത്രെ ഷഹർ"/>
+  <tag k="network" v="متروی تهران"/>
+  <tag k="network:wikidata" v="Q714823"/>
+  <tag k="operator" v="Tehran Urban and Suburban Railway Company"/>
+  <tag k="public_transport" v="station"/>
+  <tag k="railway" v="station"/>
+  <tag k="station" v="subway"/>
+  <tag k="subway" v="yes"/>
+  <tag k="wheelchair" v="no"/>
+  <tag k="wikidata" v="Q1585723"/>
+  <tag k="wikipedia" v="fa:ایستگاه متروی تئاتر شهر"/>
+ </node>
+ <node id="5162910434" visible="true" version="7" changeset="186885416" timestamp="2026-08-03T18:29:56Z" user="Gitasaleh Virast" uid="22419583" lat="35.7012294" lon="51.4053709">
+  <tag k="alt_name" v="چهارراه ولیعصر"/>
+  <tag k="name" v="تئاتر شهر"/>
+  <tag k="name:en" v="Teatr-e Shahr"/>
+  <tag k="name:it" v="Teatr-e Shahr - Vali Asr"/>
+  <tag k="public_transport" v="stop_position"/>
+  <tag k="railway" v="stop"/>
+  <tag k="subway" v="yes"/>
+ </node>
+ <node id="9033082250" visible="true" version="5" changeset="173189903" timestamp="2025-10-12T16:21:59Z" user="f_kia" uid="15483956" lat="35.7009894" lon="51.4048155">
+  <tag k="check_date:wheelchair" v="2025-01-30"/>
+  <tag k="name" v="جنوب غربی"/>
+  <tag k="name:en" v="South West"/>
+  <tag k="railway" v="subway_entrance"/>
+  <tag k="wheelchair" v="no"/>
+ </node>
+ <relation id="7645440" visible="true" version="6" changeset="173190028" timestamp="2025-10-12T16:24:44Z" user="f_kia" uid="15483956">
+  <member type="node" ref="5162910432" role="station"/>
+  <member type="node" ref="5162910434" role="stop"/>
+  <member type="node" ref="4443841290" role="entrance"/>
+  <member type="node" ref="4443793550" role="entrance"/>
+  <member type="node" ref="4443793548" role="entrance"/>
+  <member type="node" ref="4443793547" role="entrance"/>
+  <member type="node" ref="4443793545" role="entrance"/>
+  <member type="node" ref="2192231217" role="entrance"/>
+  <member type="node" ref="4443793556" role="entrance"/>
+  <member type="node" ref="9033082250" role="entrance"/>
+  <tag k="alt_name" v="ایستگاه مترو چهارراه ولیعصر"/>
+  <tag k="name" v="ایستگاه مترو تئاترشهر"/>
+  <tag k="name:en" v="Teatr-e Shahr Metro Station"/>
+  <tag k="public_transport" v="stop_area"/>
+  <tag k="type" v="public_transport"/>
+ </relation>
+</osm>

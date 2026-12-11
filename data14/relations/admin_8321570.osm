@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2050040 spike-07.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="5637867689" visible="true" version="2" changeset="65880552" timestamp="2018-12-30T05:54:34Z" user="Amin Saleh" uid="6270762" lat="35.6860110" lon="51.4748741">
+  <tag k="name" v="فرزانه"/>
+  <tag k="name:en" v="Farzaneh"/>
+  <tag k="place" v="neighbourhood"/>
+ </node>
+ <node id="6172363695" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:40Z" user="Amin Saleh" uid="6270762" lat="35.6873350" lon="51.4792091"/>
+ <node id="6172363696" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:40Z" user="Amin Saleh" uid="6270762" lat="35.6866063" lon="51.4695391"/>
+ <node id="6172363697" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:40Z" user="Amin Saleh" uid="6270762" lat="35.6863111" lon="51.4699750"/>
+ <node id="6172363698" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:40Z" user="Amin Saleh" uid="6270762" lat="35.6859985" lon="51.4704028"/>
+ <node id="6172363699" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:41Z" user="Amin Saleh" uid="6270762" lat="35.6857098" lon="51.4707407"/>
+ <node id="6172363700" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:41Z" user="Amin Saleh" uid="6270762" lat="35.6855519" lon="51.4708909"/>
+ <node id="6172363701" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:41Z" user="Amin Saleh" uid="6270762" lat="35.6853722" lon="51.4794550"/>
+ <node id="6172363702" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:41Z" user="Amin Saleh" uid="6270762" lat="35.6847398" lon="51.4714924"/>
+ <node id="14364573204" visible="true" version="1" changeset="191736539" timestamp="2026-11-10T10:59:16Z" user="Abba3KH" uid="24750658" lat="35.6853297" lon="51.4710555"/>
+ <way id="659256961" visible="true" version="3" changeset="80341653" timestamp="2020-01-31T00:51:00Z" user="OSMIran" uid="10314471">
+  <nd ref="6172363701"/>
+  <nd ref="6172363695"/>
+  <tag k="admin_level" v="11"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="name" v="مرز محله"/>
+ </way>
+ <way id="659256964" visible="true" version="3" changeset="80341653" timestamp="2020-01-31T00:51:00Z" user="OSMIran" uid="10314471">
+  <nd ref="6172363702"/>
+  <nd ref="6172363701"/>
+  <tag k="admin_level" v="11"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="name" v="مرز محله"/>
+ </way>
+ <way id="659256965" visible="true" version="3" changeset="80341653" timestamp="2020-01-31T00:51:00Z" user="OSMIran" uid="10314471">
+  <nd ref="6172363696"/>
+  <nd ref="6172363695"/>
+  <tag k="admin_level" v="11"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="name" v="مرز محله"/>
+ </way>
+ <way id="659256991" visible="true" version="4" changeset="191736539" timestamp="2026-11-10T10:59:16Z" user="Abba3KH" uid="24750658">
+  <nd ref="6172363702"/>
+  <nd ref="14364573204"/>
+  <nd ref="6172363700"/>
+  <nd ref="6172363699"/>
+  <nd ref="6172363698"/>
+  <nd ref="6172363697"/>
+  <nd ref="6172363696"/>
+  <tag k="admin_level" v="11"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="name" v="مرز محله"/>
+ </way>
+ <relation id="8321570" visible="true" version="5" changeset="80341653" timestamp="2020-01-31T00:51:07Z" user="OSMIran" uid="10314471">
+  <member type="node" ref="5637867689" role="admin_centre"/>
+  <member type="way" ref="659256964" role="outer"/>
+  <member type="way" ref="659256961" role="outer"/>
+  <member type="way" ref="659256965" role="outer"/>
+  <member type="way" ref="659256991" role="outer"/>
+  <tag k="admin_level" v="11"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="is_in:city" v="تهران"/>
+  <tag k="name" v="فرزانه"/>
+  <tag k="name:en" v="Farzaneh"/>
+  <tag k="place" v="neighbourhood"/>
+  <tag k="type" v="boundary"/>
+ </relation>
+</osm>

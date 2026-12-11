@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2030408 spike-07.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="3784648870" visible="true" version="12" changeset="186885416" timestamp="2026-08-03T18:29:56Z" user="Gitasaleh Virast" uid="22419583" lat="35.6665217" lon="51.4900951">
+  <tag k="name" v="بسیج"/>
+  <tag k="name:en" v="Basij"/>
+  <tag k="public_transport" v="stop_position"/>
+  <tag k="railway" v="stop"/>
+  <tag k="subway" v="yes"/>
+ </node>
+ <node id="5183499958" visible="true" version="6" changeset="173113805" timestamp="2025-10-10T21:25:25Z" user="Nastaran_Sabouri" uid="10924444" lat="35.6665645" lon="51.4899239">
+  <tag k="name" v="بسیج"/>
+  <tag k="name:en" v="Basij"/>
+  <tag k="railway" v="subway_entrance"/>
+ </node>
+ <node id="8479037611" visible="true" version="2" changeset="173113805" timestamp="2025-10-10T21:25:25Z" user="Nastaran_Sabouri" uid="10924444" lat="35.6674121" lon="51.4895605">
+  <tag k="name" v="پارک بسیج"/>
+  <tag k="name:en" v="Basij park"/>
+  <tag k="railway" v="subway_entrance"/>
+ </node>
+ <node id="11750922029" visible="true" version="6" changeset="186885416" timestamp="2026-08-03T18:29:56Z" user="Gitasaleh Virast" uid="22419583" lat="35.6665024" lon="51.4900285">
+  <tag k="addr:city" v="تهران"/>
+  <tag k="addr:street" v="بزرگراه محلاتی"/>
+  <tag k="internet_access" v="no"/>
+  <tag k="name" v="بسیج"/>
+  <tag k="name:ar" v="بسیج"/>
+  <tag k="name:en" v="Basij"/>
+  <tag k="name:fa" v="بسیج"/>
+  <tag k="name:hi" v="बसीज"/>
+  <tag k="name:ml" v="ബസീജ്"/>
+  <tag k="network" v="متروی تهران"/>
+  <tag k="network:wikidata" v="Q714823"/>
+  <tag k="operator" v="Tehran Urban and Suburban Railway Company"/>
+  <tag k="public_transport" v="station"/>
+  <tag k="railway" v="station"/>
+  <tag k="station" v="subway"/>
+  <tag k="subway" v="yes"/>
+  <tag k="wikidata" v="Q31069779"/>
+  <tag k="wikipedia" v="fa:ایستگاه متروی بسیج"/>
+ </node>
+ <relation id="7673356" visible="true" version="4" changeset="173113805" timestamp="2025-10-10T21:25:25Z" user="Nastaran_Sabouri" uid="10924444">
+  <member type="node" ref="11750922029" role=""/>
+  <member type="node" ref="3784648870" role="stop"/>
+  <member type="node" ref="5183499958" role=""/>
+  <member type="node" ref="8479037611" role=""/>
+  <tag k="name" v="ایستگاه مترو بسیج"/>
+  <tag k="name:en" v="Basij metro station"/>
+  <tag k="public_transport" v="stop_area"/>
+  <tag k="type" v="public_transport"/>
+ </relation>
+</osm>

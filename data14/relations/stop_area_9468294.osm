@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2066652 spike-07.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="3815454692" visible="true" version="10" changeset="186634513" timestamp="2026-07-30T10:04:04Z" user="Gitasaleh Virast" uid="22419583" lat="35.6186600" lon="51.4642056">
+  <tag k="name" v="شهدای دولت آباد"/>
+  <tag k="name:ar" v="شهداء دولت آباد"/>
+  <tag k="name:en" v="Shohada-ye Dowlat Abad"/>
+  <tag k="name:fa" v="شهدای دولت آباد"/>
+  <tag k="name:hi" v="शुहदा-ये दौलताबाद"/>
+  <tag k="name:ml" v="ദൗലത്താബാദ്"/>
+  <tag k="public_transport" v="stop_position"/>
+  <tag k="railway" v="stop"/>
+  <tag k="subway" v="yes"/>
+ </node>
+ <node id="6390530105" visible="true" version="11" changeset="186634513" timestamp="2026-07-30T10:04:04Z" user="Gitasaleh Virast" uid="22419583" lat="35.6188159" lon="51.4641433">
+  <tag k="addr:city" v="تهران"/>
+  <tag k="addr:street" v="بلوار قدس"/>
+  <tag k="internet_access" v="no"/>
+  <tag k="name" v="شهدای دولت آباد"/>
+  <tag k="name:ar" v="شهداء دولت آباد"/>
+  <tag k="name:en" v="Shohada-ye Dowlat Abad"/>
+  <tag k="name:fa" v="شهدای دولت آباد"/>
+  <tag k="name:hi" v="शुहदा-ये दौलताबाद"/>
+  <tag k="name:ml" v="ദൗലത്താബാദ്"/>
+  <tag k="network" v="متروی تهران"/>
+  <tag k="network:wikidata" v="Q714823"/>
+  <tag k="operator" v="Tehran Urban and Suburban Railway Company"/>
+  <tag k="public_transport" v="station"/>
+  <tag k="railway" v="station"/>
+  <tag k="station" v="subway"/>
+  <tag k="subway" v="yes"/>
+  <tag k="wikidata" v="Q63041330"/>
+  <tag k="wikipedia" v="fa:ایستگاه متروی شهدای دولت‌آباد"/>
+ </node>
+ <node id="13229844901" visible="true" version="2" changeset="173211039" timestamp="2025-10-13T07:08:41Z" user="Elhamn1992" uid="15022952" lat="35.6186035" lon="51.4640768">
+  <tag k="name" v="شهدای دولت آباد"/>
+  <tag k="name:en" v="Shohadaye Dowlat Abad"/>
+  <tag k="railway" v="subway_entrance"/>
+ </node>
+ <relation id="9468294" visible="true" version="4" changeset="186634513" timestamp="2026-07-30T10:04:04Z" user="Gitasaleh Virast" uid="22419583">
+  <member type="node" ref="13229844901" role=""/>
+  <member type="node" ref="6390530105" role="station"/>
+  <member type="node" ref="3815454692" role="stop"/>
+  <tag k="name" v="ایستگاه مترو شهدای دولت آباد"/>
+  <tag k="name:en" v="Shohadaye Dowlat Abad Metro Station"/>
+  <tag k="public_transport" v="stop_area"/>
+  <tag k="type" v="public_transport"/>
+ </relation>
+</osm>

@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2030325 spike-07.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="5637867560" visible="true" version="2" changeset="65880552" timestamp="2018-12-30T05:54:27Z" user="Amin Saleh" uid="6270762" lat="35.6894879" lon="51.4746357">
+  <tag k="name" v="صد دستگاه"/>
+  <tag k="name:en" v="Sad Dastgah"/>
+  <tag k="place" v="neighbourhood"/>
+ </node>
+ <node id="6172363691" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:40Z" user="Amin Saleh" uid="6270762" lat="35.6907379" lon="51.4634761"/>
+ <node id="6172363692" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:40Z" user="Amin Saleh" uid="6270762" lat="35.6895081" lon="51.4652757"/>
+ <node id="6172363693" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:40Z" user="Amin Saleh" uid="6270762" lat="35.6889733" lon="51.4660308"/>
+ <node id="6172363694" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:40Z" user="Amin Saleh" uid="6270762" lat="35.6877566" lon="51.4678600"/>
+ <node id="6172363695" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:40Z" user="Amin Saleh" uid="6270762" lat="35.6873350" lon="51.4792091"/>
+ <node id="6172363696" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:40Z" user="Amin Saleh" uid="6270762" lat="35.6866063" lon="51.4695391"/>
+ <node id="6172363754" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:42Z" user="Amin Saleh" uid="6270762" lat="35.6919109" lon="51.4786358"/>
+ <node id="6172363755" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:42Z" user="Amin Saleh" uid="6270762" lat="35.6917442" lon="51.4763519"/>
+ <node id="6172365224" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:52:08Z" user="Amin Saleh" uid="6270762" lat="35.6908538" lon="51.4651158"/>
+ <node id="6172365246" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:52:08Z" user="Amin Saleh" uid="6270762" lat="35.6915003" lon="51.4731840"/>
+ <node id="11862307769" visible="true" version="1" changeset="150619679" timestamp="2024-04-28T13:51:05Z" user="Khashayarmhm" uid="16351944" lat="35.6915437" lon="51.4737475"/>
+ <node id="11866490955" visible="true" version="1" changeset="150666064" timestamp="2024-04-29T14:19:40Z" user="Khashayarmhm" uid="16351944" lat="35.6910411" lon="51.4674533"/>
+ <node id="11866490957" visible="true" version="1" changeset="150666064" timestamp="2024-04-29T14:19:40Z" user="Khashayarmhm" uid="16351944" lat="35.6909954" lon="51.4668827"/>
+ <node id="11917704508" visible="true" version="2" changeset="174352059" timestamp="2025-11-07T21:09:26Z" user="Sajjad28" uid="23003225" lat="35.6893023" lon="51.4655663">
+  <tag k="bus" v="yes"/>
+  <tag k="highway" v="bus_stop"/>
+  <tag k="name" v="مسجد یاسین"/>
+  <tag k="public_transport" v="platform"/>
+ </node>
+ <way id="659256960" visible="true" version="4" changeset="80341735" timestamp="2020-01-31T00:59:46Z" user="OSMIran" uid="10314471">
+  <nd ref="6172365224"/>
+  <nd ref="6172363691"/>
+  <tag k="admin_level" v="9"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="name" v="مرز مناطق شهرداری"/>
+ </way>
+ <way id="659256962" visible="true" version="3" changeset="80341653" timestamp="2020-01-31T00:51:00Z" user="OSMIran" uid="10314471">
+  <nd ref="6172363695"/>
+  <nd ref="6172363754"/>
+  <tag k="admin_level" v="11"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="name" v="مرز محله"/>
+ </way>
+ <way id="659256965" visible="true" version="3" changeset="80341653" timestamp="2020-01-31T00:51:00Z" user="OSMIran" uid="10314471">
+  <nd ref="6172363696"/>
+  <nd ref="6172363695"/>
+  <tag k="admin_level" v="11"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="name" v="مرز محله"/>
+ </way>
+ <way id="659256990" visible="true" version="4" changeset="174352059" timestamp="2025-11-07T21:09:26Z" user="Sajjad28" uid="23003225">
+  <nd ref="6172363696"/>
+  <nd ref="6172363694"/>
+  <nd ref="6172363693"/>
+  <nd ref="11917704508"/>
+  <nd ref="6172363692"/>
+  <nd ref="6172363691"/>
+  <tag k="admin_level" v="11"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="name" v="مرز محله"/>
+ </way>
+ <way id="659257227" visible="true" version="5" changeset="150666064" timestamp="2024-04-29T14:19:40Z" user="Khashayarmhm" uid="16351944">
+  <nd ref="6172365246"/>
+  <nd ref="11866490955"/>
+  <nd ref="11866490957"/>
+  <nd ref="6172365224"/>
+  <tag k="admin_level" v="9"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="name" v="مرز مناطق شهرداری"/>
+ </way>
+ <way id="659257228" visible="true" version="5" changeset="150619679" timestamp="2024-04-28T13:51:05Z" user="Khashayarmhm" uid="16351944">
+  <nd ref="6172363754"/>
+  <nd ref="6172363755"/>
+  <nd ref="11862307769"/>
+  <nd ref="6172365246"/>
+  <tag k="admin_level" v="9"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="name" v="مرز مناطق شهرداری"/>
+ </way>
+ <relation id="8321580" visible="true" version="6" changeset="107636153" timestamp="2021-07-08T12:30:06Z" user="Claudius Henrichs" uid="18069">
+  <member type="node" ref="5637867560" role="admin_centre"/>
+  <member type="way" ref="659256962" role="outer"/>
+  <member type="way" ref="659257228" role="outer"/>
+  <member type="way" ref="659257227" role="outer"/>
+  <member type="way" ref="659256960" role="outer"/>
+  <member type="way" ref="659256990" role="outer"/>
+  <member type="way" ref="659256965" role="outer"/>
+  <tag k="admin_level" v="11"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="is_in:city" v="تهران"/>
+  <tag k="name" v="صد دستگاه"/>
+  <tag k="name:en" v="Sad Dastgah"/>
+  <tag k="place" v="neighbourhood"/>
+  <tag k="type" v="boundary"/>
+  <tag k="wikidata" v="Q3461061"/>
+ </relation>
+</osm>

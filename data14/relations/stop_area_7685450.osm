@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2050071 spike-07.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="2169732984" visible="true" version="15" changeset="186757676" timestamp="2026-08-01T11:18:24Z" user="Gitasaleh Virast" uid="22419583" lat="35.7001565" lon="51.3447089">
+  <tag k="name" v="استاد معین"/>
+  <tag k="name:ar" v="استاد معین"/>
+  <tag k="name:en" v="Ostad Moein"/>
+  <tag k="name:fa" v="استاد معین"/>
+  <tag k="name:hi" v="उस्ताद मोईन"/>
+  <tag k="name:ml" v="ഉസ്താദ് മൊയീൻ"/>
+  <tag k="public_transport" v="stop_position"/>
+  <tag k="railway" v="stop"/>
+  <tag k="subway" v="yes"/>
+ </node>
+ <node id="12167907213" visible="true" version="4" changeset="189089540" timestamp="2026-09-16T03:13:04Z" user="Mostafa Ahangarha" uid="3800783" lat="35.7001690" lon="51.3446707">
+  <tag k="name" v="استاد معین"/>
+  <tag k="name:en" v="Ostad Moein"/>
+  <tag k="railway" v="subway_entrance"/>
+  <tag k="wheelchair" v="no"/>
+ </node>
+ <node id="12167907214" visible="true" version="2" changeset="177759652" timestamp="2026-01-27T11:53:59Z" user="elsy1" uid="2038741" lat="35.7002612" lon="51.3446090"/>
+ <node id="12167907215" visible="true" version="2" changeset="177759652" timestamp="2026-01-27T11:53:59Z" user="elsy1" uid="2038741" lat="35.7002535" lon="51.3446733"/>
+ <node id="12167907216" visible="true" version="2" changeset="177759652" timestamp="2026-01-27T11:53:59Z" user="elsy1" uid="2038741" lat="35.7003286" lon="51.3446835"/>
+ <node id="12167907217" visible="true" version="2" changeset="177759652" timestamp="2026-01-27T11:53:59Z" user="elsy1" uid="2038741" lat="35.7003242" lon="51.3447351"/>
+ <node id="12167907218" visible="true" version="2" changeset="177759652" timestamp="2026-01-27T11:53:59Z" user="elsy1" uid="2038741" lat="35.7001784" lon="51.3447131"/>
+ <node id="12167907219" visible="true" version="2" changeset="177759652" timestamp="2026-01-27T11:53:59Z" user="elsy1" uid="2038741" lat="35.7001685" lon="51.3446939"/>
+ <node id="12167907220" visible="true" version="2" changeset="177759652" timestamp="2026-01-27T11:53:59Z" user="elsy1" uid="2038741" lat="35.7001651" lon="51.3445930"/>
+ <way id="1314615868" visible="true" version="5" changeset="189089502" timestamp="2026-09-16T03:13:20Z" user="Mostafa Ahangarha" uid="3800783">
+  <nd ref="12167907220"/>
+  <nd ref="12167907213"/>
+  <nd ref="12167907219"/>
+  <nd ref="12167907218"/>
+  <nd ref="12167907217"/>
+  <nd ref="12167907216"/>
+  <nd ref="12167907215"/>
+  <nd ref="12167907214"/>
+  <nd ref="12167907220"/>
+  <tag k="addr:city" v="شهر تهران"/>
+  <tag k="addr:street" v="خیابان آزادی"/>
+  <tag k="building" v="train_station"/>
+  <tag k="building:levels" v="1"/>
+  <tag k="internet_access" v="no"/>
+  <tag k="name" v="استاد معین"/>
+  <tag k="name:ar" v="استاد معین"/>
+  <tag k="name:en" v="Ostad Moein"/>
+  <tag k="name:fa" v="استاد معین"/>
+  <tag k="name:hi" v="उस्ताद मोईन"/>
+  <tag k="name:ml" v="ഉസ്താദ് മൊയീൻ"/>
+  <tag k="network" v="متروی تهران"/>
+  <tag k="network:wikidata" v="Q714823"/>
+  <tag k="operator" v="Tehran Urban and Suburban Railway Company"/>
+  <tag k="public_transport" v="station"/>
+  <tag k="railway" v="station"/>
+  <tag k="station" v="subway"/>
+  <tag k="subway" v="yes"/>
+  <tag k="wheelchair" v="no"/>
+  <tag k="wikidata" v="Q7107559"/>
+  <tag k="wikipedia" v="fa:ایستگاه متروی استاد معین"/>
+ </way>
+ <relation id="7685450" visible="true" version="5" changeset="187221246" timestamp="2026-08-10T09:54:44Z" user="Gitasaleh Virast" uid="22419583">
+  <member type="node" ref="2169732984" role="stop"/>
+  <member type="node" ref="12167907213" role="entrance"/>
+  <member type="way" ref="1314615868" role=""/>
+  <tag k="name" v="ایستگاه مترو استاد معین"/>
+  <tag k="name:en" v="Ostad Moein Metro Station"/>
+  <tag k="public_transport" v="stop_area"/>
+  <tag k="type" v="public_transport"/>
+ </relation>
+</osm>

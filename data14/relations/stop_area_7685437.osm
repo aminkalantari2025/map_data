@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2050041 spike-07.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="660627594" visible="true" version="18" changeset="187985403" timestamp="2026-08-25T12:06:31Z" user="Nastaran_Sabouri" uid="10924444" lat="35.6900818" lon="51.4473848">
+  <tag k="name" v="ایستگاه مترو میدان شهدا"/>
+  <tag k="name:ar" v="ساحة الشهداء"/>
+  <tag k="name:en" v="Meydan-e Shohada metro station"/>
+  <tag k="name:fa" v="میدان شهدا"/>
+  <tag k="name:hi" v="शहीद मैदान"/>
+  <tag k="name:ml" v="മെയ്ദാനെ ഷൊഹദാ"/>
+  <tag k="public_transport" v="stop_position"/>
+  <tag k="railway" v="stop"/>
+  <tag k="subway" v="yes"/>
+ </node>
+ <node id="4499905470" visible="true" version="7" changeset="173185907" timestamp="2025-10-12T15:04:39Z" user="Nastaran_Sabouri" uid="10924444" lat="35.6902721" lon="51.4474716">
+  <tag k="name" v="شرقی"/>
+  <tag k="name:en" v="east"/>
+  <tag k="railway" v="subway_entrance"/>
+ </node>
+ <node id="6390530109" visible="true" version="15" changeset="187985403" timestamp="2026-08-25T12:06:31Z" user="Nastaran_Sabouri" uid="10924444" lat="35.6900920" lon="51.4474200">
+  <tag k="addr:city" v="شهر تهران"/>
+  <tag k="addr:street" v="میدان شهدا"/>
+  <tag k="internet_access" v="no"/>
+  <tag k="name" v="ایستگاه مترو میدان شهدا"/>
+  <tag k="name:ar" v="ساحة الشهداء"/>
+  <tag k="name:en" v="Meydan-e Shohada metro station"/>
+  <tag k="name:fa" v="میدان شهدا"/>
+  <tag k="name:hi" v="शहीद मैदान"/>
+  <tag k="name:ml" v="മെയ്ദാനെ ഷൊഹദാ"/>
+  <tag k="network" v="متروی تهران"/>
+  <tag k="network:wikidata" v="Q714823"/>
+  <tag k="operator" v="Tehran Urban and Suburban Railway Company"/>
+  <tag k="public_transport" v="station"/>
+  <tag k="railway" v="station"/>
+  <tag k="station" v="subway"/>
+  <tag k="subway" v="yes"/>
+  <tag k="wikidata" v="Q7500107"/>
+  <tag k="wikipedia" v="fa:ایستگاه متروی میدان شهدا"/>
+ </node>
+ <node id="13227857771" visible="true" version="1" changeset="173185907" timestamp="2025-10-12T15:04:39Z" user="Nastaran_Sabouri" uid="10924444" lat="35.6902934" lon="51.4470541">
+  <tag k="name" v="غربی"/>
+  <tag k="name:en" v="west"/>
+  <tag k="railway" v="subway_entrance"/>
+ </node>
+ <relation id="7685437" visible="true" version="5" changeset="173185907" timestamp="2025-10-12T15:04:39Z" user="Nastaran_Sabouri" uid="10924444">
+  <member type="node" ref="6390530109" role=""/>
+  <member type="node" ref="660627594" role="stop"/>
+  <member type="node" ref="13227857771" role=""/>
+  <member type="node" ref="4499905470" role=""/>
+  <tag k="description" v="Line 6 station"/>
+  <tag k="name" v="ایستگاه مترو میدان شهدا"/>
+  <tag k="name:en" v="Meydan-e Shohada metro station"/>
+  <tag k="public_transport" v="stop_area"/>
+  <tag k="type" v="public_transport"/>
+ </relation>
+</osm>

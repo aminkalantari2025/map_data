@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (1988366 spike-07.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="6818484835" visible="true" version="11" changeset="176746589" timestamp="2026-01-02T14:38:57Z" user="Claudius Henrichs" uid="18069" lat="35.7021584" lon="51.4458690">
+  <tag k="name" v="ورودی ایستگاه مترو امام حسین"/>
+  <tag k="name:ar" v="الإمام الحسين"/>
+  <tag k="name:en" v="Emam Hossein Metro Station Entrance"/>
+  <tag k="name:hi" v="इमाम हुसैन"/>
+  <tag k="name:ml" v="ഇമാം ഹൊസെയ്ൻ"/>
+  <tag k="railway" v="subway_entrance"/>
+ </node>
+ <node id="13426456063" visible="true" version="2" changeset="176740027" timestamp="2026-01-02T12:06:59Z" user="Helia Taromi" uid="15116524" lat="35.7024541" lon="51.4454905">
+  <tag k="name" v="ورودی ایستگاه متروی امام حسین"/>
+  <tag k="name:ar" v="الإمام الحسين"/>
+  <tag k="name:en" v="Emam Hossein Metro Station Entrance"/>
+  <tag k="name:hi" v="इमाम हुसैन"/>
+  <tag k="name:ml" v="ഇമാം ഹൊസെയ്ൻ"/>
+  <tag k="railway" v="subway_entrance"/>
+  <tag k="wikidata" v="Q6003067"/>
+ </node>
+ <node id="13426501908" visible="true" version="1" changeset="176740121" timestamp="2026-01-02T12:09:36Z" user="Helia Taromi" uid="15116524" lat="35.7025305" lon="51.4453338">
+  <tag k="name" v="ورودی ایستگاه متروی امام حسین"/>
+  <tag k="name:ar" v="الإمام الحسين"/>
+  <tag k="name:en" v="Emam Hossein Metro Station Entrance"/>
+  <tag k="name:hi" v="इमाम हुसैन"/>
+  <tag k="name:ml" v="ഇമാം ഹൊസെയ്ൻ"/>
+  <tag k="railway" v="subway_entrance"/>
+  <tag k="wikidata" v="Q6003067"/>
+ </node>
+ <node id="13426743990" visible="true" version="4" changeset="186640009" timestamp="2026-07-30T11:56:10Z" user="Gitasaleh Virast" uid="22419583" lat="35.7024033" lon="51.4457999">
+  <tag k="addr:city" v="شهر تهران"/>
+  <tag k="addr:street" v="انقلاب اسلامی"/>
+  <tag k="internet_access" v="no"/>
+  <tag k="name" v="امام حسین(ع)"/>
+  <tag k="name:en" v="Emam Hossein"/>
+  <tag k="name:fa" v="امام حسین(ع)"/>
+  <tag k="name:hi" v="इमाम हुसैन"/>
+  <tag k="network" v="متروی تهران"/>
+  <tag k="network:wikidata" v="Q714823"/>
+  <tag k="operator" v="Tehran Urban and Suburban Railway Company"/>
+  <tag k="public_transport" v="station"/>
+  <tag k="railway" v="station"/>
+  <tag k="station" v="subway"/>
+  <tag k="subway" v="yes"/>
+  <tag k="wikidata" v="Q6003067"/>
+  <tag k="wikipedia" v="fa:ایستگاه متروی امام حسین (تهران)"/>
+ </node>
+ <node id="13426743991" visible="true" version="3" changeset="186575559" timestamp="2026-07-29T10:26:56Z" user="Gitasaleh Virast" uid="22419583" lat="35.7023874" lon="51.4458420">
+  <tag k="name" v="امام حسین(ع)"/>
+  <tag k="name:en" v="Emam Hossein"/>
+  <tag k="name:fa" v="امام حسین(ع)"/>
+  <tag k="name:hi" v="इमाम हुसैन"/>
+  <tag k="operator" v="Tehran Urban &amp; Suburban Railway Operation Co."/>
+  <tag k="public_transport" v="stop_position"/>
+  <tag k="railway" v="stop"/>
+  <tag k="subway" v="yes"/>
+ </node>
+ <relation id="7685436" visible="true" version="8" changeset="186805481" timestamp="2026-08-02T11:41:08Z" user="Gitasaleh Virast" uid="22419583">
+  <member type="node" ref="13426743990" role=""/>
+  <member type="node" ref="13426743991" role="stop"/>
+  <member type="node" ref="13426456063" role="entrance"/>
+  <member type="node" ref="13426501908" role="entrance"/>
+  <member type="node" ref="6818484835" role="entrance"/>
+  <tag k="description" v="Line 6 station"/>
+  <tag k="name" v="ایستگاه متروی امام حسین"/>
+  <tag k="name:en" v="Emam Hossein Metro Station"/>
+  <tag k="public_transport" v="stop_area"/>
+  <tag k="type" v="public_transport"/>
+ </relation>
+</osm>

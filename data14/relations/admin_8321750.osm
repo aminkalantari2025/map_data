@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2030267 spike-07.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="5637866611" visible="true" version="5" changeset="65890542" timestamp="2018-12-30T15:54:23Z" user="Navid Hosseinzadeh" uid="3479687" lat="35.6723157" lon="51.4827902">
+  <tag k="name" v="تاکسیرانی"/>
+  <tag k="name:en" v="Taxirani"/>
+  <tag k="place" v="neighbourhood"/>
+ </node>
+ <node id="6172363760" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:42Z" user="Amin Saleh" uid="6270762" lat="35.6739077" lon="51.4924130"/>
+ <node id="6172363761" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:42Z" user="Amin Saleh" uid="6270762" lat="35.6677978" lon="51.4922520"/>
+ <node id="6172363762" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:42Z" user="Amin Saleh" uid="6270762" lat="35.6664490" lon="51.4919060"/>
+ <node id="6172363763" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:42Z" user="Amin Saleh" uid="6270762" lat="35.6668761" lon="51.4894411"/>
+ <node id="6172363764" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:42Z" user="Amin Saleh" uid="6270762" lat="35.6678893" lon="51.4815259"/>
+ <node id="6172363773" visible="true" version="2" changeset="188114767" timestamp="2026-08-27T19:26:18Z" user="Gitasaleh Virast" uid="22419583" lat="35.6748642" lon="51.4807534"/>
+ <node id="6172363774" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:42Z" user="Amin Saleh" uid="6270762" lat="35.6748642" lon="51.4812228"/>
+ <node id="6172363775" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:42Z" user="Amin Saleh" uid="6270762" lat="35.6749688" lon="51.4825156"/>
+ <node id="6172363776" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:42Z" user="Amin Saleh" uid="6270762" lat="35.6750516" lon="51.4840364"/>
+ <node id="6172363777" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:42Z" user="Amin Saleh" uid="6270762" lat="35.6752063" lon="51.4858577"/>
+ <node id="6172363778" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:42Z" user="Amin Saleh" uid="6270762" lat="35.6768121" lon="51.4856672"/>
+ <node id="6172363779" visible="true" version="1" changeset="65880552" timestamp="2018-12-30T05:51:42Z" user="Amin Saleh" uid="6270762" lat="35.6766160" lon="51.4925176"/>
+ <node id="7722151951" visible="true" version="1" changeset="88105473" timestamp="2020-07-16T20:36:15Z" user="iran map 28" uid="6081216" lat="35.6761616" lon="51.4925000"/>
+ <way id="659256972" visible="true" version="3" changeset="80341653" timestamp="2020-01-31T00:51:00Z" user="OSMIran" uid="10314471">
+  <nd ref="6172363779"/>
+  <nd ref="6172363778"/>
+  <nd ref="6172363777"/>
+  <nd ref="6172363776"/>
+  <nd ref="6172363775"/>
+  <nd ref="6172363774"/>
+  <nd ref="6172363773"/>
+  <tag k="admin_level" v="11"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="name" v="مرز محله"/>
+ </way>
+ <way id="659256973" visible="true" version="4" changeset="88105473" timestamp="2020-07-16T20:36:15Z" user="iran map 28" uid="6081216">
+  <nd ref="6172363762"/>
+  <nd ref="6172363761"/>
+  <nd ref="6172363760"/>
+  <nd ref="7722151951"/>
+  <nd ref="6172363779"/>
+  <tag k="admin_level" v="11"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="name" v="مرز محله"/>
+ </way>
+ <way id="1553015664" visible="true" version="1" changeset="188114767" timestamp="2026-08-27T19:26:18Z" user="Gitasaleh Virast" uid="22419583">
+  <nd ref="6172363764"/>
+  <nd ref="6172363763"/>
+  <nd ref="6172363762"/>
+  <tag k="admin_level" v="11"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="construction" v="yes"/>
+  <tag k="name" v="مرز محله"/>
+ </way>
+ <way id="1553015665" visible="true" version="1" changeset="188114767" timestamp="2026-08-27T19:26:18Z" user="Gitasaleh Virast" uid="22419583">
+  <nd ref="6172363773"/>
+  <nd ref="6172363764"/>
+  <tag k="admin_level" v="11"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="name" v="مرز محله"/>
+ </way>
+ <relation id="8321750" visible="true" version="8" changeset="188114767" timestamp="2026-08-27T19:26:18Z" user="Gitasaleh Virast" uid="22419583">
+  <member type="node" ref="5637866611" role="admin_centre"/>
+  <member type="way" ref="659256972" role="outer"/>
+  <member type="way" ref="1553015664" role="outer"/>
+  <member type="way" ref="659256973" role="outer"/>
+  <member type="way" ref="1553015665" role="outer"/>
+  <tag k="admin_level" v="11"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="is_in:city" v="تهران"/>
+  <tag k="name" v="تاکسیرانی"/>
+  <tag k="name:en" v="Taxirani"/>
+  <tag k="place" v="neighbourhood"/>
+  <tag k="type" v="boundary"/>
+ </relation>
+</osm>

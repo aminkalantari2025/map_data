@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2030408 spike-07.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <relation id="7680016" visible="true" version="5" changeset="186805481" timestamp="2026-08-02T11:41:08Z" user="Gitasaleh Virast" uid="22419583">
+  <member type="node" ref="5188341403" role="station"/>
+  <member type="node" ref="660627035" role="stop"/>
+  <member type="node" ref="4174127589" role=""/>
+  <member type="node" ref="5508708607" role=""/>
+  <member type="node" ref="13197843326" role=""/>
+  <member type="node" ref="14068031439" role="stop"/>
+  <tag k="name" v="ایستگاه مترو دروازه شمیران"/>
+  <tag k="name:en" v="Darvazeh Shemiran merto station"/>
+  <tag k="public_transport" v="stop_area"/>
+  <tag k="type" v="public_transport"/>
+ </relation>
+ <relation id="7680017" visible="true" version="5" changeset="186575559" timestamp="2026-07-29T10:26:56Z" user="Gitasaleh Virast" uid="22419583">
+  <member type="node" ref="5188341403" role="station"/>
+  <member type="node" ref="5188341404" role="stop"/>
+  <member type="node" ref="13197843326" role=""/>
+  <member type="node" ref="4174127589" role=""/>
+  <member type="node" ref="5508708607" role=""/>
+  <tag k="name" v="ایستگاه مترو دروازه شمیران"/>
+  <tag k="name:en" v="Darvazeh Shemiran metro station"/>
+  <tag k="public_transport" v="stop_area"/>
+  <tag k="type" v="public_transport"/>
+ </relation>
+ <relation id="7680018" visible="true" version="1" changeset="53232349" timestamp="2017-10-25T10:47:03Z" user="Claudius Henrichs" uid="18069">
+  <member type="relation" ref="7680016" role=""/>
+  <member type="relation" ref="7680017" role=""/>
+  <tag k="name" v="دروازه شمیران"/>
+  <tag k="name:en" v="Darvazeh Shemiran"/>
+  <tag k="public_transport" v="stop_area_group"/>
+  <tag k="type" v="public_transport"/>
+ </relation>
+</osm>
