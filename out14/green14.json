@@ -2,6 +2,7 @@
  "official_mahalle": 21,
  "population": 489101,
  "green_polygons": 343,
+ "green_park_points": 1,
  "green_km2": 1.684,
  "green_share_pct": 7.7,
  "green_m2_per_person": 3.4,
@@ -40,7 +41,8 @@
    "green_share_pct": 8.4,
    "green_m2_per_person": 54.4,
    "people_within_300m_pct": 82,
-   "meets_standard": "بله"
+   "meets_standard": "بله",
+   "vegetation_share_pct": 14.8
   },
   {
    "mahalle": "حسین آباد دولاب",
@@ -50,7 +52,8 @@
    "green_share_pct": 14.9,
    "green_m2_per_person": 10.4,
    "people_within_300m_pct": 100,
-   "meets_standard": "بله"
+   "meets_standard": "بله",
+   "vegetation_share_pct": 20.8
   },
   {
    "mahalle": "تاکسیرانی",
@@ -60,7 +63,8 @@
    "green_share_pct": 16.2,
    "green_m2_per_person": 7.9,
    "people_within_300m_pct": 100,
-   "meets_standard": "خیر"
+   "meets_standard": "خیر",
+   "vegetation_share_pct": 12.3
   },
   {
    "mahalle": "شاهد",
@@ -70,7 +74,8 @@
    "green_share_pct": 14.0,
    "green_m2_per_person": 6.0,
    "people_within_300m_pct": 100,
-   "meets_standard": "خیر"
+   "meets_standard": "خیر",
+   "vegetation_share_pct": 11.0
   },
   {
    "mahalle": "شهدای گمنام",
@@ -80,7 +85,8 @@
    "green_share_pct": 14.1,
    "green_m2_per_person": 5.6,
    "people_within_300m_pct": 100,
-   "meets_standard": "خیر"
+   "meets_standard": "خیر",
+   "vegetation_share_pct": 8.3
   }
  ],
  "worst": [
@@ -92,7 +98,8 @@
    "green_share_pct": 0.6,
    "green_m2_per_person": 0.2,
    "people_within_300m_pct": 33,
-   "meets_standard": "خیر"
+   "meets_standard": "خیر",
+   "vegetation_share_pct": 1.0
   },
   {
    "mahalle": "عارف",
@@ -102,7 +109,8 @@
    "green_share_pct": 0.5,
    "green_m2_per_person": 0.2,
    "people_within_300m_pct": 64,
-   "meets_standard": "خیر"
+   "meets_standard": "خیر",
+   "vegetation_share_pct": 0.4
   },
   {
    "mahalle": "جوادیه",
@@ -112,7 +120,8 @@
    "green_share_pct": 0.3,
    "green_m2_per_person": 0.1,
    "people_within_300m_pct": 95,
-   "meets_standard": "خیر"
+   "meets_standard": "خیر",
+   "vegetation_share_pct": 0.0
   },
   {
    "mahalle": "دلگشا",
@@ -121,8 +130,9 @@
    "green_km2": 0.002,
    "green_share_pct": 0.4,
    "green_m2_per_person": 0.1,
-   "people_within_300m_pct": 95,
-   "meets_standard": "خیر"
+   "people_within_300m_pct": 99,
+   "meets_standard": "خیر",
+   "vegetation_share_pct": 0.0
   },
   {
    "mahalle": "نبی اکرم",
@@ -132,7 +142,21 @@
    "green_share_pct": 0.1,
    "green_m2_per_person": 0.0,
    "people_within_300m_pct": 66,
-   "meets_standard": "خیر"
+   "meets_standard": "خیر",
+   "vegetation_share_pct": 0.0
   }
- ]
+ ],
+ "satellite_check": {
+  "available": true,
+  "green_km2": 2.192,
+  "green_share_pct": 9.1,
+  "m2_per_person": 4.5,
+  "classes": {
+   "10 tree cover": 5.9,
+   "20 shrubland": 0.7,
+   "30 grassland": 2.5,
+   "50 built-up": 86.8
+  }
+ },
+ "satellite_note": "تصویر ماهواره‌ای همه پوشش گیاهی را می‌شمارد (درخت خیابان و باغ خصوصی هم)، پس کران بالا است."
 }

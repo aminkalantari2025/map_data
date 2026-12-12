@@ -276,6 +276,7 @@ sheet(wb, "خوشه تجاری", ["cell", "shops", "mahalle", "top_categories", 
 sheet(wb, "تراکم و کاربری", ["mahalle", "area_km2", "population", "buildings",
                             "buildings_per_km2", "footprint_km2", "footprint_pct",
                             "far_low", "far_est", "levels_known_pct", "floor_per_person_m2",
+                            "floor_per_person_m2_low",
                             "residential_km2", "commercial_km2", "industrial_km2",
                             "green_km2", "military_km2"], density_rows)
 sheet(wb, "گلوگاه پیاده", ["mahalle", "population", "segments", "segments_per_km2",
@@ -285,7 +286,8 @@ sheet(wb, "قطعات پیاده", ["street", "highway", "length_m", "betweennes
                           "bottleneck", "lat", "lon"], walk_edges)
 sheet(wb, "فضای سبز", ["mahalle", "area_km2", "population", "green_km2",
                         "green_share_pct", "green_m2_per_person",
-                        "people_within_300m_pct", "meets_standard"], green_rows)
+                        "people_within_300m_pct", "meets_standard",
+                        "vegetation_share_pct"], green_rows)
 sheet(wb, "خیابان‌ها", SCOLS, streets)
 sheet(wb, "معابر کامل", RCOLS, roads)
 sheet(wb, "ساختمان‌ها", BCOLS, buildings)
@@ -350,7 +352,9 @@ body{margin:0;font-family:Tahoma,sans-serif;background:#f5f6f8}
 <script>
 var DATA=__DATA__, COL=__COL__, BD=__BD__, MAH=__MAH__, ROUTES=__ROUTES__, STOPS=__STOPS__, RC=__RC__;
 var map=L.map('map').setView(__CENTER__,14);
-var base=L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'&copy; OpenStreetMap'}).addTo(map);
+var ESRI='https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}';
+var ESRI_ATTR='Tiles &copy; Esri &mdash; Source: Esri, Maxar, Earthstar Geographics';
+var base=L.tileLayer(ESRI,{maxZoom:19,attribution:ESRI_ATTR}).addTo(map);
 var bd=L.geoJSON(BD,{style:{color:'#c0392b',weight:3,fill:false,dashArray:'6 4'}}).addTo(map);
 map.fitBounds(bd.getBounds());
 var cluster=L.markerClusterGroup({chunkedLoading:true,maxClusterRadius:48});
@@ -479,8 +483,9 @@ hot_rows = "".join(f"<tr><td>{html.escape(r['mahalle'])}</td><td>{r['shops']}</t
                    f"<td>{r['lat']}, {r['lon']}</td></tr>" for r in hotspots[:10])
 dens_html = "".join(f"<tr><td>{html.escape(r['mahalle'])}</td><td>{r['buildings']}</td>"
                     f"<td>{r['buildings_per_km2']}</td><td>{r['footprint_pct']}</td>"
-                    f"<td>{r['far_est']}</td><td>{r['levels_known_pct']}٪</td>"
-                    f"<td>{r['floor_per_person_m2']}</td>"
+                    f"<td>{r['far_low']} – {r['far_est']}</td>"
+                    f"<td>{r['levels_known_pct']}٪</td>"
+                    f"<td>{r['floor_per_person_m2_low']} – {r['floor_per_person_m2']}</td>"
                     f"<td>{r['residential_km2']}</td></tr>" for r in density_rows)
 walk_html = "".join(f"<tr><td>{html.escape(r['mahalle'])}</td><td>{r['segments']}</td>"
                     f"<td>{r['bottleneck_segments']}</td><td>{r['bottleneck_per_km2']}</td>"
@@ -491,6 +496,7 @@ wstreet_html = "".join(f"<tr><td>{i}</td><td>{html.escape(t['street'])}</td>"
                        for i, t in enumerate(walk14.get("top_bottleneck_streets", []), 1))
 green_html = "".join(f"<tr><td>{html.escape(r['mahalle'])}</td><td>{r['green_km2']}</td>"
                      f"<td>{r['green_share_pct']}</td><td>{r['green_m2_per_person']}</td>"
+                     f"<td>{r['vegetation_share_pct']}٪</td>"
                      f"<td>{r['people_within_300m_pct']}٪</td>"
                      f"<td>{r['meets_standard']}</td></tr>" for r in green_rows)
 dist_rows = "".join(f"<tr><td>{v['label']}</td><td>{v['total']:,}</td>"
@@ -627,10 +633,13 @@ OpenStreetMap دانلود شد (۶۰٫۵ هزار نقطه، ۱۳٫۲ هزار 
 {corr14.get('hotspot_min_shops', 6)} مغازه):</p>
 <table><tr><th>محله</th><th>مغازه</th><th>انواع اصلی</th><th>مختصات</th></tr>{hot_rows}</table>
 <h2>۱۶. تراکم ساختمان و کاربری زمین</h2>
-<p>OSM برای ۲۱ محله رسمی {dens14['buildings']} ساختمان ثبت کرده: {dens14['footprint_km2']} کیلومترمربع بنا،
-یعنی {dens14['footprint_pct']}٪ مساحت. سطح زیربنا {dens14['floor_km2_est']} کیلومترمربع و
-ضریب سطح اشغال (FAR) {dens14['far_est']} است. طبقه فقط برای {dens14['levels_known_pct']}٪ ساختمان‌ها
-ثبت شده؛ برای بقیه ۲ طبقه فرض شد. چون پوشش ساختمان کم است، این عدد کران پایین است، نه ظرفیت واقعی.</p>
+<p>لایه ساختمان کامل شد: OSM به‌همراه Microsoft GlobalMLBuildingFootprints.
+حاصل {dens14['buildings']} ساختمان برای ۲۱ محله رسمی است: {dens14['footprint_km2']} کیلومترمربع بنا،
+یعنی {dens14['footprint_pct']}٪ مساحت منطقه. سطح زیربنا بین {dens14['far_range'][0]} و
+{dens14['far_est']} ضریب سطح اشغال (FAR) است، چون طبقه فقط برای {dens14['levels_known_pct']}٪ بناها
+ثبت شده. کران پایین ۲ طبقه و کران بالا {dens14['assumed_levels_for_missing']} طبقه (میانه بناهای تگ‌دار) فرض می‌کند.
+زیربنای هر نفر هم بازه {dens14['floor_per_person_m2_range'][0]} تا
+{dens14['floor_per_person_m2_range'][1]} مترمربع است.</p>
 <table><tr><th>محله</th><th>ساختمان</th><th>در هر km²</th><th>پوشش بنا (٪)</th>
 <th>FAR</th><th>طبقه ثبت‌شده</th><th>زیربنا به ازای نفر (m²)</th><th>مسکونی (km²)</th></tr>{dens_html}</table>
 <h2>۱۷. شبکه پیاده و گلوگاه‌ها</h2>
@@ -644,9 +653,15 @@ OpenStreetMap دانلود شد (۶۰٫۵ هزار نقطه، ۱۳٫۲ هزار 
 <p>مساحت فضای سبز {green14['green_km2']} کیلومترمربع است، {green14['green_share_pct']}٪ منطقه.
 سرانه {green14['green_m2_per_person']} مترمربع برای هر نفر است. استاندارد رایج ۸ تا ۱۲ مترمربع است.
 {len(green14['mahalle_below_standard'])} محله زیر ۸ مترمربع هستند.
-{green14['people_within_300m_pct']}٪ جمعیت تا ۳۰۰ متری (۵ دقیقه پیاده) یک فضای سبز زندگی می‌کند.</p>
+{green14['people_within_300m_pct']}٪ جمعیت تا ۳۰۰ متری (۵ دقیقه پیاده) یک فضای سبز زندگی می‌کند.
+{green14.get('green_park_points', 0)} پارک فقط به‌صورت نقطه در OSM ثبت شده؛ نقطه‌ها در سنجش فاصله حساب شدند
+ولی مساحت ندارند. تصویر ماهواره‌ای ESA WorldCover 2021 می‌گوید
+{green14.get('satellite_check', {}).get('green_km2', '')} کیلومترمربع از منطقه پوشش گیاهی دارد
+({green14.get('satellite_check', {}).get('green_share_pct', '')}٪). این عدد درخت خیابان و باغ خصوصی را هم می‌شمارد،
+پس کران بالاست. عدد OSM {green14['green_share_pct']}٪ است، یعنی چندضلعی‌های پارک بخش بزرگ پوشش گیاهی را می‌پوشانند
+و شکاف اصلی «فضای سبز عمومی» نیست، کمبود سرانه است.</p>
 <table><tr><th>محله</th><th>سبز (km²)</th><th>سهم (٪)</th><th>m² برای هر نفر</th>
-<th>جمعیت تا ۳۰۰ متر</th><th>استاندارد ۸</th></tr>{green_html}</table>
+<th>پوشش گیاهی ماهواره (٪)</th><th>جمعیت تا ۳۰۰ متر</th><th>استاندارد ۸</th></tr>{green_html}</table>
 <h2>۱۹. محدودیت‌ها</h2>
 <div class="note">
 <p><b>این داده از گوگل مپ نیست.</b> استخراج انبوه از Google Maps با شرایط استفاده گوگل مغایر است.

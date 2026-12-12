@@ -1,0 +1,69 @@
+{
+ "district_km2": 24.2,
+ "osm_buildings": 1536,
+ "osm_footprint_km2": 1.092,
+ "osm_footprint_pct": 4.5,
+ "microsoft_buildings_added": 16618,
+ "merged_buildings": 18154,
+ "merged_footprint_km2": 6.638,
+ "merged_footprint_pct": 27.4,
+ "gain_factor_footprint": 6.1,
+ "levels_known_pct": 1.9,
+ "median_levels_osm": 5.0,
+ "buildings_per_km2": 750,
+ "population_weight_comparison": {
+  "max_percent_difference_vs_area": 73,
+  "mahalle_over_3000_people_difference": 0,
+  "examples": [
+   {
+    "mahalle": "نبی اکرم",
+    "area_weight": 874,
+    "floor_weight": 1512,
+    "difference_pct": 73
+   },
+   {
+    "mahalle": "جوادیه",
+    "area_weight": 565,
+    "floor_weight": 949,
+    "difference_pct": 68
+   },
+   {
+    "mahalle": "قصرفیروزه",
+    "area_weight": 3795,
+    "floor_weight": 1572,
+    "difference_pct": 59
+   },
+   {
+    "mahalle": "صددستگاه",
+    "area_weight": 749,
+    "floor_weight": 1185,
+    "difference_pct": 58
+   },
+   {
+    "mahalle": "ابوذر",
+    "area_weight": 1757,
+    "floor_weight": 2759,
+    "difference_pct": 57
+   },
+   {
+    "mahalle": "شکوفه",
+    "area_weight": 633,
+    "floor_weight": 988,
+    "difference_pct": 56
+   },
+   {
+    "mahalle": "پرستار",
+    "area_weight": 2232,
+    "floor_weight": 3465,
+    "difference_pct": 55
+   },
+   {
+    "mahalle": "دلگشا",
+    "area_weight": 466,
+    "floor_weight": 724,
+    "difference_pct": 55
+   }
+  ]
+ },
+ "source": "Microsoft GlobalMLBuildingFootprints 2026-02-03 + OpenStreetMap"
+}

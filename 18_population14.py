@@ -6,8 +6,9 @@ mahalle, near 1395, joined to the municipality mahalle polygons (codes
 
 The official layer has 21 mahalles and 489,101 people. Our OSM layer has 25
 polygons. Three weights are computed and compared: area, building footprint
-and building floor area. Area is used for the published estimate because OSM
-buildings cover only 4.5% of the district, so building weights are biased.
+and building floor area. The building layer is the merged one from
+23_buildings14.py (27% of the district). Area is still used for the published
+estimate: the floor weight moves some small mahalles by up to 73%.
 OSM polygons with less than 20% official coverage get no population: the
 official table does not cover that land (for example the Qasr Firuzeh 2 area).
 
@@ -49,12 +50,23 @@ for f in json.load(open(os.path.join(OUT, "region14_mahalleh.geojson")))["featur
                     "area_km2": p["area_km2"]})
 
 buildings = []
-for r in csv.DictReader(open(os.path.join(OUT, "region14_buildings_all.csv"),
-                             encoding="utf-8-sig")):
+_known = []
+_rows = list(csv.DictReader(open(os.path.join(OUT, "region14_buildings_merged.csv"),
+                                 encoding="utf-8-sig")))
+for r in _rows:
     try:
-        levels = float(r["levels"]) if r["levels"] else 1.0
+        levels = float(r["levels"]) if r["levels"] else None
     except ValueError:
-        levels = 1.0
+        levels = None
+    if levels:
+        _known.append(levels)
+_known.sort()
+DEFAULT_LEVELS = _known[len(_known) // 2] if _known else 2.0
+for r in _rows:
+    try:
+        levels = float(r["levels"]) if r["levels"] else DEFAULT_LEVELS
+    except ValueError:
+        levels = DEFAULT_LEVELS
     buildings.append({"pt": Point(float(r["lon"]), float(r["lat"])),
                       "area": float(r["area_m2"] or 0), "levels": max(levels, 1.0)})
 
@@ -189,7 +201,10 @@ report = {
         "examples": [{"mahalle": d[0], "area": d[1], "footprint": d[2], "floor": d[3]}
                      for d in diffs[:8]],
     },
-    "chosen_method": "مساحت؛ چون ساختمان‌های OSM فقط ۴٫۵٪ منطقه را پوشش می‌دهند.",
+    "chosen_method": (f"مساحت؛ وزن زیربنا با آن حداکثر {diffs[0][4] if diffs else 0}٪ "
+                      "اختلاف دارد، پس هر دو روش یک عدد می‌دهند."),
+    "building_layer": "Microsoft GlobalMLBuildingFootprints + OpenStreetMap (۲۷٫۴٪ مساحت منطقه)",
+    "assumed_levels": DEFAULT_LEVELS,
     "note_merged_unit": "آهنگ در OSM دو محله رسمی (شهدای گمنام و حسین‌آباد دولاب) را یکجا دارد؛ جمع آن درست است.",
 }
 json.dump(report, open(os.path.join(OUT, "population14.json"), "w"),

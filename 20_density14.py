@@ -3,9 +3,11 @@
 For each of the 21 official mahalles it reports building count, footprint,
 floor area, floor area ratio (FAR), land-use mix and floor area per person.
 
-Caveat: OSM maps only 4.5% of the district's building footprint, so FAR is a
-lower bound. Levels are tagged for 22% of buildings; for the rest FAR uses an
-assumption of 2 floors, shown in the `far_low` column without that assumption.
+Uses the merged building layer from 23_buildings14.py: OSM footprints plus
+Microsoft satellite footprints, so 27% of the district is covered instead of
+4.5%. Levels are tagged on 2% of the merged buildings, so FAR is given as a
+range: `far_low` assumes 2 floors for untagged buildings, `far_est` uses the
+median tagged level (5 floors).
 
 Output:
   out14/region14_density.csv   one row per official mahalle
@@ -24,7 +26,7 @@ D14 = os.path.join(BASE, "data14")
 OUT = os.path.join(BASE, "out14")
 M_LAT = 111320.0
 M_LON = 111320.0 * math.cos(math.radians(35.665))
-ASSUMED_LEVELS = 2.0
+LOW_LEVELS = 2.0
 
 bd = shape(json.load(open(os.path.join(D14, "boundary_14.geojson")))["geometry"])
 off = []
@@ -35,8 +37,11 @@ for f in json.load(open(os.path.join(D14, "official_mahalle14.geojson")))["featu
         off.append({"name": p["name"], "population": p["population"] or 0,
                     "geom": g, "area_km2": g.area * M_LAT * M_LON / 1e6})
 
-buildings = list(csv.DictReader(open(os.path.join(OUT, "region14_buildings_all.csv"),
+buildings = list(csv.DictReader(open(os.path.join(OUT, "region14_buildings_merged.csv"),
                                     encoding="utf-8-sig")))
+_known = sorted(float(b["levels"]) for b in buildings
+                if b["levels"] and float(b["levels"]) >= 1)
+ASSUMED_LEVELS = _known[len(_known) // 2] if _known else 2.0
 landuse = list(csv.DictReader(open(os.path.join(OUT, "region14_landuse.csv"),
                                    encoding="utf-8-sig")))
 
@@ -58,7 +63,7 @@ for o in off:
     g = o["geom"]
     bb = [b for b in buildings if g.contains(Point(float(b["lon"]), float(b["lat"])))]
     foot = sum(float(b["area_m2"] or 0) for b in bb) / 1e6
-    floor_known = 0.0
+    floor_low = 0.0
     floor_est = 0.0
     known = 0
     for b in bb:
@@ -67,8 +72,8 @@ for o in off:
             lv = float(b["levels"])
         except (TypeError, ValueError):
             lv = None
+        floor_low += a * (lv if lv and lv >= 1 else LOW_LEVELS) / 1e6
         if lv and lv >= 1:
-            floor_known += a * lv / 1e6
             floor_est += a * lv / 1e6
             known += 1
         else:
@@ -89,12 +94,13 @@ for o in off:
         "buildings_per_km2": round(len(bb) / o["area_km2"]),
         "footprint_km2": round(foot, 3),
         "footprint_pct": round(foot / o["area_km2"] * 100, 1),
-        "floor_km2_low": round(floor_known, 3),
+        "floor_km2_low": round(floor_low, 3),
         "floor_km2_est": round(floor_est, 3),
-        "far_low": round(floor_known / o["area_km2"], 2),
+        "far_low": round(floor_low / o["area_km2"], 2),
         "far_est": round(floor_est / o["area_km2"], 2),
         "levels_known_pct": round(known / len(bb) * 100) if bb else 0,
         "floor_per_person_m2": round(floor_est * 1e6 / pop) if pop else "",
+        "floor_per_person_m2_low": round(floor_low * 1e6 / pop) if pop else "",
         "residential_km2": round(group_area["residential"], 3),
         "commercial_km2": round(group_area["commercial"], 3),
         "industrial_km2": round(group_area["industrial"], 3),
@@ -121,11 +127,17 @@ summary = {
     "floor_km2_est": round(tot_floor, 2),
     "far_est": round(tot_floor / tot_area, 2),
     "assumed_levels_for_missing": ASSUMED_LEVELS,
+    "low_levels_for_range": LOW_LEVELS,
+    "building_source": "Microsoft GlobalMLBuildingFootprints + OpenStreetMap",
+    "far_range": [round(sum(r["floor_km2_low"] for r in rows) / tot_area, 2),
+                  round(tot_floor / tot_area, 2)],
     "levels_known_pct": round(sum(r["levels_known_pct"] * r["buildings"] for r in rows)
                               / max(1, sum(r["buildings"] for r in rows))),
     "floor_per_person_m2_avg": round(tot_floor * 1e6 / 489101),
+    "floor_per_person_m2_range": [round(sum(r["floor_km2_low"] for r in rows) * 1e6 / 489101),
+                                  round(tot_floor * 1e6 / 489101)],
     "densest": rows[:5],
-    "caveat": "OSM ساختمان‌ها کامل نیست؛ FAR کران پایین است.",
+    "caveat": "طبقه فقط برای بخش کمی از بناها ثبت شده؛ FAR یک بازه است، نه عدد قطعی.",
 }
 json.dump(summary, open(os.path.join(OUT, "density14.json"), "w"),
           ensure_ascii=False, indent=1)
