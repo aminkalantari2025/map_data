@@ -1,0 +1,73 @@
+{
+ "source": "داده‌نمای شهرداری تهران، data.tehran.ir",
+ "year": "نزدیک ۱۳۹۵",
+ "official_mahalle": 21,
+ "osm_mahalle": 25,
+ "population_total": 489101,
+ "population_table_total": 489101,
+ "census_1395": 515795,
+ "census_ratio_pct": 94.8,
+ "official_area_km2": 21.96,
+ "osm_area_km2": 24.2,
+ "min_official_coverage_pct": 20,
+ "uncovered_osm_mahalle": [
+  "قصر فیروزه ۲"
+ ],
+ "area_fallback_official_mahalle": {},
+ "weight_comparison": {
+  "max_percent_difference_area_vs_floor": 90,
+  "cells_over_3000_people_difference": 10,
+  "examples": [
+   {
+    "mahalle": "آهنگران",
+    "area": 14289,
+    "footprint": 3652,
+    "floor": 1469
+   },
+   {
+    "mahalle": "فرزانه",
+    "area": 8768,
+    "footprint": 3092,
+    "floor": 3092
+   },
+   {
+    "mahalle": "شکوفه",
+    "area": 13432,
+    "footprint": 5845,
+    "floor": 5845
+   },
+   {
+    "mahalle": "شاهین",
+    "area": 15337,
+    "footprint": 21138,
+    "floor": 21125
+   },
+   {
+    "mahalle": "چهارصد دستگاه",
+    "area": 11480,
+    "footprint": 15623,
+    "floor": 15623
+   },
+   {
+    "mahalle": "نبی اکرم",
+    "area": 18630,
+    "footprint": 24462,
+    "floor": 24462
+   },
+   {
+    "mahalle": "جابری",
+    "area": 11713,
+    "footprint": 14233,
+    "floor": 14233
+   },
+   {
+    "mahalle": "دژکام",
+    "area": 16376,
+    "footprint": 20029,
+    "floor": 20029
+   }
+  ]
+ },
+ "chosen_method": "مساحت؛ چون ساختمان‌های OSM فقط ۴٫۵٪ منطقه را پوشش می‌دهند.",
+ "note_merged_unit": "آهنگ در OSM دو محله رسمی (شهدای گمنام و حسین‌آباد دولاب) را یکجا دارد؛ جمع آن درست است."
+}

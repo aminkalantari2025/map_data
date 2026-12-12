@@ -1,0 +1,143 @@
+{
+ "commercial_places": 406,
+ "retail": 356,
+ "food": 50,
+ "main_road_km": 147.2,
+ "corridors": 13,
+ "corridor_shops": 338,
+ "corridor_share_pct": 83.3,
+ "hotspot_cells": 9,
+ "hotspot_min_shops": 6,
+ "top_corridors": [
+  {
+   "street": "پیروزی",
+   "length_km": 4.08,
+   "shops": 37,
+   "shops_per_km": 9.1,
+   "food": 0,
+   "road_class": "primary",
+   "mahalle": "صد دستگاه",
+   "top_categories": "آرایشگاه زنانه، پوشاک، فروشگاه بزرگ",
+   "share_pct": 10.9
+  },
+  {
+   "street": "بلوار ابوذر",
+   "length_km": 8.19,
+   "shops": 36,
+   "shops_per_km": 4.4,
+   "food": 0,
+   "road_class": "secondary",
+   "mahalle": "ابوذر",
+   "top_categories": "نانوایی، فست‌فود، موبایل",
+   "share_pct": 10.7
+  },
+  {
+   "street": "درودیان",
+   "length_km": 1.69,
+   "shops": 34,
+   "shops_per_km": 20.2,
+   "food": 0,
+   "road_class": "tertiary",
+   "mahalle": "نیکنام",
+   "top_categories": "تعمیرگاه خودرو، سوپرمارکت، مشروبات",
+   "share_pct": 10.1
+  },
+  {
+   "street": "نبرد",
+   "length_km": 1.94,
+   "shops": 25,
+   "shops_per_km": 12.9,
+   "food": 0,
+   "road_class": "secondary",
+   "mahalle": "صد دستگاه",
+   "top_categories": "ساختمان، نانوایی، لوازم برقی",
+   "share_pct": 7.4
+  },
+  {
+   "street": "تونل امیرکبیر",
+   "length_km": 1.76,
+   "shops": 20,
+   "shops_per_km": 11.4,
+   "food": 0,
+   "road_class": "primary",
+   "mahalle": "نیکنام",
+   "top_categories": "سوپرمارکت، مشروبات، میوه‌فروشی",
+   "share_pct": 5.9
+  },
+  {
+   "street": "کنار گذر پیروزی",
+   "length_km": 1.93,
+   "shops": 18,
+   "shops_per_km": 9.3,
+   "food": 0,
+   "road_class": "secondary",
+   "mahalle": "پرستار",
+   "top_categories": "آرایشگاه زنانه، عینک‌فروشی، پوشاک",
+   "share_pct": 5.3
+  },
+  {
+   "street": "پرستار",
+   "length_km": 2.64,
+   "shops": 16,
+   "shops_per_km": 6.1,
+   "food": 0,
+   "road_class": "tertiary",
+   "mahalle": "پرستار",
+   "top_categories": "نانوایی، بازی رایانه‌ای، قصابی",
+   "share_pct": 4.7
+  },
+  {
+   "street": "مهدی شاه آبادی",
+   "length_km": 1.79,
+   "shops": 15,
+   "shops_per_km": 8.4,
+   "food": 0,
+   "road_class": "secondary",
+   "mahalle": "شیوا",
+   "top_categories": "نانوایی، تعمیرگاه خودرو، سوپرمارکت",
+   "share_pct": 4.4
+  }
+ ],
+ "top_hotspots": [
+  {
+   "cell": "18612_15887",
+   "shops": 18,
+   "lat": 35.680008,
+   "lon": 51.449521,
+   "mahalle": "دژکام",
+   "top_categories": "سوپرمارکت، نانوایی، آرایشگاه"
+  },
+  {
+   "cell": "18613_15888",
+   "shops": 11,
+   "lat": 35.681842,
+   "lon": 51.452242,
+   "mahalle": "جابری",
+   "top_categories": "مشروبات، تعمیرگاه خودرو، gift"
+  },
+  {
+   "cell": "18623_15892",
+   "shops": 7,
+   "lat": 35.691143,
+   "lon": 51.479159,
+   "mahalle": "پرستار",
+   "top_categories": "فروشگاه بزرگ، party، قنادی"
+  },
+  {
+   "cell": "18624_15889",
+   "shops": 7,
+   "lat": 35.684233,
+   "lon": 51.483106,
+   "mahalle": "پرستار",
+   "top_categories": "اسباب‌بازی، غذای آماده، قصابی"
+  },
+  {
+   "cell": "18622_15892",
+   "shops": 6,
+   "lat": 35.691549,
+   "lon": 51.477658,
+   "mahalle": "صد دستگاه",
+   "top_categories": "chocolate، hearing_aids، سوپرمارکت"
+  }
+ ]
+}

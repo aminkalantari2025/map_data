@@ -52,6 +52,20 @@ access = rd_json("region14_access.json")
 excluded = rd("region14_places_excluded.csv")
 coverage_rows = rd("region14_coverage_mahalle.csv")
 access_rows = rd("region14_access.csv")
+population_rows = rd("region14_population.csv")
+population14 = rd_json("population14.json")
+official_pop = rd("region14_population_official.csv")
+official_access = rd("region14_access_official.csv")
+corridors = rd("region14_corridors.csv")
+hotspots = rd("region14_corridor_hotspots.csv")
+density_rows = rd("region14_density.csv")
+walk_mahalle = rd("region14_walk_mahalle.csv")
+walk_edges = rd("region14_walk_edges.csv")
+green_rows = rd("region14_green.csv")
+corr14 = rd_json("corridors14.json")
+dens14 = rd_json("density14.json")
+walk14 = rd_json("walk14.json")
+green14 = rd_json("green14.json")
 groups_d = dict(Counter(r["group"] for r in rows).most_common())
 cats_d = Counter((r["group"], r["category"]) for r in rows).most_common()
 mahalle_counts = clean.get("pois_per_mahalle") or deep["pois_per_mahalle"]
@@ -96,8 +110,11 @@ HDR = {
 for _k, _l in ACCESS_CLASSES:
     HDR[f"{_k}_count"] = f"تعداد {_l}"
     HDR[f"{_k}_per_km2"] = f"{_l} در کیلومترمربع"
+    HDR[f"{_k}_per_1000"] = f"{_l} در هر ۱٬۰۰۰ نفر"
     HDR[f"{_k}_nearest_m"] = f"فاصله تا نزدیک‌ترین {_l} (متر)"
     HDR[f"{_k}_share15"] = f"سهم منطقه ۱۵ دقیقه‌ای {_l} (٪)"
+HDR.update({"population": "جمعیت", "pop_density_km2": "تراکم جمعیت (نفر در کیلومترمربع)",
+            "official_sources": "محله رسمی و سهم مساحت", "census_1395": "سرشماری ۱۳۹۵"})
 
 COLS = ["name", "name_en", "category", "category_raw", "nahiye", "mahalle", "lat", "lon",
         "addr:street", "addr:housenumber", "phone", "mobile", "website", "email",
@@ -163,6 +180,8 @@ def kpi_sheet(wb):
         ("تعداد مکان پس از پاک‌سازی", len(rows)),
         ("رکورد ورودی خام", clean.get("input", deep["pois"])),
         ("رکورد حذف‌شده (غیرمکان یا تکراری)", clean.get("excluded", 0)),
+        ("جمعیت منطقه (برآورد شهرداری)", population14.get("population_total", 0)),
+        ("تعداد محله رسمی", population14.get("official_mahalle", 0)),
         ("مکان‌های دارای نام", sum(1 for r in rows if r["name"].strip())),
         ("مکان‌های دارای محله", sum(1 for r in rows if r.get("mahalle"))),
         ("تعداد محله", deep["mahalle"]),
@@ -241,9 +260,32 @@ sheet(wb, "مکان‌های حذف‌شده", ["name", "group", "category", "os
 sheet(wb, "پوشش ساختمان", ["mahalle", "area_km2", "buildings", "building_area_m2",
                             "footprint_pct", "buildings_per_km2", "addresses",
                             "residential_landuse_m2"], coverage_rows)
-sheet(wb, "دسترسی محله", ["mahalle", "nahiye", "area_km2", "pois"]
+sheet(wb, "دسترسی محله", ["mahalle", "nahiye", "area_km2", "population",
+                          "pop_density_km2", "pois"]
       + [f"{k}_{s}" for k, _l in ACCESS_CLASSES
-         for s in ("count", "per_km2", "nearest_m", "share15")], access_rows)
+         for s in ("count", "per_km2", "per_1000", "nearest_m", "share15")], access_rows)
+sheet(wb, "جمعیت محله", ["mahalle", "area_km2", "population", "pop_density_km2",
+                          "official_coverage_pct", "population_footprint",
+                          "population_floor", "method", "official_sources"], population_rows)
+sheet(wb, "جمعیت و سرانه رسمی", ["mahalle", "area_km2", "population", "pop_density_km2"]
+      + [f"{k}_{s}" for k, _l in ACCESS_CLASSES
+         for s in ("count", "per_1000", "nearest_m", "share15")], official_access)
+sheet(wb, "کریدور تجاری", ["street", "length_km", "shops", "shops_per_km", "food",
+                          "road_class", "mahalle", "top_categories", "share_pct"], corridors)
+sheet(wb, "خوشه تجاری", ["cell", "shops", "mahalle", "top_categories", "lat", "lon"], hotspots)
+sheet(wb, "تراکم و کاربری", ["mahalle", "area_km2", "population", "buildings",
+                            "buildings_per_km2", "footprint_km2", "footprint_pct",
+                            "far_low", "far_est", "levels_known_pct", "floor_per_person_m2",
+                            "residential_km2", "commercial_km2", "industrial_km2",
+                            "green_km2", "military_km2"], density_rows)
+sheet(wb, "گلوگاه پیاده", ["mahalle", "population", "segments", "segments_per_km2",
+                           "mean_betweenness", "max_betweenness", "bottleneck_segments",
+                           "bottleneck_per_km2"], walk_mahalle)
+sheet(wb, "قطعات پیاده", ["street", "highway", "length_m", "betweenness",
+                          "bottleneck", "lat", "lon"], walk_edges)
+sheet(wb, "فضای سبز", ["mahalle", "area_km2", "population", "green_km2",
+                        "green_share_pct", "green_m2_per_person",
+                        "people_within_300m_pct", "meets_standard"], green_rows)
 sheet(wb, "خیابان‌ها", SCOLS, streets)
 sheet(wb, "معابر کامل", RCOLS, roads)
 sheet(wb, "ساختمان‌ها", BCOLS, buildings)
@@ -407,14 +449,50 @@ cov_rows = "".join(f"<tr><td>{html.escape(r['mahalle'])}</td><td>{r['buildings']
                    f"<td>{r['addresses']}</td></tr>"
                    for r in coverage_rows)
 def acc_cells(r):
-    return "".join(f"<td>{r[f'{k}_count']}</td><td>{r[f'{k}_share15']}٪</td>"
-                   for k, _l in ACCESS_CLASSES)
+    return "".join(f"<td>{r[f'{k}_count']}</td><td>{r[f'{k}_per_1000']}</td>"
+                   f"<td>{r[f'{k}_share15']}٪</td>" for k, _l in ACCESS_CLASSES)
 
 
 acc_rows = "".join(f"<tr><td>{html.escape(r['mahalle'])}</td><td>{r['area_km2']}</td>"
                    + acc_cells(r) + "</tr>" for r in access_rows)
-acc_head = "".join(f"<th>{l} (تعداد)</th><th>{l} (۱۵ دقیقه)</th>"
+acc_head = "".join(f"<th>{l} (تعداد)</th><th>{l} (سرانه)</th><th>{l} (۱۵ دقیقه)</th>"
                    for _k, l in ACCESS_CLASSES)
+pop_rows = "".join(f"<tr><td>{html.escape(r['mahalle'])}</td>"
+                    f"<td>{(format(int(r['population']), ',') if r['population'] else '—')}</td>"
+                    f"<td>{(format(int(r['pop_density_km2']), ',') if r['pop_density_km2'] else '—')}</td>"
+                    f"<td>{r['official_coverage_pct']}٪</td>"
+                    f"<td>{html.escape(r['official_sources'])}</td></tr>"
+                    for r in population_rows)
+off_rows = "".join(f"<tr><td>{html.escape(r['mahalle'])}</td><td>{int(r['population']):,}</td>"
+                   f"<td>{int(r['pop_density_km2']):,}</td><td>{r['edu_count']}</td>"
+                   f"<td>{r['edu_per_1000']}</td><td>{r['health_per_1000']}</td>"
+                   f"<td>{r['green_per_1000']}</td><td>{r['transit_per_1000']}</td></tr>"
+                   for r in official_access)
+wc = population14.get("weight_comparison", {})
+corr_rows = "".join(f"<tr><td>{i}</td><td>{html.escape(r['street'])}</td><td>{r['length_km']}</td>"
+                    f"<td>{r['shops']}</td><td>{r['shops_per_km']}</td>"
+                    f"<td>{html.escape(r['mahalle'])}</td>"
+                    f"<td>{html.escape(r['top_categories'])}</td></tr>"
+                    for i, r in enumerate(corridors, 1))
+hot_rows = "".join(f"<tr><td>{html.escape(r['mahalle'])}</td><td>{r['shops']}</td>"
+                   f"<td>{html.escape(r['top_categories'])}</td>"
+                   f"<td>{r['lat']}, {r['lon']}</td></tr>" for r in hotspots[:10])
+dens_html = "".join(f"<tr><td>{html.escape(r['mahalle'])}</td><td>{r['buildings']}</td>"
+                    f"<td>{r['buildings_per_km2']}</td><td>{r['footprint_pct']}</td>"
+                    f"<td>{r['far_est']}</td><td>{r['levels_known_pct']}٪</td>"
+                    f"<td>{r['floor_per_person_m2']}</td>"
+                    f"<td>{r['residential_km2']}</td></tr>" for r in density_rows)
+walk_html = "".join(f"<tr><td>{html.escape(r['mahalle'])}</td><td>{r['segments']}</td>"
+                    f"<td>{r['bottleneck_segments']}</td><td>{r['bottleneck_per_km2']}</td>"
+                    f"<td>{float(r['mean_betweenness']):.5f}</td></tr>"
+                    for r in walk_mahalle[:15])
+wstreet_html = "".join(f"<tr><td>{i}</td><td>{html.escape(t['street'])}</td>"
+                       f"<td>{t['score']}</td></tr>"
+                       for i, t in enumerate(walk14.get("top_bottleneck_streets", []), 1))
+green_html = "".join(f"<tr><td>{html.escape(r['mahalle'])}</td><td>{r['green_km2']}</td>"
+                     f"<td>{r['green_share_pct']}</td><td>{r['green_m2_per_person']}</td>"
+                     f"<td>{r['people_within_300m_pct']}٪</td>"
+                     f"<td>{r['meets_standard']}</td></tr>" for r in green_rows)
 dist_rows = "".join(f"<tr><td>{v['label']}</td><td>{v['total']:,}</td>"
                     f"<td>{v['per_1000']}</td></tr>"
                     for v in access.get("district", {}).values())
@@ -519,18 +597,67 @@ OpenStreetMap دانلود شد (۶۰٫۵ هزار نقطه، ۱۳٫۲ هزار 
 محاسبه شد. ستون «۱۵ دقیقه» سهم مساحت محله است که در شعاع ۱٬۲۰۰ متری (پیاده، خط مستقیم)
 یک عارضه از آن دسته دارد. این عدد مسیر واقعی پیاده‌روی را حساب نمی‌کند.</p>
 <table><tr><th>دسته</th><th>تعداد در منطقه</th><th>در هر ۱٬۰۰۰ نفر</th></tr>{dist_rows}</table>
-<p>جمعیت منطقه بر اساس سرشماری ۱۳۹۵ برابر ۵۱۵٬۷۹۵ نفر است. جمعیت هر محله در داده موجود نبود،
-پس سرانه فقط در سطح منطقه محاسبه شد.</p>
+<p>جمعیت از جدول رسمی شهرداری تهران (داده‌نما، data.tehran.ir، نزدیک ۱۳۹۵) گرفته شد:
+۲۱ محله با {population14.get('population_table_total', 0):,} نفر. مساحت این ۲۱ محله
+{population14.get('official_area_km2', 0)} کیلومترمربع است و {population14.get('osm_area_km2', 0)} کیلومترمربع منطقه ما را کامل پوشش نمی‌دهد.</p>
+<p>برای همین مرز OSM با مرز رسمی یکی نیست. توزیع با سه وزن آزمون شد: مساحت، مساحت بنا و سطح زیربنا.
+ساختمان‌های OSM فقط ۴٫۵ درصد منطقه را پوشش می‌دهند، پس وزن بنا نتیجه را تا
+{wc.get('max_percent_difference_area_vs_floor', 0)} درصد جابه‌جا می‌کند و برای محله‌هایی که ساختمان ثبت نشده صفر می‌دهد.
+نتیجه: وزن مساحت ماند. {wc.get('cells_over_3000_people_difference', 0)} واحد بیش از ۳٬۰۰۰ نفر اختلاف داشتند و
+وزن بنا قابل اعتماد نبود.</p>
+<p>محله‌هایی که کمتر از ۲۰ درصدشان داخل مرز رسمی است جمعیت نمی‌گیرند: این زمین در جدول شهرداری نیست.
+تنها مورد، {html.escape('، '.join(population14.get('uncovered_osm_mahalle', [])))} است.
+بیشتر قصر فیروزه ۲ بیرون مرز ۲۱ محله رسمی است و جدول شهرداری برای آن جمعیت جدا ندارد.
+پس عدد ۵۷ حذف شد و جای آن خالی ماند؛ این عدد نمی‌توانست درست باشد.</p>
+<p>آهنگ در OSM دو محله رسمی را یکجا دارد: شهدای گمنام ۱۰۰٪ و حسین‌آباد دولاب ۱۰۰٪.
+جمع ۵۴٬۳۳۹ نفر برای این دو محله درست است، ولی یک واحد OSM است.</p>
+<table><tr><th>محله OSM</th><th>جمعیت</th><th>تراکم</th><th>پوشش رسمی</th><th>محله رسمی و سهم</th></tr>{pop_rows}</table>
+<p>جدول معتبر سرانه، روی ۲۱ محله رسمی است. نیازی به توزیع ندارد و خطای مرز ندارد.</p>
+<table><tr><th>محله رسمی</th><th>جمعیت</th><th>تراکم</th><th>مدرسه</th><th>مدرسه در ۱٬۰۰۰</th>
+<th>سلامت در ۱٬۰۰۰</th><th>فضای سبز در ۱٬۰۰۰</th><th>حمل‌ونقل در ۱٬۰۰۰</th></tr>{off_rows}</table>
+<p>جمعیت سرشماری ۱۳۹۵ منطقه ۵۱۵٬۷۹۵ نفر است. عدد جدول شهرداری ۴۸۹٬۱۰۱ نفر است،
+یعنی {population14.get('census_ratio_pct', 0)} درصد سرشماری. این اختلاف طبیعی است: برآورد شهرداری پایین‌تر است.</p>
 <table><tr><th>محله</th><th>مساحت (km²)</th>{acc_head}</tr>{acc_rows}</table>
-<h2>۱۵. محدودیت‌ها</h2>
+<h2>۱۵. کریدورهای تجاری</h2>
+<p>{corr14['commercial_places']} مکان تجاری داریم: {corr14['retail']} خرید و {corr14['food']} خوراک.
+از این تعداد، {corr14['corridor_shops']} مورد ({corr14['corridor_share_pct']}٪) در فاصله ۴۵ متری یک معبر نام‌دار اصلی است.
+{corr14['corridors']} کریدور با حداقل ۱۰ مغازه پیدا شد. کریدور = خوشه مغازه در امتداد یک خیابان.</p>
+<table><tr><th>#</th><th>خیابان</th><th>طول (km)</th><th>مغازه</th><th>در هر km</th><th>محله</th><th>انواع اصلی</th></tr>{corr_rows}</table>
+<p>خوشه‌های متراکم که از یک خیابان بیرون می‌زنند (سلول ۲۵۰ متری با حداقل
+{corr14.get('hotspot_min_shops', 6)} مغازه):</p>
+<table><tr><th>محله</th><th>مغازه</th><th>انواع اصلی</th><th>مختصات</th></tr>{hot_rows}</table>
+<h2>۱۶. تراکم ساختمان و کاربری زمین</h2>
+<p>OSM برای ۲۱ محله رسمی {dens14['buildings']} ساختمان ثبت کرده: {dens14['footprint_km2']} کیلومترمربع بنا،
+یعنی {dens14['footprint_pct']}٪ مساحت. سطح زیربنا {dens14['floor_km2_est']} کیلومترمربع و
+ضریب سطح اشغال (FAR) {dens14['far_est']} است. طبقه فقط برای {dens14['levels_known_pct']}٪ ساختمان‌ها
+ثبت شده؛ برای بقیه ۲ طبقه فرض شد. چون پوشش ساختمان کم است، این عدد کران پایین است، نه ظرفیت واقعی.</p>
+<table><tr><th>محله</th><th>ساختمان</th><th>در هر km²</th><th>پوشش بنا (٪)</th>
+<th>FAR</th><th>طبقه ثبت‌شده</th><th>زیربنا به ازای نفر (m²)</th><th>مسکونی (km²)</th></tr>{dens_html}</table>
+<h2>۱۷. شبکه پیاده و گلوگاه‌ها</h2>
+<p>گراف پیاده از {walk14['walkable_ways']} معبر ساخته شد: {walk14['graph_nodes']} گره و
+{walk14['graph_edges']} یال. بین‌بری (betweenness) با {walk14['betweenness_sources']} مبدأ نمونه
+حساب شد. {walk14['bottleneck_segments']} قطعه در ۵ درصد بالای بین‌بری است؛ اینها گلوگاه پیاده‌اند.</p>
+<p>خیابان‌هایی که بیشترین بار پیاده را می‌برند:</p>
+<table><tr><th>#</th><th>خیابان</th><th>نمره گلوگاه</th></tr>{wstreet_html}</table>
+<table><tr><th>محله</th><th>قطعه</th><th>گلوگاه</th><th>گلوگاه در km²</th><th>میانگین بین‌بری</th></tr>{walk_html}</table>
+<h2>۱۸. فضای سبز به ازای جمعیت</h2>
+<p>مساحت فضای سبز {green14['green_km2']} کیلومترمربع است، {green14['green_share_pct']}٪ منطقه.
+سرانه {green14['green_m2_per_person']} مترمربع برای هر نفر است. استاندارد رایج ۸ تا ۱۲ مترمربع است.
+{len(green14['mahalle_below_standard'])} محله زیر ۸ مترمربع هستند.
+{green14['people_within_300m_pct']}٪ جمعیت تا ۳۰۰ متری (۵ دقیقه پیاده) یک فضای سبز زندگی می‌کند.</p>
+<table><tr><th>محله</th><th>سبز (km²)</th><th>سهم (٪)</th><th>m² برای هر نفر</th>
+<th>جمعیت تا ۳۰۰ متر</th><th>استاندارد ۸</th></tr>{green_html}</table>
+<h2>۱۹. محدودیت‌ها</h2>
 <div class="note">
 <p><b>این داده از گوگل مپ نیست.</b> استخراج انبوه از Google Maps با شرایط استفاده گوگل مغایر است.
 داده رسمی گوگل فقط با Places API و پرداخت هزینه به دست می‌آید. اسکریپت
 <code>20_google_places14.py</code> برای همین کار آماده است؛ فقط کلید API لازم دارد.</p>
 <p>پوشش OpenStreetMap در تهران کامل نیست. برای نمونه درخت و نیمکت خیلی کم ثبت شده و
 شماره تلفن فقط برای {stats['with_phone']:,} مکان وجود دارد. Google در این بخش‌ها کامل‌تر است.</p>
+<p>جمعیت محله‌ها از جدول شهرداری توزیع شده است، نه از شمارش بلوک به بلوک. جدول ۲۱ محله رسمی
+دقیق‌تر است. توزیع روی ۲۵ محله OSM فقط برای هماهنگی با نقشه است.</p>
 </div>
-<h2>۱۶. فایل‌های خروجی</h2>
+<h2>۲۰. فایل‌های خروجی</h2>
 <table>
 <tr><th>فایل</th><th>محتوا</th></tr>
 <tr><td>region14_pois.xlsx</td><td>کاربرگ اکسل با شیت خلاصه، هر گروه و همه لایه‌ها</td></tr>
@@ -548,6 +675,14 @@ OpenStreetMap دانلود شد (۶۰٫۵ هزار نقطه، ۱۳٫۲ هزار 
 <tr><td>region14_transit_routes.csv / .geojson</td><td>خطوط اتوبوس و مترو</td></tr>
 <tr><td>region14_transit_stops.csv</td><td>ایستگاه‌های حمل‌ونقل</td></tr>
 <tr><td>region14_furniture.csv</td><td>تجهیزات شهری</td></tr>
+<tr><td>region14_corridors.csv</td><td>کریدورهای تجاری با تعداد مغازه و تراکم</td></tr>
+<tr><td>region14_corridor_hotspots.csv</td><td>خوشه‌های متراکم تجاری در سلول ۲۵۰ متری</td></tr>
+<tr><td>region14_density.csv</td><td>تراکم ساختمان، FAR و کاربری هر محله رسمی</td></tr>
+<tr><td>region14_walk_edges.csv</td><td>قطعات پیاده با نمره بین‌بری</td></tr>
+<tr><td>region14_walk_mahalle.csv</td><td>گلوگاه‌های پیاده هر محله</td></tr>
+<tr><td>region14_green.csv</td><td>فضای سبز و سرانه هر محله</td></tr>
+<tr><td>region14_population_official.csv</td><td>جمعیت ۲۱ محله رسمی</td></tr>
+<tr><td>region14_access_official.csv</td><td>سرانه خدمات روی ۲۱ محله رسمی</td></tr>
 <tr><td>region14_mahalleh.geojson</td><td>مرز محله‌ها و ناحیه‌ها</td></tr>
 <tr><td>region14_tags_dictionary.csv</td><td>فرهنگ کلیدها و مقدارهای OSM</td></tr>
 <tr><td>region14_pois.geojson</td><td>لایه نقطه‌ای مکان‌ها</td></tr>

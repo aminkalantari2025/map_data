@@ -1,0 +1,138 @@
+{
+ "official_mahalle": 21,
+ "population": 489101,
+ "green_polygons": 343,
+ "green_km2": 1.684,
+ "green_share_pct": 7.7,
+ "green_m2_per_person": 3.4,
+ "standard_m2_per_person": [
+  8,
+  12
+ ],
+ "mahalle_below_standard": [
+  "تاکسیرانی",
+  "شاهد",
+  "شهدای گمنام",
+  "صاحب الزمان",
+  "دولاب",
+  "پرستار",
+  "شاهین",
+  "شکوفه",
+  "ابوذر",
+  "سرآسیاب دولاب",
+  "گذر پایین دولاب",
+  "مینا",
+  "چهارصددستگاه",
+  "شیوا",
+  "صددستگاه",
+  "عارف",
+  "جوادیه",
+  "دلگشا",
+  "نبی اکرم"
+ ],
+ "people_within_300m_pct": 89,
+ "best": [
+  {
+   "mahalle": "قصرفیروزه",
+   "area_km2": 7.343,
+   "population": 11350,
+   "green_km2": 0.618,
+   "green_share_pct": 8.4,
+   "green_m2_per_person": 54.4,
+   "people_within_300m_pct": 82,
+   "meets_standard": "بله"
+  },
+  {
+   "mahalle": "حسین آباد دولاب",
+   "area_km2": 1.679,
+   "population": 23985,
+   "green_km2": 0.25,
+   "green_share_pct": 14.9,
+   "green_m2_per_person": 10.4,
+   "people_within_300m_pct": 100,
+   "meets_standard": "بله"
+  },
+  {
+   "mahalle": "تاکسیرانی",
+   "area_km2": 1.08,
+   "population": 22330,
+   "green_km2": 0.175,
+   "green_share_pct": 16.2,
+   "green_m2_per_person": 7.9,
+   "people_within_300m_pct": 100,
+   "meets_standard": "خیر"
+  },
+  {
+   "mahalle": "شاهد",
+   "area_km2": 0.779,
+   "population": 18256,
+   "green_km2": 0.109,
+   "green_share_pct": 14.0,
+   "green_m2_per_person": 6.0,
+   "people_within_300m_pct": 100,
+   "meets_standard": "خیر"
+  },
+  {
+   "mahalle": "شهدای گمنام",
+   "area_km2": 1.136,
+   "population": 28570,
+   "green_km2": 0.16,
+   "green_share_pct": 14.1,
+   "green_m2_per_person": 5.6,
+   "people_within_300m_pct": 100,
+   "meets_standard": "خیر"
+  }
+ ],
+ "worst": [
+  {
+   "mahalle": "صددستگاه",
+   "area_km2": 0.665,
+   "population": 24744,
+   "green_km2": 0.004,
+   "green_share_pct": 0.6,
+   "green_m2_per_person": 0.2,
+   "people_within_300m_pct": 33,
+   "meets_standard": "خیر"
+  },
+  {
+   "mahalle": "عارف",
+   "area_km2": 0.524,
+   "population": 18322,
+   "green_km2": 0.003,
+   "green_share_pct": 0.5,
+   "green_m2_per_person": 0.2,
+   "people_within_300m_pct": 64,
+   "meets_standard": "خیر"
+  },
+  {
+   "mahalle": "جوادیه",
+   "area_km2": 0.502,
+   "population": 24682,
+   "green_km2": 0.001,
+   "green_share_pct": 0.3,
+   "green_m2_per_person": 0.1,
+   "people_within_300m_pct": 95,
+   "meets_standard": "خیر"
+  },
+  {
+   "mahalle": "دلگشا",
+   "area_km2": 0.472,
+   "population": 21690,
+   "green_km2": 0.002,
+   "green_share_pct": 0.4,
+   "green_m2_per_person": 0.1,
+   "people_within_300m_pct": 95,
+   "meets_standard": "خیر"
+  },
+  {
+   "mahalle": "نبی اکرم",
+   "area_km2": 0.611,
+   "population": 31417,
+   "green_km2": 0.001,
+   "green_share_pct": 0.1,
+   "green_m2_per_person": 0.0,
+   "people_within_300m_pct": 66,
+   "meets_standard": "خیر"
+  }
+ ]
+}

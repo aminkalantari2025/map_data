@@ -1,0 +1,105 @@
+{
+ "walkable_ways": 9644,
+ "graph_nodes": 14861,
+ "graph_edges": 18569,
+ "segments": 11878,
+ "betweenness_sources": 600,
+ "weight": "طول مسیر (متر)",
+ "bottleneck_cut": 0.03733276,
+ "bottleneck_segments": 594,
+ "top_bottleneck_streets": [
+  {
+   "street": "بلوار شهیدان سرباز",
+   "score": 92.6
+  },
+  {
+   "street": "بلوار ائمه اطهار",
+   "score": 66.9
+  },
+  {
+   "street": "سی متری حسینی",
+   "score": 65.2
+  },
+  {
+   "street": "بلوار پاسدار گمنام",
+   "score": 58.3
+  },
+  {
+   "street": "بلوار ابوذر",
+   "score": 57.8
+  },
+  {
+   "street": "شهید مخبر",
+   "score": 50.3
+  },
+  {
+   "street": "بلوار زمزم",
+   "score": 50.3
+  },
+  {
+   "street": "جمال تاجیک",
+   "score": 50.1
+  },
+  {
+   "street": "آیت الله سعیدی",
+   "score": 42.7
+  },
+  {
+   "street": "مهدی شاه آبادی",
+   "score": 42.5
+  }
+ ],
+ "worst_mahalle": [
+  {
+   "mahalle": "شاهین",
+   "population": 15985,
+   "segments": 398,
+   "segments_per_km2": 931,
+   "mean_betweenness": 0.01493291,
+   "max_betweenness": 0.08893667,
+   "bottleneck_segments": 69,
+   "bottleneck_per_km2": 161.4
+  },
+  {
+   "mahalle": "دولاب",
+   "population": 25474,
+   "segments": 588,
+   "segments_per_km2": 927,
+   "mean_betweenness": 0.01081436,
+   "max_betweenness": 0.08683581,
+   "bottleneck_segments": 56,
+   "bottleneck_per_km2": 88.3
+  },
+  {
+   "mahalle": "صاحب الزمان",
+   "population": 22166,
+   "segments": 572,
+   "segments_per_km2": 703,
+   "mean_betweenness": 0.01037753,
+   "max_betweenness": 0.08803968,
+   "bottleneck_segments": 53,
+   "bottleneck_per_km2": 65.1
+  },
+  {
+   "mahalle": "حسین آباد دولاب",
+   "population": 23985,
+   "segments": 728,
+   "segments_per_km2": 434,
+   "mean_betweenness": 0.01002074,
+   "max_betweenness": 0.08357752,
+   "bottleneck_segments": 48,
+   "bottleneck_per_km2": 28.6
+  },
+  {
+   "mahalle": "عارف",
+   "population": 18322,
+   "segments": 401,
+   "segments_per_km2": 766,
+   "mean_betweenness": 0.01418684,
+   "max_betweenness": 0.10729631,
+   "bottleneck_segments": 47,
+   "bottleneck_per_km2": 89.7
+  }
+ ],
+ "note": "بین‌بری روی شبکه عابر پیاده؛ معبرهای ماشین‌رو سنگین حذف شد."
+}

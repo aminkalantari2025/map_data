@@ -1,41 +1,44 @@
 {
  "walk_minutes": 15,
  "walk_radius_m": 1200,
- "population": 515795,
+ "population": 489101,
  "population_year": 1395,
- "population_note": "جمعیت فقط در سطح منطقه موجود است؛ در سطح محله داده رسمی در دسترس نبود.",
+ "population_source": "داده‌نمای شهرداری تهران، data.tehran.ir",
+ "population_note": "جمعیت هر محله از جدول رسمی شهرداری گرفته و به نسبت هم‌پوشانی به محله‌های OSM توزیع شد.",
+ "population_census_1395": 515795,
+ "official_mahalle": 21,
  "mahalle": 25,
  "places_used": 1545,
  "district": {
   "edu": {
    "label": "آموزش",
    "total": 136,
-   "per_1000": 0.26
+   "per_1000": 0.28
   },
   "health": {
    "label": "سلامت",
    "total": 104,
-   "per_1000": 0.2
+   "per_1000": 0.21
   },
   "green": {
    "label": "فضای سبز",
    "total": 182,
-   "per_1000": 0.35
+   "per_1000": 0.37
   },
   "daily": {
    "label": "خرید روزانه",
    "total": 149,
-   "per_1000": 0.29
+   "per_1000": 0.3
   },
   "safety": {
    "label": "اداری و ایمنی",
    "total": 143,
-   "per_1000": 0.28
+   "per_1000": 0.29
   },
   "transit": {
    "label": "حمل‌ونقل عمومی",
    "total": 312,
-   "per_1000": 0.6
+   "per_1000": 0.64
   }
  },
  "weak": {
@@ -52,10 +55,8 @@
    "count": 0
   },
   "daily": {
-   "mahalle_below_50pct": [
-    "قصر فیروزه ۲"
-   ],
-   "count": 1
+   "mahalle_below_50pct": [],
+   "count": 0
   },
   "safety": {
    "mahalle_below_50pct": [],
