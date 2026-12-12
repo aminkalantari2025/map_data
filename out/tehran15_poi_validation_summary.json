@@ -1,0 +1,22 @@
+{
+ "total": 2568,
+ "clean": 2542,
+ "flagged": 26,
+ "issues": {
+  "بیرون از مرز": 20,
+  "محله خالی": 26,
+  "روی خط مرز": 6
+ },
+ "outside": 20,
+ "outside_points": 0,
+ "on_edge": 6,
+ "wrong_hood": 0,
+ "empty_hood": 26,
+ "quarter_level": 0,
+ "ambiguous": 0,
+ "in_building": 275,
+ "building_near": 811,
+ "snappable": 146,
+ "point_records": 1289,
+ "buildings_used": 586
+}

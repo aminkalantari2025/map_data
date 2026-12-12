@@ -1,0 +1,42 @@
+{
+ "date": "2026-12-11",
+ "pois_in": 2568,
+ "pois_out": 2566,
+ "duplicates_removed": 2,
+ "buildings": 585,
+ "streets": 4549,
+ "street_names_before": 2088,
+ "street_names_after": 2086,
+ "before": {
+  "name": 1600,
+  "neighborhood": 2542,
+  "phone": 211,
+  "hours": 151,
+  "category": 2531,
+  "addr": 276,
+  "website": 40
+ },
+ "after": {
+  "name": 1608,
+  "neighborhood": 2565,
+  "phone": 211,
+  "hours": 151,
+  "addr": 1356,
+  "category": 2568,
+  "website": 42
+ },
+ "quality_avg_before": 57.8,
+ "quality_avg_after": 62.4,
+ "coords_snapped": 125,
+ "phones_normalized": 211,
+ "phone_numbers": 218,
+ "mobiles": 115,
+ "names_from_tags": 8,
+ "phone_invalid": 3,
+ "website_invalid": 0,
+ "postcode_invalid": 9,
+ "hood_filled": 30,
+ "street_filled": 1078,
+ "hood_empty_after": 3,
+ "outside_after": 26
+}
