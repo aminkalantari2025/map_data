@@ -167,6 +167,41 @@ with open(f"{OUT}/tehran15_heat_grid.geojson", "w", encoding="utf-8") as gf:
     json.dump(grid, gf, ensure_ascii=False)
 print("grid cells:", len(grid_feats), "busiest cell:", max_cnt, flush=True)
 
+# --- transit layers: bus and metro lines with their stops ---
+COL_BUS, COL_METRO = "#00796b", "#6a1b9a"
+tx_feats, tx_refs = [], set()
+if os.path.exists("data/15_transit_lines.jsonl"):
+    for line in open("data/15_transit_lines.jsonl"):
+        t = json.loads(line)
+        parts = [p for p in (t.get("__coords") or []) if len(p) >= 2]
+        if not parts:
+            continue
+        mode = "metro" if (t.get("route") or "").lower() in (
+            "subway", "train", "light_rail", "monorail") else "bus"
+        if t.get("ref"):
+            tx_refs.add((mode, t["ref"]))
+        geom = ({"type": "LineString", "coordinates": parts[0]} if len(parts) == 1 else
+                {"type": "MultiLineString", "coordinates": parts})
+        tx_feats.append({"type": "Feature", "geometry": geom, "properties": {
+            "mode": mode, "ref": t.get("ref") or "", "name": t.get("name") or "",
+            "from": t.get("from") or "", "to": t.get("to") or "",
+            "hoods": t.get("__hoods") or [], "length_m": t.get("__length_m") or 0}})
+transit = {"type": "FeatureCollection", "features": tx_feats}
+stop_feats = []
+if os.path.exists("data/15_transit_stops.jsonl"):
+    for line in open("data/15_transit_stops.jsonl"):
+        s = json.loads(line)
+        stop_feats.append({"type": "Feature",
+                           "geometry": {"type": "Point", "coordinates": [float(s["__lon"]),
+                                                                       float(s["__lat"])]},
+                           "properties": {"mode": s.get("mode") or "bus",
+                                          "kind": s.get("kind") or "stop",
+                                          "name": s.get("name") or "",
+                                          "osm_id": s.get("__osm") or ""}})
+stops = {"type": "FeatureCollection", "features": stop_feats}
+print("transit lines:", len(tx_feats), "refs:", len(tx_refs), "stops:", len(stop_feats),
+      flush=True)
+
 html = """<!DOCTYPE html>
 <html lang="fa" dir="rtl"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -191,15 +226,17 @@ body{margin:0;font-family:Tahoma,sans-serif;background:#f5f6f8}
 .legend .sw{display:inline-block;width:12px;height:12px;margin-left:5px;vertical-align:-1px;border:1px solid #bbb}
 </style></head><body>
 <div id="head"><b>نقشه داده‌های پاک‌شده منطقه ۱۵ شهرداری تهران</b> &nbsp;|&nbsp; __N__ رکورد
-&nbsp;|&nbsp; __F__ مختصات اصلاح‌شده &nbsp;|&nbsp; منبع: OpenStreetMap (ODbL)</div>
+&nbsp;|&nbsp; __F__ مختصات اصلاح‌شده &nbsp;|&nbsp; __TR__ خط حمل‌ونقل عمومی
+&nbsp;|&nbsp; منبع: OpenStreetMap (ODbL)</div>
 <div id="bar"></div><div id="map"></div>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
 <script>
 var DATA=__DATA__, COL=__COL__, BD=__BD__, HOOD=__HOOD__, ROADS=__ROADS__, GRID=__GRID__;
+var TX=__TX__, STOPS=__STOPS__, C_BUS='__CBUS__', C_METRO='__CMETRO__';
 var map=L.map('map').setView([35.635,51.47],13);
-L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,
-  attribution:'&copy; OpenStreetMap'}).addTo(map);
+L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}',
+  {maxZoom:19,attribution:'Tiles &copy; Esri'}).addTo(map);
 L.geoJSON(BD,{style:{color:'#c0392b',weight:3,fill:false,dashArray:'8 5'}}).addTo(map);
 L.geoJSON(HOOD,{style:{color:'#1f4e78',weight:1,fillOpacity:.04,dashArray:'3 3'},
   onEachFeature:function(f,l){if(f.properties.name)l.bindTooltip(f.properties.name+' — '+f.properties.records+' رکورد',{sticky:true});}}).addTo(map);
@@ -225,6 +262,31 @@ var roadLayer=L.geoJSON(ROADS,{style:function(f){var t=f.properties.highway;
   var c=t=='motorway'||t=='trunk'?'#d35400':(t=='primary'?'#e67e22':'#95a5a6');
   return{color:c,weight:w,opacity:.55};},
   onEachFeature:function(f,l){if(f.properties.name)l.bindTooltip(f.properties.name,{sticky:true});}}).addTo(map);
+function txTip(p){return (p.mode=='metro'?'مترو خط ':'اتوبوس خط ')+p.ref+(p.name?' — '+p.name:'');}
+function txPop(p){return '<div class="pop"><b>'+txTip(p)+'</b>'+
+  (p.from||p.to?'<br>'+p.from+' ← '+p.to:'')+
+  '<br>طول داخل منطقه: '+Math.round(p.length_m)+' متر'+
+  (p.hoods&&p.hoods.length?'<br>محله‌ها: '+p.hoods.join('، '):'')+'</div>';}
+var busLines=L.geoJSON(TX,{filter:function(f){return f.properties.mode!='metro';},
+  style:{color:C_BUS,weight:2,opacity:.7},
+  onEachFeature:function(f,l){l.bindTooltip(txTip(f.properties),{sticky:true});
+    l.bindPopup(txPop(f.properties));}}).addTo(map);
+var metroLines=L.geoJSON(TX,{filter:function(f){return f.properties.mode=='metro';},
+  style:{color:C_METRO,weight:5,opacity:.9},
+  onEachFeature:function(f,l){l.bindTooltip(txTip(f.properties),{sticky:true});
+    l.bindPopup(txPop(f.properties));}}).addTo(map);
+var busStops=L.geoJSON(STOPS,{filter:function(f){return f.properties.mode!='metro';},
+  pointToLayer:function(f,ll){return L.circleMarker(ll,{radius:3.5,color:C_BUS,weight:1,
+    fillColor:'#ffffff',fillOpacity:.95});},
+  onEachFeature:function(f,l){l.bindTooltip('ایستگاه اتوبوس'+
+    (f.properties.name?' — '+f.properties.name:''),{sticky:true});}}).addTo(map);
+var metroStops=L.geoJSON(STOPS,{filter:function(f){return f.properties.mode=='metro';},
+  pointToLayer:function(f,ll){var st=f.properties.kind=='station';
+    return L.circleMarker(ll,{radius:st?6:4,color:C_METRO,weight:2,
+      fillColor:st?C_METRO:'#ffffff',fillOpacity:.95});},
+  onEachFeature:function(f,l){l.bindTooltip('مترو'+(f.properties.name?' — '+f.properties.name:''),
+    {sticky:true});}}).addTo(map);
+var TXL=[busLines,metroLines,busStops,metroStops];
 var cluster=L.markerClusterGroup({chunkedLoading:true,maxClusterRadius:48});
 map.addLayer(cluster);
 var markers={}, active={};
@@ -242,7 +304,26 @@ onlyFixed.onchange=draw;
 var sep2=document.createElement('span');sep2.className='sep';bar.appendChild(sep2);
 var heatBox=box('heat','<span class="dot" style="background:#ec7014"></span>لایه حرارتی خدمات (سلول‌ها)');
 heatBox.onchange=function(){if(heatBox.checked){heat.addTo(map);roadLayer.bringToFront();
+    TXL.forEach(function(l){l.bringToFront();});
   }else{map.removeLayer(heat);}};
+var sep3=document.createElement('span');sep3.className='sep';bar.appendChild(sep3);
+function txBox(label,layer,dot){var l=document.createElement('label');
+  l.innerHTML='<input type="checkbox" checked><span class="dot" style="'+dot+'"></span>'+label;
+  l.querySelector('input').onchange=function(e){if(e.target.checked){layer.addTo(map);
+    }else{map.removeLayer(layer);}};
+  bar.appendChild(l);}
+txBox('خطوط اتوبوس',busLines,'background:'+C_BUS);
+txBox('خط مترو',metroLines,'background:'+C_METRO);
+txBox('ایستگاه‌های اتوبوس',busStops,'background:#fff;border:2px solid '+C_BUS+';box-sizing:border-box');
+txBox('ایستگاه و ورودی مترو',metroStops,'background:'+C_METRO);
+var txLegend=L.control({position:'topright'});
+txLegend.onAdd=function(){var d=L.DomUtil.create('div','legend');
+  d.innerHTML='<b>حمل‌ونقل عمومی</b><br>'+
+   '<span class="sw" style="background:'+C_BUS+';height:3px"></span>خط اتوبوس<br>'+
+   '<span class="sw" style="background:'+C_METRO+';height:4px"></span>خط مترو<br>'+
+   '<span class="sw" style="background:#fff;border:2px solid '+C_BUS+'"></span>ایستگاه اتوبوس<br>'+
+   '<span class="sw" style="background:'+C_METRO+'"></span>ایستگاه مترو';return d;};
+txLegend.addTo(map);
 DATA.forEach(function(d,i){
   var m=L.circleMarker([d[0],d[1]],{radius:5,color:COL[d[4]],weight:1,fillColor:COL[d[4]],fillOpacity:.85});
   var h='<div class="pop"><b>'+(d[2]||'(بدون نام)')+'</b><br>'+d[3]+' — '+d[4]+
@@ -271,8 +352,12 @@ html = (html.replace("__DATA__", json.dumps(pts, ensure_ascii=False))
         .replace("__HOOD__", json.dumps(hoods, ensure_ascii=False))
         .replace("__ROADS__", json.dumps(roads, ensure_ascii=False))
         .replace("__GRID__", json.dumps(grid, ensure_ascii=False))
+        .replace("__TX__", json.dumps(transit, ensure_ascii=False))
+        .replace("__STOPS__", json.dumps(stops, ensure_ascii=False))
+        .replace("__CBUS__", COL_BUS).replace("__CMETRO__", COL_METRO)
         .replace("__N__", format(len(pts), ","))
-        .replace("__F__", format(fixed, ",")))
+        .replace("__F__", format(fixed, ","))
+        .replace("__TR__", str(len(tx_refs))))
 open(f"{OUT}/tehran15_map.html", "w", encoding="utf-8").write(html)
 print("map MB:", round(len(html) / 1e6, 2), "named roads:",
       sum(1 for f in feats if f["properties"]["name"]), flush=True)

@@ -21,6 +21,11 @@ curl -L -o data/iran.osm.pbf https://download.geofabrik.de/asia/iran-latest.osm.
 .venv/bin/python 13_export15.py       # اکسل، نقشه تعاملی، گزارش، بسته ZIP
 .venv/bin/python 14_validate15.py     # اعتبارسنجی مختصات و گزارش خطاها
 .venv/bin/python 15_clean15.py         # پاک‌سازی، تکمیل و امتیاز کیفیت همه داده‌ها
+.venv/bin/python 16_map15.py           # نقشه با لایه حرارتی
+SERPAPI_API_KEY=... .venv/bin/python 18_places15.py   # اختیاری: تکمیل تلفن و ساعت از Google Maps
+.venv/bin/python 19_green15.py        # فضای سبز: بازسازی حلقه‌های چندضلعی و مساحت
+.venv/bin/python 20_transit15.py      # خطوط اتوبوس و مترو و ایستگاه‌ها
+.venv/bin/python 17_analysis15.py      # شکاف خدمات، جمعیت، پیاده‌روی، حمل‌ونقل، ساعت کار
 ```
 
 ## خروجی‌ها (پوشه `out/`)
@@ -35,7 +40,7 @@ curl -L -o data/iran.osm.pbf https://download.geofabrik.de/asia/iran-latest.osm.
 | `tehran15_pois.geojson` | لایه نقطه‌ای برای GIS |
 | `tehran15_streets.geojson` | لایه خطی معابر |
 | `tehran15_neighborhoods.geojson` | چندضلعی محله‌ها |
-| `tehran15_map.html` | نقشه تعاملی با فیلتر گروه، معابر و محله‌ها |
+| `tehran15_map.html` | نقشه تعاملی با فیلتر گروه، معابر، محله‌ها و لایه خطوط اتوبوس/مترو |
 | `tehran15_report.html` | گزارش فارسی با جدول‌ها و نمودار میله‌ای |
 | `tehran15_bundle.zip` | همه فایل‌های بالا |
 | `tehran15_poi_validation.csv` | همه ۲٬۵۶۸ رکورد با نتیجه بررسی، محله واقعی، نزدیک‌ترین ساختمان و مختصات پیشنهادی |
@@ -57,18 +62,25 @@ curl -L -o data/iran.osm.pbf https://download.geofabrik.de/asia/iran-latest.osm.
 | `tehran15_neighborhoods.csv` / `.geojson` | ۲۳ محله با مساحت و تعداد رکورد |
 | `tehran15_streets.geojson` | ۴٬۵۴۹ قطعه معبر با هندسه OSM و نام و ویژگی پاک‌شده |
 | `tehran15_heat_grid.geojson` | شبکه سلولی لایه حرارتی: ۴۵۲ سلول با شناسه سلول، مختصات مرکز، تعداد خدمات و نام محله |
-| `tehran15_map.html` | نقشه تعاملی از مختصات اصلاح‌شده؛ فیلتر گروه و گزینه «فقط مختصات اصلاح‌شده» |
-| `tehran15_analysis_report.html` | تحلیل شکاف خدمات، پیاده‌روی، حمل‌ونقل، کریدورهای تجاری و محدوده دسترسی زمانی |
+| `tehran15_map.html` | نقشه تعاملی از مختصات اصلاح‌شده؛ فیلتر گروه، «فقط مختصات اصلاح‌شده» و لایه خطوط اتوبوس/مترو با ایستگاه‌ها |
+| `tehran15_analysis_report.html` | تحلیل شکاف خدمات، خدمات به‌ازای جمعیت، پیاده‌روی، حمل‌ونقل، کریدورهای تجاری و محدوده دسترسی زمانی |
+| `tehran15_neighborhood_population.csv` | جمعیت ۱۸ محله (منبع: داده‌نما، مرکز آمار و رصد شهری شهرداری تهران؛ سال نزدیک ۱۳۹۵) |
+| `tehran15_population_grid.geojson` | جمعیت پخش‌شده روی ۴۵۲ سلول ۲۵۰ متری، همراه زمان دسترسی هر سلول |
+| `tehran15_places_enrichment.csv` | تطبیق رکوردها با Google Maps از طریق SerpApi: تلفن، ساعت کار و وبگاه تازه |
 | `tehran15_isochrone_grid.geojson` / `tehran15_isochrone_changes.csv` | محدوده دسترسی زمانی ۵/۱۰/۱۵ دقیقه با احتساب بزرگراه به‌عنوان سد، و فهرست سلول‌های تغییرکرده |
+| `tehran15_service_hours.csv` | ساعت کار هر محله: باز بودن در ۲۰:۰۰، ۲۳:۰۰ و جمعه، خدمات تمام‌وقت و خدمات درمانی |
+| `tehran15_transit_lines.csv` / `.geojson` | خطوط اتوبوس و مترو با طول داخل منطقه و فهرست محله‌های مسیر |
 | `tehran15_data.xlsx` | ۲۵ شیت: خلاصه، یک شیت برای هر گروه، خیابان‌ها، ساختمان‌ها، تغییرات |
 | `tehran15_clean_report.html` | گزارش پاک‌سازی با مقایسه پیش و پس |
 | `tehran15_clean_summary.json` | شمارش پیش و پس از پاک‌سازی |
 
 ## درباره گوگل مپ
 
-این داده از گوگل مپ نیست. شرایط استفاده گوگل، کپی و ذخیره انبوه داده نقشه را ممنوع می‌کند.
-راه قانونی، Google Places API با کلید و صورت‌حساب است. برای هر رکورد ستون `google_maps_link`
-هست که همان نقطه را در گوگل مپ باز می‌کند.
+داده اصلی از گوگل مپ نیست. شرایط استفاده گوگل، کپی و ذخیره انبوه داده نقشه را ممنوع می‌کند.
+برای تکمیل تلفن و ساعت کار از SerpApi و موتور `google_maps` استفاده شد (`18_places15.py`).
+کلید در متغیر محیطی `SERPAPI_API_KEY` است و در فایل نوشته نمی‌شود. نتیجه در فایل
+`tehran15_places_enrichment.csv` ذخیره می‌شود و داده OSM را تغییر نمی‌دهد.
+برای هر رکورد ستون `google_maps_link` هست که همان نقطه را در گوگل مپ باز می‌کند.
 
 ## اعتبارسنجی مختصات
 
